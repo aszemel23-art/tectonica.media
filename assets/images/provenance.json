@@ -3187,5 +3187,13 @@
     "credit": "Изображение: ATRIUM; пресс-материалы ATRIUM / v2com.",
     "width": 800,
     "height": 533
+  },
+  "orangeink-joshua-valley-house": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123551/preview_7706-2_123551_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123551/preview_7706-2_123551_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7706-02/joshua-valley-house",
+    "credit": "Фото: Ryan Fung Photography; пресс-материалы Orangeink Design / v2com.",
+    "width": 800,
+    "height": 533
   }
 }

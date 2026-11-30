@@ -1,4 +1,4 @@
-export const edition='2026-11-25';
+export const edition='2026-11-30';
 export const categories={architecture:'Архитектура',interiors:'Интерьеры',designers:'Дизайнеры и бюро',landscape:'Сады и ландшафт',objects:'Предметы',furniture:'Мебель',lighting:'Свет',materials:'Материалы',technology:'Технологии',exhibitions:'Выставки',people:'Люди и бюро'};
 import {photoLegacyArticles} from './editorial/photo-legacy.mjs';
 export const articles=[...photoLegacyArticles];
@@ -1163,6 +1163,16 @@ add("atrium-garage-car-collection-moscow","Гараж в лесу: как ATRIUM
 
 В проектной команде ATRIUM — Антон Надточий, Вера Бутко, Александр Дитрих, Ахмед Назралиев и Анна Аленичева. На фотографиях показано построенное здание; план и разрезы бюро подписаны отдельно.`,"https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/4008-05/garage-for-car-collection","Изображение: ATRIUM; пресс-материалы ATRIUM / v2com.","atrium-garage-car-collection-moscow","Завершён в 2024 году · пресс-публикация 8 апреля 2026","2026-11-25");
 Object.assign(articles.at(-1),{"sources":[{"title":"ATRIUM: Garage for Car Collection, пресс-набор от 8 апреля 2026","url":"https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/4008-05/garage-for-car-collection"}],"imageAlt":"Здание и въезд на участке.","categories":["designers"]});
+add("orangeink-joshua-valley-house","Дом с комнатами на разных уровнях и двором посередине","interiors","Обзор","Оквилл, Канада","Orangeink Design заново построило семейный дом, сохранив принцип разнесённых уровней и открыв комнаты саду.",`Семья купила дом 1970-х в канадском Оквилле и собиралась его расширить. Когда сняли старую отделку, обнаружились серьёзные проблемы с конструкцией: от первоначального плана ремонта отказались и дом построили заново. Проект Orangeink Design завершён в апреле 2022 года; бюро опубликовало подробный пресс-материал 13 ноября 2026-го.
+
+Архитекторы сохранили знакомую для района схему с комнатами на разных уровнях. На основном разместили кухню, столовую и гостиную, выше — спальни, а на входном уровне — ещё одну небольшую гостиную. Заказчики хотели комнату без электроники, где можно спокойно собраться семьёй.
+
+Общую зону освещают верхние окна по трём сторонам, а раздвижные стеклянные двери связывают столовую с садом. Между основным и верхним уровнями идёт лестница со световым проёмом над ней. У входа взгляд проходит через дом к небольшому внутреннему двору; прямоугольное отверстие в его перекрытии открывает небо.
+
+Во дворе сохранили взрослый клён, а вдоль границ участка высадили местные растения. На фотографиях видно, как рядом с общими помещениями появились разные места для отдыха: крытая столовая на улице, небольшой двор и сад у бассейна.
+
+Российскому коллеге здесь полезно показать не набор отделок, а связи между уровнями и окна, которые дают дневной свет в глубине дома. При работе с таким решением нужно отдельно проверить конструкцию перекрытий, безопасность лестницы, теплоизоляцию и водоотвод с учётом местного климата. Авторы проекта — Orangeink Design, ландшафт выполнен Colbai Landscaping.`,"https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7706-02/joshua-valley-house","Фото: Ryan Fung Photography; пресс-материалы Orangeink Design / v2com.","orangeink-joshua-valley-house","Завершён в апреле 2022 года · пресс-публикация 13 ноября 2026","2026-11-30");
+Object.assign(articles.at(-1),{"sources":[{"title":"Orangeink Design: Joshua Valley House, пресс-набор от 13 ноября 2026","url":"https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7706-02/joshua-valley-house"}],"imageAlt":"Столовая и кухня с выходом во двор.","categories":["architecture","designers"]});
 export const candidates=[
 ...articles.map(a=>({title:a.title,url:a.source,status:'published',article:a.id})),
 {title:'RP02 House / Cornetta',url:'https://www.archdaily.com/1184814/rp02-house-cornetta-arquitetura',status:'reserve',reason:'Построен в 2022; оставить для тематической подборки.'},
