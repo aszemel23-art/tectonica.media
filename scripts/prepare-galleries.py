@@ -62,7 +62,7 @@ def prepare(item):
             if attempt == 2: raise
             time.sleep(2)
 
-items = list({item['id']: item for item in [*[{**item, 'id': image_id} for image_id, item in previous.items()], *[i for gallery in manifest['articles'].values() for i in gallery], *manifest.get('covers', [])]}.values())
+items = list({item['id']: item for item in [*[{**item, 'id': image_id} for image_id, item in previous.items() if item.get('url')], *[i for gallery in manifest['articles'].values() for i in gallery], *manifest.get('covers', [])]}.values())
 with ThreadPoolExecutor(max_workers=4) as pool:
     result = dict(pool.map(prepare,items))
 extra_ids = {image_id for entries in extra_files.values() for image_id in entries}
