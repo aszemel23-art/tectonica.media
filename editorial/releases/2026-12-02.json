@@ -1,0 +1,1366 @@
+{
+  "date": "2026-12-02",
+  "window": "1–2 декабря 2026, Новосибирск",
+  "intro": "Восемь материалов — о доме в лесу, переустроенном складе, городских предметах и двух выставочных историях. Даты пресс-публикаций, наград и завершения проектов разведены по текстам.",
+  "featured": {
+    "lead": "muuk-oconnor-residence-2026",
+    "secondary": "atelier-write-unravel-2026",
+    "stories": [
+      "trocadero-east-gardens-2026",
+      "minimal-pedal4-2026",
+      "meljac-damier-rgb-2026",
+      "designto-festival-2027",
+      "design-to-between-flood-and-forgetting-2027",
+      "eclos-capsule-collection-2027"
+    ]
+  },
+  "editorialPicks": [
+    {
+      "id": "muuk-oconnor-residence-2026",
+      "time": "4 минуты",
+      "reason": "Дом MUUK интересно смотреть через его посадку в лесу: дерево, бетон, стекло и отдельное крыло работают как одна спокойная композиция."
+    },
+    {
+      "id": "atelier-write-unravel-2026",
+      "time": "5 минут",
+      "reason": "В салоне подвижные зеркала, розетки и свет встроены в ежедневную работу, поэтому зал меняет режим без новой системы перегородок."
+    },
+    {
+      "id": "trocadero-east-gardens-2026",
+      "time": "4 минуты",
+      "reason": "Проект под Трокадеро показывает, как вернуть старый служебный проход в использование, сначала решив вопросы воды, швов и исторических материалов."
+    },
+    {
+      "id": "minimal-pedal4-2026",
+      "time": "4 минуты",
+      "reason": "Pedal 4 предлагает промежуточный формат для городской доставки, а измеримые характеристики и заявленные компанией результаты разделены."
+    }
+  ],
+  "featurePitches": [
+    {
+      "article": "muuk-oconnor-residence-2026",
+      "title": "Дом и лесной участок: где проходит граница",
+      "text": "Сравнить решения MUUK с российскими загородными домами: как посадка, существующие деревья и открытые террасы меняют планировку."
+    },
+    {
+      "article": "atelier-write-unravel-2026",
+      "title": "Пересобираемый интерьер без передвижных стен",
+      "text": "Разобрать с инженером рельсовые системы, электрические точки и свет в небольших салонах, студиях и мастерских."
+    }
+  ],
+  "radar": {
+    "title": "Что мы увидели раньше рынка",
+    "subtitle": "Гибкость интерьера начинается с оборудования",
+    "text": "Гипотеза, а не доказанная тенденция: небольшим общественным и коммерческим пространствам может быть проще менять режим через подвижные рабочие элементы, чем через трансформируемые стены. В этом выпуске есть один выразительный пример — салон unravel; чтобы говорить о тенденции, нужны сопоставимые проекты, эксплуатационные данные, акустика и оценка обслуживания.",
+    "sources": [
+      {
+        "title": "ATELIER WRITE: unravel, пресс-кит от 1 декабря 2026",
+        "url": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change"
+      }
+    ]
+  },
+  "rubricReview": {
+    "checked": [
+      "architecture",
+      "interiors",
+      "designers",
+      "landscape",
+      "objects",
+      "furniture",
+      "lighting",
+      "materials",
+      "technology",
+      "exhibitions",
+      "people"
+    ],
+    "results": {
+      "architecture": {
+        "previousLatestPublication": "2026-11-30",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "muuk-oconnor-residence-2026",
+          "atelier-write-unravel-2026",
+          "trocadero-east-gardens-2026"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике архитектура размещено 3 содержательно относящихся материалов."
+      },
+      "interiors": {
+        "previousLatestPublication": "2026-11-30",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "muuk-oconnor-residence-2026",
+          "atelier-write-unravel-2026"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике интерьеры размещено 2 содержательно относящихся материалов."
+      },
+      "designers": {
+        "previousLatestPublication": "2026-11-30",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "muuk-oconnor-residence-2026",
+          "minimal-pedal4-2026",
+          "atelier-write-unravel-2026",
+          "trocadero-east-gardens-2026",
+          "meljac-damier-rgb-2026",
+          "designto-festival-2027",
+          "design-to-between-flood-and-forgetting-2027",
+          "eclos-capsule-collection-2027"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике дизайнеры и бюро размещено 8 содержательно относящихся материалов."
+      },
+      "landscape": {
+        "previousLatestPublication": "2026-11-25",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "muuk-oconnor-residence-2026",
+          "trocadero-east-gardens-2026"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике сады и ландшафт размещено 2 содержательно относящихся материалов."
+      },
+      "objects": {
+        "previousLatestPublication": "2026-11-25",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "minimal-pedal4-2026",
+          "meljac-damier-rgb-2026",
+          "eclos-capsule-collection-2027"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике предметы размещено 3 содержательно относящихся материалов."
+      },
+      "furniture": {
+        "previousLatestPublication": "2026-11-25",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "atelier-write-unravel-2026",
+          "trocadero-east-gardens-2026",
+          "eclos-capsule-collection-2027"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике мебель размещено 3 содержательно относящихся материалов."
+      },
+      "lighting": {
+        "previousLatestPublication": "2026-11-25",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "trocadero-east-gardens-2026",
+          "meljac-damier-rgb-2026"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике свет размещено 2 содержательно относящихся материалов."
+      },
+      "materials": {
+        "previousLatestPublication": "2026-11-24",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "muuk-oconnor-residence-2026",
+          "trocadero-east-gardens-2026",
+          "meljac-damier-rgb-2026",
+          "eclos-capsule-collection-2027"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике материалы размещено 4 содержательно относящихся материалов."
+      },
+      "technology": {
+        "previousLatestPublication": "2026-11-24",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "minimal-pedal4-2026",
+          "meljac-damier-rgb-2026"
+        ],
+        "note": "Проверены новые пресс-источники, даты публикации и повторы; в рубрике технологии размещено 2 содержательно относящихся материалов."
+      },
+      "exhibitions": {
+        "previousLatestPublication": "2026-11-24",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "designto-festival-2027",
+          "design-to-between-flood-and-forgetting-2027"
+        ],
+        "note": "Проверены два разных материала программы DesignTO: фестивальный анонс и отдельная выставка Between Flood and Forgetting; пресс-кит датирован 30 ноября 2026, даты события указаны отдельно."
+      },
+      "people": {
+        "previousLatestPublication": "2026-11-24",
+        "latestPublication": "2026-12-02",
+        "added": [
+          "minimal-pedal4-2026",
+          "atelier-write-unravel-2026",
+          "designto-festival-2027",
+          "design-to-between-flood-and-forgetting-2027",
+          "eclos-capsule-collection-2027"
+        ],
+        "note": "В выпуске представлены авторские команды и дизайнеры за работами: MUUK, Minimal, ATELIER WRITE, Chartier+Corbasson и участники DesignTO."
+      }
+    },
+    "sourcesChecked": [
+      "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+      "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+      "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+      "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+      "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+      "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "https://style.rbc.ru/items/6b054d41471a29e136e8f83c"
+    ],
+    "notes": [
+      "Дата публикации статьи на сайте TECTONICA — 2 декабря; дата публикации проекта, награды или события указана отдельно.",
+      "В российских поисковых результатах найден обзор пяти студий, но это не первичный источник нового проекта; права на фотографии проектов не подтверждены, поэтому кадры из чужой статьи не использованы."
+    ]
+  },
+  "articles": [
+    {
+      "id": "muuk-oconnor-residence-2026",
+      "title": "Дом среди деревьев, которому не нужно спорить с лесом",
+      "category": "architecture",
+      "categories": [
+        "interiors",
+        "landscape",
+        "designers",
+        "materials"
+      ],
+      "format": "Проект",
+      "place": "Бромон, Канада",
+      "dek": "В доме MUUK архитектура начинается с лесного участка: дерево, бетон и стекло собрали в тихую композицию.",
+      "body": "MUUK architecture выпустило пресс-серию о доме O’Connor Residence 1 декабря 2026 года. Сам дом завершили ещё в 2024-м, поэтому речь не о недавнем открытии, а о новой публикации проекта. Он стоит в лесу в Бромоне, в Квебеке; площадь — около 232 м².\n\nВместо одного цельного объёма здесь встречаются две разные конструкции: деревянная часть пересекается с массивным бетонным корпусом, а остекление смягчает границу между ними. Входной проём сразу направляет взгляд к лесу. Жилые комнаты выходят на террасы, а главная спальня вынесена в перпендикулярное крыло над склоном.\n\nВнутри авторы оставили спокойную палитру и большие окна. Это не просто «вид на природу»: положение дома, прозрачный вход и отдельное крыло делают лес частью маршрута по дому, не превращая его в декорацию за стеклом.\n\nКоллеге стоит показать посадку здания и то, как одна композиция собирает разные материалы и частную жизнь. Для российского проекта полезен сам ход: сначала разобраться в рельефе и деревьях, а уже потом выбирать, где дому быть глухим, а где открываться участку.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+      "sources": [
+        {
+          "title": "MUUK architecture: O’Connor Residence, пресс-кит от 1 декабря 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence"
+        }
+      ],
+      "image": "muuk-oconnor-residence-2026",
+      "imageAlt": "Дом O’Connor Residence в лесном окружении",
+      "event": "Пресс-публикация 1 декабря 2026 · построен в 2024 году",
+      "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com.",
+      "imageReview": {
+        "sourceImageCount": 9,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+        "note": "Проверены все 9 изображения; в статью включена полная фотосерия пресс-кита."
+      },
+      "gallery": [
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124810/preview_5621-4_124810_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124811/preview_5621-4_124811_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-03",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124812/preview_5621-4_124812_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-04",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124813/preview_5621-4_124813_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-05",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124814/preview_5621-4_124814_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-06",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124815/preview_5621-4_124815_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-07",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124816/preview_5621-4_124816_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        },
+        {
+          "id": "gallery-muuk-oconnor-residence-2026-08",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124817/preview_5621-4_124817_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+        }
+      ]
+    },
+    {
+      "id": "minimal-pedal4-2026",
+      "title": "Грузовой велосипед вместо фургона — для тех коротких поездок, где он мешает",
+      "category": "technology",
+      "categories": [
+        "objects",
+        "designers",
+        "people"
+      ],
+      "format": "Дизайн",
+      "place": "Лондон, Великобритания",
+      "dek": "Четырёхколёсный Pedal 4 везёт до 300 кг и помещается на велополосе; его авторы уже проверяют машину в доставке.",
+      "body": "1 декабря бюро Minimal опубликовало новый пресс-кит о Pedal 4. Сам грузовой электровелосипед получил награду Dezeen Awards 2026 ещё 16 ноября — это важно не перепутать с датой публикации. Машина уже работает у партнёров по доставке; компания сообщает, что её парк прошёл более 100 000 км.\n\nУ Pedal 4 четыре колеса, передняя подвеска, грузовой объём 2,5 м³ и заявленная грузоподъёмность 300 кг. Ширина — один метр, поэтому машина рассчитана на велосипедную инфраструктуру и улицы, куда фургон не проедет. Две сменные батареи дают заявленный запас хода до 60 км.\n\nВ лондонских испытаниях Minimal насчитала на 36% больше доставок в час по сравнению с фургонами. Это показатель компании, а не независимое сравнительное исследование; без описания маршрутов, грузов и условий его нельзя переносить на любой город.\n\nИнтерес здесь в точной задаче: не заменить весь грузовой транспорт, а убрать фургон с коротких маршрутов и из тесных улиц. Для российских городов сначала пришлось бы проверить правила движения, сервис батарей и зимнюю эксплуатацию, но сама промежуточная категория между велосипедом и машиной заслуживает внимания.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+      "sources": [
+        {
+          "title": "Minimal: Pedal 4, пресс-кит от 1 декабря 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year"
+        }
+      ],
+      "image": "minimal-pedal4-2026",
+      "imageAlt": "Четырёхколёсный грузовой велосипед Pedal 4",
+      "event": "Публикация пресс-кита 1 декабря 2026 · награда объявлена 16 ноября 2026",
+      "credit": "Фото: Minimal; пресс-материалы Minimal / v2com.",
+      "imageReview": {
+        "sourceImageCount": 12,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+        "note": "Проверены все 12 изображения; в статью включена полная фотосерия пресс-кита."
+      },
+      "gallery": [
+        {
+          "id": "gallery-minimal-pedal4-2026-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124651/preview_8004-1_124651_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124649/preview_8004-1_124649_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-03",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124657/preview_8004-1_124657_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-04",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124648/preview_8004-1_124648_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-05",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124650/preview_8004-1_124650_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-06",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124646/preview_8004-1_124646_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-07",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124647/preview_8004-1_124647_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-08",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124656/preview_8004-1_124656_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-09",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124652/preview_8004-1_124652_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-10",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124653/preview_8004-1_124653_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        },
+        {
+          "id": "gallery-minimal-pedal4-2026-11",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124655/preview_8004-1_124655_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+        }
+      ]
+    },
+    {
+      "id": "atelier-write-unravel-2026",
+      "title": "Парикмахерская, которую можно каждый день пересобрать",
+      "category": "interiors",
+      "categories": [
+        "architecture",
+        "designers",
+        "furniture",
+        "people"
+      ],
+      "format": "Интерьер",
+      "place": "Токио, Япония",
+      "dek": "ATELIER WRITE сохранило каркас бывшего склада, а рабочие зеркала и полки подвесило на рельсы.",
+      "body": "В районе Киёсуми-Сиракава в Токио ATELIER WRITE превратило бывший склад пиломатериалов в парикмахерскую unravel. Помещение площадью 350 м² открылось в марте 2026 года; пресс-кит с полной фотосерией бюро опубликовало 1 декабря.\n\nГлавное решение — не делить большой зал на отдельные комнаты. Зеркала и полки с розетками подвешены к потолочным рельсам. В обычный день они собираются в рабочие места; если салону нужно место для семинара, съёмки или небольшого события, оборудование отодвигают к стенам.\n\nРельсы проектировали вместе со светом: точки остановки зеркал совпадают с возможными планировками, а электричество подведено в нужных местах. Существующий стальной каркас оставили открытым, а складские стеллажи приспособили под стойку и мойку. Улица тоже остаётся в разговоре с интерьером: бывший проём ворот заменили остеклённой стальной рамой.\n\nВ этом салоне гибкость заложена в рабочих предметах, а не в сложной системе перегородок. Для небольшой студии или мастерской в России это понятный приём, если заранее решить, как перемещаются мебель, свет и кабели. В галерею включены все 25 материалов пресс-кита: фотографии, аксонометрии, план и разрез.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+      "sources": [
+        {
+          "title": "ATELIER WRITE: unravel, пресс-кит от 1 декабря 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change"
+        }
+      ],
+      "image": "atelier-write-unravel-2026",
+      "imageAlt": "Парикмахерская unravel в бывшем токийском складе",
+      "event": "Пресс-публикация 1 декабря 2026 · завершён в марте 2026 года",
+      "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com.",
+      "imageReview": {
+        "sourceImageCount": 25,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+        "note": "Проверены все 25 изображения; в статью включена полная фотосерия пресс-кита."
+      },
+      "gallery": [
+        {
+          "id": "gallery-atelier-write-unravel-2026-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124776/preview_8003-1_124776_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124778/preview_8003-1_124778_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-03",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124727/preview_8003-1_124727_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Suspended mirrors define the styling area within the existing warehouse structure.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-04",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124728/preview_8003-1_124728_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "A translucent curtain encloses the private styling area.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-05",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124729/preview_8003-1_124729_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "The suspended shelving unit can be moved by hand along overhead rails.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-06",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124730/preview_8003-1_124730_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-07",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124731/preview_8003-1_124731_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "The same space configured for everyday salon use.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-08",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124732/preview_8003-1_124732_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "A styling station in use alongside the original steel staircase and glazed street frontage.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-09",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124733/preview_8003-1_124733_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-10",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124734/preview_8003-1_124734_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-11",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124735/preview_8003-1_124735_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Configuration for pop-up events.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-12",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124736/preview_8003-1_124736_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-13",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124769/preview_8003-1_124769_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-14",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124772/preview_8003-1_124772_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-15",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124780/preview_8003-1_124780_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Electrical outlets are integrated into the suspended mirror units.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-16",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124784/preview_8003-1_124784_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Chamfered edges reveal the layers of the plywood seating units.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-17",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124785/preview_8003-1_124785_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-18",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124786/preview_8003-1_124786_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-19",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124787/preview_8003-1_124787_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "The salon interior remains visible from the street after dark.",
+          "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-20",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124788/preview_8003-1_124788_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Axonometric drawing – Salon configuration",
+          "credit": "Схема: ATELIER WRITE; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-21",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124789/preview_8003-1_124789_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Axonometric drawing – Open-space configuration",
+          "credit": "Схема: ATELIER WRITE; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-22",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124790/preview_8003-1_124790_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Axonometric drawing – Alternative open-space configuration",
+          "credit": "Схема: ATELIER WRITE; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-23",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124791/preview_8003-1_124791_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Ground floor plan",
+          "credit": "Схема: ATELIER WRITE; пресс-материалы ATELIER WRITE / v2com."
+        },
+        {
+          "id": "gallery-atelier-write-unravel-2026-24",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124792/preview_8003-1_124792_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+          "caption": "Longitudinal section",
+          "credit": "Схема: ATELIER WRITE; пресс-материалы ATELIER WRITE / v2com."
+        }
+      ]
+    },
+    {
+      "id": "trocadero-east-gardens-2026",
+      "title": "Под садами Трокадеро старый служебный проход приспособили для новой жизни",
+      "category": "landscape",
+      "categories": [
+        "architecture",
+        "furniture",
+        "lighting",
+        "materials",
+        "designers"
+      ],
+      "format": "Проект",
+      "place": "Париж, Франция",
+      "dek": "В подземном переходе сохранили кремень и розовый бетон, а новую сталь оставили явно современной.",
+      "body": "Пресс-кит Chartier+Corbasson от 1 декабря рассказывает о подземном проходе в садах Трокадеро. Дата завершения в нём не указана, поэтому не выдаём публикацию за новость о недавнем открытии. В 1930-е переход строили как часть ансамбля зданий по обе стороны садов; позже он служил складом городской уборочной службы.\n\nКоманда предлагает новое использование открытого, хорошо проветриваемого пространства и добавляет один новый материал — нержавеющую сталь. Ею выполнены новые элементы и желобки, которые собирают воду под нагруженной дорогой. Существующий розовый бетон расчистили и восстановили, стыки в стенах из кремня заново заполнили, а для стеклянных куполов изготовили блоки по исходному формату и фактуре.\n\nНа входе поставили раздвижную решётку из кортеновской стали; в неё встроена скамья. Свет спрятан в нижней части конструкции так, чтобы подчеркнуть исторические поверхности и не добавлять лишних видимых приборов.\n\nСильная часть проекта — не новая форма, а точная работа с тем, что уже есть: сначала вода, швы и нагрузка от дороги, затем свет и новая сталь. Это стоит показать коллегам, которые работают с городскими переходами и служебными пространствами. Российский вывод здесь практический: обследование и водоотвод могут определить качество приспособления сильнее, чем эффектная отделка.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+      "sources": [
+        {
+          "title": "Chartier+Corbasson: Olympics Utilities of the Trocadéro East Gardens, пресс-кит от 1 декабря 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis"
+        }
+      ],
+      "image": "trocadero-east-gardens-2026",
+      "imageAlt": "Подземный проход в садах Трокадеро",
+      "event": "Пресс-публикация 1 декабря 2026 · дата завершения не указана",
+      "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com.",
+      "imageReview": {
+        "sourceImageCount": 13,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+        "note": "Проверены все 13 изображения; в статью включена полная фотосерия пресс-кита."
+      },
+      "gallery": [
+        {
+          "id": "gallery-trocadero-east-gardens-2026-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124713/preview_8006-1_124713_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124715/preview_8006-1_124715_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-03",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124716/preview_8006-1_124716_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-04",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124717/preview_8006-1_124717_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-05",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124718/preview_8006-1_124718_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-06",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124719/preview_8006-1_124719_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-07",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124721/preview_8006-1_124721_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-08",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124722/preview_8006-1_124722_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-09",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124723/preview_8006-1_124723_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-10",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124724/preview_8006-1_124724_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-11",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124725/preview_8006-1_124725_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        },
+        {
+          "id": "gallery-trocadero-east-gardens-2026-12",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124726/preview_8006-1_124726_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+          "caption": "Отдельная подпись к кадру в пресс-ките не указана.",
+          "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+        }
+      ]
+    },
+    {
+      "id": "meljac-damier-rgb-2026",
+      "title": "У выключателей Meljac появилась цветная подсветка кнопок и пиктограмм",
+      "category": "objects",
+      "categories": [
+        "lighting",
+        "technology",
+        "materials",
+        "designers"
+      ],
+      "format": "Предмет",
+      "place": "Париж, Франция",
+      "dek": "Обновлённая серия Damier сочетает латунные панели, RGB-подсветку и короткий ход кнопок.",
+      "body": "1 декабря Meljac представила обновление серии Damier. На латунных панелях теперь можно подсвечивать цветом и сами кнопки, и выгравированные пиктограммы; доступны пять форм клавиш и 29 вариантов отделки.\n\nКороткий ход кнопки рассчитан на более быстрое тактильное срабатывание. Производитель указывает совместимость с KNX и Crestron, то есть переключатели можно включать в системы автоматизации; при этом серия подходит и для обычной электрики.\n\nНабор пресс-фото показывает три варианта: пример цветной подсветки, кнопки на латуни Light Bronze и отделку Canon de fusil sablé. Это материал производителя, а не независимый тест удобства или долговечности.\n\nВ проектировании интерьера здесь важна связка интерфейса и света: цвет помогает различать функции, но должен быть согласован со сценарием помещения и системой управления. Перед спецификацией для российского объекта отдельно проверьте доступность компонентов, протоколы и сервис.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+      "sources": [
+        {
+          "title": "Meljac: обновление коллекции Damier, пресс-кит от 1 декабря 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience"
+        }
+      ],
+      "image": "meljac-damier-rgb-2026",
+      "imageAlt": "Латунные выключатели Damier с цветной подсветкой",
+      "event": "Публикация об обновлении коллекции 1 декабря 2026",
+      "credit": "Фото: Meljac; пресс-материалы Meljac / v2com.",
+      "imageReview": {
+        "sourceImageCount": 3,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+        "note": "Проверены все 3 изображения; в статью включена полная фотосерия пресс-кита."
+      },
+      "gallery": [
+        {
+          "id": "gallery-meljac-damier-rgb-2026-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124796/preview_2630-24_124796_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+          "caption": "Two flush buttons, brass Light Bronze finish",
+          "credit": "Фото: Meljac; пресс-материалы Meljac / v2com."
+        },
+        {
+          "id": "gallery-meljac-damier-rgb-2026-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124797/preview_2630-24_124797_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+          "caption": "Brass with Canon de fusil sablé finish",
+          "credit": "Фото: Meljac; пресс-материалы Meljac / v2com."
+        }
+      ]
+    },
+    {
+      "id": "designto-festival-2027",
+      "title": "DesignTO задаёт вопрос о местах, которые мы делим с другими",
+      "category": "exhibitions",
+      "categories": [
+        "designers",
+        "people"
+      ],
+      "format": "Анонс программы",
+      "place": "Торонто, Канада",
+      "dek": "Фестиваль пройдёт 22–31 января 2027 года; в программе больше ста бесплатных выставок, инсталляций и встреч.",
+      "body": "30 ноября DesignTO объявил программу 17-го фестиваля, который пройдёт в Торонто с 22 по 31 января 2027 года. Главный вопрос сформулирован просто: как проектировать места, которыми мы пользуемся вместе — от дома и района до улицы и города.\n\nОрганизаторы обещают больше ста бесплатных выставок, инсталляций, лекций, прогулок и мастерских. Открытие назначено в Gardiner Museum. В программе соседствуют предметные коллекции, проекты об общедоступном жилье, выставки о ремесле и обсуждения доступности городской среды.\n\nЭто не только календарь событий. Отдельные проекты предлагают посмотреть на дизайн через совместное пользование: кто чувствует себя желанным гостем, может ли человек с инвалидностью говорить и действовать на своих условиях, где встречаются дом, район и город.\n\nДля архитекторов и дизайнеров в России полезно следить за такими программами как за открытым архивом малых идей: у выставки или разговора может быть практический масштаб, который не всегда видно в большой стройке. В галерее сохранены все 29 изображений пресс-подборки и их авторские кредиты.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "sources": [
+        {
+          "title": "DesignTO 2027: пресс-кит от 30 ноября 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027"
+        }
+      ],
+      "image": "designto-festival-2027",
+      "imageAlt": "Фестиваль DesignTO 2027 и работы участников программы",
+      "event": "22–31 января 2027 · анонсирован 30 ноября 2026",
+      "credit": "Фото: aftermodern.lab; пресс-материалы DesignTO / v2com.",
+      "imageReview": {
+        "sourceImageCount": 29,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+        "note": "Проверены все 29 изображения; в статью включена полная фотосерия пресс-кита."
+      },
+      "gallery": [
+        {
+          "id": "gallery-designto-festival-2027-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124683/preview_1607-19_124683_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Pressed into Palms'",
+          "credit": "Фото: Nour Bishouty; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124685/preview_1607-19_124685_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "‘What Do Rivers Dream’, 2026 - 'Between Flood and Forgetting'",
+          "credit": "Фото: Courtesy of Alize Zorlutuna; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-03",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124686/preview_1607-19_124686_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "‘Crushed’, 2024 - 'Between Flood and Forgetting'",
+          "credit": "Фото: Courtesy of Amy Snider; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-04",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124687/preview_1607-19_124687_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Detail of ‘Belly of a Glacier’ - 'Between Flood and Forgetting'",
+          "credit": "Фото: Ohan Breiding; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-05",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124689/preview_1607-19_124689_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Designing for 2030: Creating Products, Spaces, and Tech for Canada’s Aging Population'",
+          "credit": "Фото: Courtesy of the organizer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-06",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124690/preview_1607-19_124690_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Designing for 2030: Creating Products, Spaces, and Tech for Canada’s Aging Population'",
+          "credit": "Фото: Courtesy of the organizer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-07",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124691/preview_1607-19_124691_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Ēclos Capsule Collection - Design by Christopher Cornecelli",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-08",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124692/preview_1607-19_124692_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Ēclos Capsule Collection - Design by Christopher Cornecelli",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-09",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124693/preview_1607-19_124693_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Ēclos Capsule Collection - Design by Nicole Marion.",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-10",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124688/preview_1607-19_124688_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Casson founders: Megan Cassidy and Jane Son - 'Casson: 10 Years. 10 Vignettes.'",
+          "credit": "Фото: Courtesy of Casson; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-11",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124694/preview_1607-19_124694_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "A curated display of architectural hardware at the Casson Hardware Studio",
+          "credit": "Фото: Courtesy of Casson; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-12",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124695/preview_1607-19_124695_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Devil's Glen Residence by StudioAC - 'Félix Michaud x StudioAC — New perspectives on early collaborations'",
+          "credit": "Фото: Félix Michaud; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-13",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124696/preview_1607-19_124696_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Housing on the Line'",
+          "credit": "Фото: Aron Lorincz Ateliers; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-14",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124697/preview_1607-19_124697_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'how do we (speak) like a palace: a deep listening session'",
+          "credit": "Фото: Hand drawn collage cut drawings by Winnie Truong. Graphic design by Vicky Lee.; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-15",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124699/preview_1607-19_124699_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Human by Design'",
+          "credit": "Фото: Photos courtesy of the speakers; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-16",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124698/preview_1607-19_124698_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Work by Nicholas Sangaré - 'Human by Design'",
+          "credit": "Фото: Katya Konioukhova.; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-17",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124700/preview_1607-19_124700_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Itemized'",
+          "credit": "Фото: Studio Drum; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-18",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124701/preview_1607-19_124701_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'kita semua (all of us)'",
+          "credit": "Фото: Courtesy of Kristi Chen; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-19",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124702/preview_1607-19_124702_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Luminous Vessels' - Dar Proyectos, 2024",
+          "credit": "Фото: Courtesy of the artist.; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-20",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124703/preview_1607-19_124703_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "MSDS Studio - 'In the Making: Exploring the MSDS Studio and RBW Collaboration'",
+          "credit": "Фото: Courtesy of MSDS; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-21",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124704/preview_1607-19_124704_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Plate designs - 'One Lovely Hour: designing for dementia dinner and student exhibition'",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-22",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124705/preview_1607-19_124705_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'One Lovely Hour: designing for dementia dinner and student exhibition'",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-23",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124706/preview_1607-19_124706_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Chess Table & Stools, by Dylan Moore Designed in collaboration with Daniel Caesar and Alex Sowinski - 'Reading the Grain'",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-24",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124707/preview_1607-19_124707_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Work by Songshu Liu - 'Reading the Grain'",
+          "credit": "Фото: Courtesy of the artist; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-25",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124708/preview_1607-19_124708_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "The redesigned Collections Gallery showcases the Gardiner Museum’s ceramic collection through thoughtfully designed vitrines that support the viewing and appreciation of the works. -'Reimagine the Museum Experience'",
+          "credit": "Фото: Salina Kassam; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-26",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124709/preview_1607-19_124709_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Shipping Not Included'",
+          "credit": "Фото: Courtesy Studio Wombling and Sheeep Studio; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-27",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124710/preview_1607-19_124710_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Tassel by Lambert & Fils and Guillaume Sasseville'",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-designto-festival-2027-28",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124711/preview_1607-19_124711_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'The Reflector Talk + Origami Workshop'",
+          "credit": "Фото: Kurtis Chen; пресс-материалы DesignTO / v2com."
+        }
+      ]
+    },
+    {
+      "id": "design-to-between-flood-and-forgetting-2027",
+      "title": "Девять художников говорят о климатической утрате через предметы и образы",
+      "category": "exhibitions",
+      "categories": [
+        "designers",
+        "people"
+      ],
+      "format": "Выставка",
+      "place": "Торонто, Канада",
+      "dek": "Between Flood and Forgetting соберёт работы о том, что меняется, исчезает и остаётся с нами на фоне климатического кризиса.",
+      "body": "В программе DesignTO 2027 есть групповая выставка Between Flood and Forgetting. По описанию организаторов, девять художников исследуют личный опыт климатических изменений, экологическое горе и утрату среды — вопрос не только о будущем, но и о том, что люди уже переживают.\n\nВ пресс-подборке для выставки есть три работы: What Do Rivers Dream (2026) Ализе Зорлутуны, Crushed (2024) Эми Снайдер и деталь Belly of a Glacier Охана Брайдинга. Подписи не раскрывают их материалы и устройство, поэтому не будем придумывать, что именно изображено; фотографии дают возможность увидеть сами работы и авторские решения.\n\nНас здесь интересует сочетание темы с конкретными визуальными свидетельствами: выставка не сводит климатический разговор к графикам и лозунгам, а собирает разные художественные ответы. Это повод показать коллегам, как дизайн-программа может говорить о потере места через отдельные объекты и материалы.\n\nВыставка входит в фестиваль DesignTO, который пройдёт 22–31 января 2027 года. В эту статью включены все три кадра, непосредственно относящиеся к Between Flood and Forgetting; остальные изображения общего пресс-кита перечислены как не относящиеся к этой выставке.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "sources": [
+        {
+          "title": "DesignTO 2027: программа и пресс-подборка выставки Between Flood and Forgetting, 30 ноября 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027"
+        }
+      ],
+      "image": "design-to-between-flood-and-forgetting-2027",
+      "imageAlt": "Работы участников выставки Between Flood and Forgetting",
+      "event": "Выставка в рамках DesignTO, 22–31 января 2027",
+      "credit": "Фото: Courtesy of Alize Zorlutuna; пресс-материалы DesignTO / v2com.",
+      "imageReview": {
+        "sourceImageCount": 29,
+        "excluded": [
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124684/preview_1607-19_124684_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124683/preview_1607-19_124683_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124689/preview_1607-19_124689_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124690/preview_1607-19_124690_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124691/preview_1607-19_124691_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124692/preview_1607-19_124692_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124693/preview_1607-19_124693_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124688/preview_1607-19_124688_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124694/preview_1607-19_124694_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124695/preview_1607-19_124695_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124696/preview_1607-19_124696_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124697/preview_1607-19_124697_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124699/preview_1607-19_124699_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124698/preview_1607-19_124698_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124700/preview_1607-19_124700_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124701/preview_1607-19_124701_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124702/preview_1607-19_124702_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124703/preview_1607-19_124703_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124704/preview_1607-19_124704_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124705/preview_1607-19_124705_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124706/preview_1607-19_124706_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124707/preview_1607-19_124707_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124708/preview_1607-19_124708_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124709/preview_1607-19_124709_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124710/preview_1607-19_124710_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124711/preview_1607-19_124711_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает выставку Between Flood and Forgetting."
+          }
+        ],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+        "note": "Проверены все 29 изображения пресс-подборки; включены все 3 кадра по теме, остальные 26 кадра перечислены как не относящиеся к этой статье."
+      },
+      "gallery": [
+        {
+          "id": "gallery-design-to-between-flood-and-forgetting-2027-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124686/preview_1607-19_124686_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "‘Crushed’, 2024 - 'Between Flood and Forgetting'",
+          "credit": "Фото: Courtesy of Amy Snider; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-design-to-between-flood-and-forgetting-2027-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124687/preview_1607-19_124687_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "Detail of ‘Belly of a Glacier’ - 'Between Flood and Forgetting'",
+          "credit": "Фото: Ohan Breiding; пресс-материалы DesignTO / v2com."
+        }
+      ]
+    },
+    {
+      "id": "eclos-capsule-collection-2027",
+      "title": "Пять дизайнеров исследуют одну минеральную поверхность в предметах и мебели",
+      "category": "materials",
+      "categories": [
+        "objects",
+        "furniture",
+        "designers",
+        "people"
+      ],
+      "format": "Коллекция",
+      "place": "Торонто, Канада",
+      "dek": "В Eclos Capsule Collection участники DesignTO исследуют одну новую минеральную поверхность в предметах и мебели.",
+      "body": "Ещё один проект программы DesignTO — Ēclos Capsule Collection. Пять канадских дизайнеров сделали по одной работе из новой минеральной поверхности, которую представляет производитель Cosentino. В пресс-подборке показаны, среди прочего, предметы Кристофера Корнсели и Николь Марион.\n\nСмысл подборки — не в обещании, что материал подходит для всего. Интереснее сравнить, как один материал ведёт себя в разных формах и задачах: что авторы оставляют на виду, где используют фактуру и как сочетают поверхность с мебелью или объектом.\n\nПока это выставочная демонстрация и заявление участников, а не независимое исследование прочности, ремонтопригодности или экологического следа. Для реального проекта в России потребуются спецификация, испытания, происхождение сырья и условия обработки.\n\nВ статье — все три кадра, посвящённые Ēclos Capsule Collection. Остальные изображения пресс-кита относятся к другим событиям и работам DesignTO, поэтому не включены в эту галерею.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "sources": [
+        {
+          "title": "DesignTO 2027: Ēclos Capsule Collection, пресс-кит от 30 ноября 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027"
+        }
+      ],
+      "image": "eclos-capsule-collection-2027",
+      "imageAlt": "Предметы Ēclos Capsule Collection из минеральной поверхности",
+      "event": "Коллекция представлена в программе DesignTO 2027",
+      "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com.",
+      "imageReview": {
+        "sourceImageCount": 29,
+        "excluded": [
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124684/preview_1607-19_124684_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124683/preview_1607-19_124683_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124685/preview_1607-19_124685_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124686/preview_1607-19_124686_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124687/preview_1607-19_124687_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124689/preview_1607-19_124689_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124690/preview_1607-19_124690_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124688/preview_1607-19_124688_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124694/preview_1607-19_124694_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124695/preview_1607-19_124695_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124696/preview_1607-19_124696_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124697/preview_1607-19_124697_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124699/preview_1607-19_124699_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124698/preview_1607-19_124698_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124700/preview_1607-19_124700_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124701/preview_1607-19_124701_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124702/preview_1607-19_124702_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124703/preview_1607-19_124703_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124704/preview_1607-19_124704_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124705/preview_1607-19_124705_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124706/preview_1607-19_124706_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124707/preview_1607-19_124707_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124708/preview_1607-19_124708_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124709/preview_1607-19_124709_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124710/preview_1607-19_124710_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124711/preview_1607-19_124711_sc_v2com.jpg",
+            "reason": "Изображение относится к другому материалу пресс-подборки DesignTO и не показывает коллекцию Ēclos Capsule Collection."
+          }
+        ],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+        "note": "Проверены все 29 изображения пресс-подборки; включены все 3 кадра по теме, остальные 26 кадра перечислены как не относящиеся к этой статье."
+      },
+      "gallery": [
+        {
+          "id": "gallery-eclos-capsule-collection-2027-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124692/preview_1607-19_124692_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Ēclos Capsule Collection - Design by Christopher Cornecelli",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        },
+        {
+          "id": "gallery-eclos-capsule-collection-2027-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124693/preview_1607-19_124693_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+          "caption": "'Ēclos Capsule Collection - Design by Nicole Marion.",
+          "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "muuk-oconnor-residence-2026",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124809/preview_5621-4_124809_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+      "caption": "Дом O’Connor Residence в лесном окружении; отдельная подпись к кадру в пресс-ките не указана.",
+      "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com."
+    },
+    {
+      "id": "minimal-pedal4-2026",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124654/preview_8004-1_124654_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+      "caption": "Четырёхколёсный грузовой велосипед Pedal 4; отдельная подпись к кадру в пресс-ките не указана.",
+      "credit": "Фото: Minimal; пресс-материалы Minimal / v2com."
+    },
+    {
+      "id": "atelier-write-unravel-2026",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124782/preview_8003-1_124782_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+      "caption": "A glazed steel frame fills the former warehouse shutter opening.",
+      "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com."
+    },
+    {
+      "id": "trocadero-east-gardens-2026",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124714/preview_8006-1_124714_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+      "caption": "Подземный проход в садах Трокадеро; отдельная подпись к кадру в пресс-ките не указана.",
+      "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com."
+    },
+    {
+      "id": "meljac-damier-rgb-2026",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124795/preview_2630-24_124795_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+      "caption": "Example of backlighting",
+      "credit": "Фото: Meljac; пресс-материалы Meljac / v2com."
+    },
+    {
+      "id": "designto-festival-2027",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124684/preview_1607-19_124684_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "caption": "2027 DesignTO Festival",
+      "credit": "Фото: aftermodern.lab; пресс-материалы DesignTO / v2com."
+    },
+    {
+      "id": "design-to-between-flood-and-forgetting-2027",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124685/preview_1607-19_124685_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "caption": "‘What Do Rivers Dream’, 2026 - 'Between Flood and Forgetting'",
+      "credit": "Фото: Courtesy of Alize Zorlutuna; пресс-материалы DesignTO / v2com."
+    },
+    {
+      "id": "eclos-capsule-collection-2027",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124691/preview_1607-19_124691_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+      "caption": "'Ēclos Capsule Collection - Design by Christopher Cornecelli",
+      "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com."
+    }
+  ]
+}
