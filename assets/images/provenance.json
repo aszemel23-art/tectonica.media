@@ -3195,5 +3195,69 @@
     "credit": "Фото: Ryan Fung Photography; пресс-материалы Orangeink Design / v2com.",
     "width": 800,
     "height": 533
+  },
+  "muuk-oconnor-residence-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124809/preview_5621-4_124809_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124809/preview_5621-4_124809_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5621-04/o-connor-residence",
+    "credit": "Фото: Louis-Philippe Hay-Blanchette; пресс-материалы MUUK architecture / v2com.",
+    "width": 800,
+    "height": 450
+  },
+  "minimal-pedal4-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124654/preview_8004-1_124654_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124654/preview_8004-1_124654_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/8004-01/minimal-s-pedal-4-wins-dezeen-product-design-of-the-year",
+    "credit": "Фото: Minimal; пресс-материалы Minimal / v2com.",
+    "width": 800,
+    "height": 533
+  },
+  "atelier-write-unravel-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124782/preview_8003-1_124782_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124782/preview_8003-1_124782_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8003-01/unravel-a-hair-salon-designed-for-change",
+    "credit": "Фото: Kenta Hasegawa; пресс-материалы ATELIER WRITE / v2com.",
+    "width": 800,
+    "height": 533
+  },
+  "trocadero-east-gardens-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124714/preview_8006-1_124714_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124714/preview_8006-1_124714_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/8006-01/olympics-utilities-of-the-trocadero-east-gardensparis",
+    "credit": "Фото: Romain Meffre; пресс-материалы Chartier+Corbasson / v2com.",
+    "width": 800,
+    "height": 640
+  },
+  "meljac-damier-rgb-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124795/preview_2630-24_124795_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124795/preview_2630-24_124795_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-24/meljac-revamps-its-damier-collection-with-rgb-backlighting-and-a-more-responsive-tactile-experience",
+    "credit": "Фото: Meljac; пресс-материалы Meljac / v2com.",
+    "width": 800,
+    "height": 725
+  },
+  "designto-festival-2027": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124684/preview_1607-19_124684_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124684/preview_1607-19_124684_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+    "credit": "Фото: aftermodern.lab; пресс-материалы DesignTO / v2com.",
+    "width": 800,
+    "height": 467
+  },
+  "design-to-between-flood-and-forgetting-2027": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124685/preview_1607-19_124685_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124685/preview_1607-19_124685_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+    "credit": "Фото: Courtesy of Alize Zorlutuna; пресс-материалы DesignTO / v2com.",
+    "width": 800,
+    "height": 1067
+  },
+  "eclos-capsule-collection-2027": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124691/preview_1607-19_124691_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124691/preview_1607-19_124691_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027",
+    "credit": "Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com.",
+    "width": 800,
+    "height": 935
   }
 }
