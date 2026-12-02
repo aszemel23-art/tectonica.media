@@ -24,8 +24,16 @@ def prepare(item):
     image_id = item['id']
     if previous.get(image_id, {}).get('url') == item['url'] and all((out / f'{image_id}-{w}.webp').exists() for w in (640,1440)):
         entry = {**previous[image_id], **item}
+        base_path = out / f'{image_id}-1440.webp'
+        target_path = out / f'{image_id}-1080.webp'
+        if not target_path.exists():
+            with Image.open(base_path) as base:
+                target = base.copy()
+                if target.width > 1080:
+                    target = target.resize((1080, round(target.height * 1080 / target.width)), Image.Resampling.LANCZOS)
+                target.save(target_path, 'WEBP', quality=94, method=6)
         sizes = {}
-        for width in (640, 1440):
+        for width in (640, 1080, 1440):
             with Image.open(out / f'{image_id}-{width}.webp') as local:
                 sizes[str(width)] = [local.width, local.height]
         entry['sizes'] = sizes
@@ -42,11 +50,11 @@ def prepare(item):
             if min(im.size) < 200:
                 raise ValueError('Image too small: ' + image_id)
             sizes = {}
-            for width in (640,1440):
+            for width in (640,1080,1440):
                 target = im.copy()
                 if target.width > width:
                     target = target.resize((width,round(target.height*width/target.width)), Image.Resampling.LANCZOS)
-                target.save(out / f'{image_id}-{width}.webp','WEBP',quality=84,method=6)
+                target.save(out / f'{image_id}-{width}.webp','WEBP',quality=94,method=6)
                 sizes[str(width)] = list(target.size)
             print(image_id, im.size, flush=True)
             return image_id, {**item,'width':im.width,'height':im.height,'sizes':sizes}
@@ -54,7 +62,7 @@ def prepare(item):
             if attempt == 2: raise
             time.sleep(2)
 
-items = list({item['id']: item for item in [*[i for gallery in manifest['articles'].values() for i in gallery], *manifest.get('covers', [])]}.values())
+items = list({item['id']: item for item in [*[{**item, 'id': image_id} for image_id, item in previous.items()], *[i for gallery in manifest['articles'].values() for i in gallery], *manifest.get('covers', [])]}.values())
 with ThreadPoolExecutor(max_workers=4) as pool:
     result = dict(pool.map(prepare,items))
 extra_ids = {image_id for entries in extra_files.values() for image_id in entries}

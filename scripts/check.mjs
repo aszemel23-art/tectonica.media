@@ -6,7 +6,7 @@ assert.equal(fs.readFileSync(path.join(root,'CNAME'),'utf8').trim(),'tectonica.m
 assert.equal(new Set(articles.map(a=>a.id)).size,articles.length);
 // Published candidates accumulate with the archive, so only a lower bound remains meaningful here.
 assert(candidates.length>=20);
-for(const a of articles){assert(categories[a.category]);assert(new URL(a.source).protocol==='https:');assert(a.body.join(' ').length>100);assert(a.event);if(a.image){assert(a.credit);assert(fs.existsSync(path.join(root,'assets/images',a.image+'-1440.webp')));}}
+for(const a of articles){assert(categories[a.category]);assert(new URL(a.source).protocol==='https:');assert(a.body.join(' ').length>100);assert(a.event);if(a.image){assert(a.credit);assert(fs.existsSync(path.join(root,'assets/images',a.image+'-1080.webp')));assert(fs.existsSync(path.join(root,'assets/images',a.image+'-1440.webp')));}}
 assert.equal((fs.readFileSync(path.join(root,'feed.xml'),'utf8').match(/<item>/g)||[]).length,articles.length);
 const sitemap=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const locations=[...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(m=>m[1]);

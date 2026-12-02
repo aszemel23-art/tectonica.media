@@ -51,9 +51,9 @@ jobs:
               image_id, url = item['id'], item['url']
               direct_url = urllib.parse.unquote(url) if 'imagedelivery.net' in url else url
               if 'imagedelivery.net' in direct_url:
-                  direct_url = re.sub(r'/w=\d+,fit=scale-down,q=\d+$', '/w=1600,fit=scale-down,q=80', direct_url)
+                  direct_url = re.sub(r'/w=\d+,fit=scale-down,q=\d+$', '/w=1920,fit=scale-down,q=92', direct_url)
               candidates = [direct_url]
-              proxy_url = 'https://images.weserv.nl/?url=' + urllib.parse.quote(direct_url, safe='') + '&w=1600&output=jpg'
+              proxy_url = 'https://images.weserv.nl/?url=' + urllib.parse.quote(direct_url, safe='') + '&w=1920&output=jpg&q=92'
               candidates.append(proxy_url)
               print(f'Fetching {image_id}', flush=True)
               header_sets = [
@@ -87,7 +87,7 @@ jobs:
               if im.mode not in ('RGB', 'RGBA'):
                   im = im.convert('RGB')
               ow, oh = im.size
-              for maxw in (1440, 640):
+              for maxw in (1440, 1080, 640):
                   target = im.copy()
                   if target.width > maxw:
                       h = round(target.height * maxw / target.width)
@@ -96,7 +96,7 @@ jobs:
                       bg = Image.new('RGB', target.size, 'white')
                       bg.paste(target, mask=target.getchannel('A'))
                       target = bg
-                  target.save(out / f'{image_id}-{maxw}.webp', 'WEBP', quality=88, method=6)
+                  target.save(out / f'{image_id}-{maxw}.webp', 'WEBP', quality=94, method=6)
               provenance[image_id] = {
                   'url': url,
                   'fetch_url': fetched_url,

@@ -10,7 +10,7 @@ export function validatePublication(articles,manifest,root){
  }
  for(const a of articles){
   assert(a.image&&a.credit,a.id+': cover and credit are mandatory');
-  for(const w of [640,1440])assert(fs.existsSync(path.join(root,'assets/images',a.image+'-'+w+'.webp')),a.id+': missing prepared cover '+w);
+  for(const w of [640,1080,1440])assert(fs.existsSync(path.join(root,'assets/images',a.image+'-'+w+'.webp')),a.id+': missing prepared cover '+w);
   const gallery=manifest.articles[a.id]||[];
   if(a.date>='2026-09-17'){
    const review=a.imageReview||manifest.imageReviews?.[a.id];
@@ -22,7 +22,7 @@ export function validatePublication(articles,manifest,root){
   assert.equal(new Set(media).size,media.length,a.id+': duplicate cover/gallery image');
   for(const image of gallery){
    assert(image.source&&image.credit&&image.caption,a.id+': incomplete image attribution');
-   for(const w of [640,1440])assert(fs.existsSync(path.join(root,'assets/images',image.id+'-'+w+'.webp')),a.id+': missing gallery asset');
+   for(const w of [640,1080,1440])assert(fs.existsSync(path.join(root,'assets/images',image.id+'-'+w+'.webp')),a.id+': missing gallery asset');
   }
  }
 }
