@@ -30294,5 +30294,604 @@
         935
       ]
     }
+  },
+  "chuntaiwang-care-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123678/preview_7478-1_123678_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123678/preview_7478-1_123678_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 599,
+    "id": "chuntaiwang-care-2026",
+    "sizes": {
+      "640": [
+        640,
+        479
+      ],
+      "1080": [
+        800,
+        599
+      ],
+      "1440": [
+        800,
+        599
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-01": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123679/preview_7478-1_123679_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123679/preview_7478-1_123679_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 599,
+    "id": "gallery-chuntaiwang-care-2026-01",
+    "caption": "Корпуса центра в окружении деревьев",
+    "sizes": {
+      "640": [
+        640,
+        479
+      ],
+      "1080": [
+        800,
+        599
+      ],
+      "1440": [
+        800,
+        599
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-02": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123680/preview_7478-1_123680_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123680/preview_7478-1_123680_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-02",
+    "caption": "Центр среди леса — второй кадр пресс-серии",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-03": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123681/preview_7478-1_123681_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123681/preview_7478-1_123681_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Kong Studio; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 599,
+    "id": "gallery-chuntaiwang-care-2026-03",
+    "caption": "Здание в лесном окружении",
+    "sizes": {
+      "640": [
+        640,
+        479
+      ],
+      "1080": [
+        800,
+        599
+      ],
+      "1440": [
+        800,
+        599
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-04": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123682/preview_7478-1_123682_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123682/preview_7478-1_123682_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-04",
+    "caption": "Главный фасад центра",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-05": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123683/preview_7478-1_123683_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123683/preview_7478-1_123683_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Kong Studio; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 542,
+    "id": "gallery-chuntaiwang-care-2026-05",
+    "caption": "Вход в центр в вечернее время",
+    "sizes": {
+      "640": [
+        640,
+        434
+      ],
+      "1080": [
+        800,
+        542
+      ],
+      "1440": [
+        800,
+        542
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-06": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123684/preview_7478-1_123684_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123684/preview_7478-1_123684_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-06",
+    "caption": "Здание и центральный сад",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-07": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123685/preview_7478-1_123685_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123685/preview_7478-1_123685_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-07",
+    "caption": "Здание и сад — второй кадр пресс-серии",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-08": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123686/preview_7478-1_123686_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123686/preview_7478-1_123686_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-08",
+    "caption": "Деталь фасада",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-09": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123687/preview_7478-1_123687_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123687/preview_7478-1_123687_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Kong Studio; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-09",
+    "caption": "Коридор центра",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-10": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123688/preview_7478-1_123688_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123688/preview_7478-1_123688_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Kong Studio; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-10",
+    "caption": "Обеденная зона",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-11": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123689/preview_7478-1_123689_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123689/preview_7478-1_123689_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Kong Studio; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 534,
+    "id": "gallery-chuntaiwang-care-2026-11",
+    "caption": "Интерьер реабилитационного помещения",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-12": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123690/preview_7478-1_123690_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123690/preview_7478-1_123690_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Фото: Kong Studio; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 533,
+    "id": "gallery-chuntaiwang-care-2026-12",
+    "caption": "Интерьер реабилитационного помещения — второй кадр",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-13": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123691/preview_7478-1_123691_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123691/preview_7478-1_123691_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-13",
+    "caption": "Территория центра и окружающие сельскохозяйственные земли",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-14": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123692/preview_7478-1_123692_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123692/preview_7478-1_123692_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 694,
+    "id": "gallery-chuntaiwang-care-2026-14",
+    "caption": "Генеральный план",
+    "sizes": {
+      "640": [
+        640,
+        555
+      ],
+      "1080": [
+        800,
+        694
+      ],
+      "1440": [
+        800,
+        694
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-15": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123693/preview_7478-1_123693_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123693/preview_7478-1_123693_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-15",
+    "caption": "Схема формирования объёмов здания",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-16": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123694/preview_7478-1_123694_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123694/preview_7478-1_123694_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-16",
+    "caption": "Функции по этажам",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-17": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123695/preview_7478-1_123695_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123695/preview_7478-1_123695_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 569,
+    "id": "gallery-chuntaiwang-care-2026-17",
+    "caption": "Схема сада как части лечебной среды",
+    "sizes": {
+      "640": [
+        640,
+        455
+      ],
+      "1080": [
+        800,
+        569
+      ],
+      "1440": [
+        800,
+        569
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-18": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123696/preview_7478-1_123696_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123696/preview_7478-1_123696_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-18",
+    "caption": "Узлы фасада",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-19": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123697/preview_7478-1_123697_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123697/preview_7478-1_123697_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-19",
+    "caption": "Цвета и материалы фасада",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-20": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123698/preview_7478-1_123698_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123698/preview_7478-1_123698_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-20",
+    "caption": "Детали стены",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-21": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123699/preview_7478-1_123699_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123699/preview_7478-1_123699_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 644,
+    "id": "gallery-chuntaiwang-care-2026-21",
+    "caption": "Схема пассивных энергосберегающих решений",
+    "sizes": {
+      "640": [
+        640,
+        515
+      ],
+      "1080": [
+        800,
+        644
+      ],
+      "1440": [
+        800,
+        644
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-22": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123700/preview_7478-1_123700_sc_v2com.jpg",
+    "fetch_url": "https://images.weserv.nl/?url=https%3A%2F%2Fcloudfront.v2com-newswire.com%2Fdata%2Fphoto%2Fimage%2F123700%2Fpreview_7478-1_123700_sc_v2com.jpg&w=1920&output=jpg&q=92",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 1920,
+    "height": 1358,
+    "id": "gallery-chuntaiwang-care-2026-22",
+    "caption": "План первого этажа реабилитационного центра",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        1080,
+        764
+      ],
+      "1440": [
+        1440,
+        1018
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-23": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123701/preview_7478-1_123701_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123701/preview_7478-1_123701_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-23",
+    "caption": "План первого этажа центра ухода за пожилыми",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-chuntaiwang-care-2026-24": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123702/preview_7478-1_123702_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123702/preview_7478-1_123702_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
+    "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
+    "width": 800,
+    "height": 566,
+    "id": "gallery-chuntaiwang-care-2026-24",
+    "caption": "Разрез реабилитационного центра",
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
   }
 }

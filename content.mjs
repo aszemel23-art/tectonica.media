@@ -1,4 +1,4 @@
-export const edition='2026-12-02';
+export const edition='2026-12-03';
 export const categories={architecture:'Архитектура',interiors:'Интерьеры',designers:'Дизайнеры и бюро',landscape:'Сады и ландшафт',objects:'Предметы',furniture:'Мебель',lighting:'Свет',materials:'Материалы',technology:'Технологии',exhibitions:'Выставки',people:'Люди и бюро'};
 import {photoLegacyArticles} from './editorial/photo-legacy.mjs';
 export const articles=[...photoLegacyArticles];
@@ -1237,6 +1237,16 @@ add("eclos-capsule-collection-2027","Пять дизайнеров исслед�
 
 В статье — все три кадра, посвящённые Ēclos Capsule Collection. Остальные изображения пресс-кита относятся к другим событиям и работам DesignTO, поэтому не включены в эту галерею.`,"https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027","Фото: Courtesy of the designer; пресс-материалы DesignTO / v2com.","eclos-capsule-collection-2027","Коллекция представлена в программе DesignTO 2027","2026-12-02");
 Object.assign(articles.at(-1),{"sources":[{"title":"DesignTO 2027: Ēclos Capsule Collection, пресс-кит от 30 ноября 2026","url":"https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1607-19/toronto-s-biggest-design-festival-returns-in-january-mark-your-calendars-for-designto-2027"}],"imageAlt":"Предметы Ēclos Capsule Collection из минеральной поверхности","categories":["objects","furniture","designers","people"]});
+add("chuntaiwang-care-2026","В центре ухода в Чэнду палаты развернули к саду","architecture","Проект","Чэнду, Китай","Два корпуса на 280 мест собрали вокруг внутреннего двора. В жилых комнатах окна опустили так, чтобы сад был виден и сидящему человеку, и человеку в кровати.",`Пресс-кит центра Chuntaiwang вышел 2 декабря 2026 года; сам комплекс завершили ещё в июле 2022-го. Это два корпуса на 280 мест: один для ухода и сестринской помощи, другой для реабилитации. Так что новость — новая публикация проекта, а не открытие здания.
+
+Корпуса собраны вокруг внутреннего сада. Вокруг него расположены зоны ожидания, лечения и восстановления; отделения разнесены по этажам и связаны внутренними переходами. Авторы объясняют такую схему тем, что она помогает разделить маршруты разных групп посетителей.
+
+Самая точная деталь — окна в жилых комнатах. Их сделали ниже, чтобы двор был виден не только человеку в кресле, но и тому, кто лежит в кровати. Солнцезащитные шторы тоже встроены в фасад: их можно опускать по мере необходимости, не лишая комнату вида на сад.
+
+Проектная команда называет двор частью «садовой терапии», но пресс-кит не приводит исследований лечебного эффекта. Там же авторы сообщают о сертификации Passive House; независимых данных по фактическому энергопотреблению в публикации нет.
+
+Коллеге стоит показать план двора и разрезы: вместе они объясняют, как сад виден из разных зон и как разделены потоки. Для проекта в России полезно проверить те же конкретные вещи — линию взгляда из кровати, маршруты персонала и посетителей, работу солнцезащиты — с учётом местных норм, климата и режима ухода.`,"https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution","Фото: Arch-Exist; пресс-материалы Yi Jian Architects / v2com.","chuntaiwang-care-2026","Пресс-кит опубликован 2 декабря 2026 года · комплекс завершён в июле 2022 года","2026-12-03");
+Object.assign(articles.at(-1),{"sources":[{"title":"Yi Jian Architects: Chuntaiwang Rehabilitation and Elderly Care Institution, пресс-кит от 2 декабря 2026","url":"https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution"}],"imageAlt":"Центр ухода и реабилитации Chuntaiwang, обложка пресс-кита","categories":["interiors","designers","landscape","technology"]});
 export const candidates=[
 ...articles.map(a=>({title:a.title,url:a.source,status:'published',article:a.id})),
 {title:'RP02 House / Cornetta',url:'https://www.archdaily.com/1184814/rp02-house-cornetta-arquitetura',status:'reserve',reason:'Построен в 2022; оставить для тематической подборки.'},
