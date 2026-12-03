@@ -1,12 +1,13 @@
 {
   "date": "2026-12-03",
   "window": "2–3 декабря 2026, Новосибирск",
-  "intro": "В этом выпуске один проект: его новая публикация даёт повод поговорить о том, как в центре ухода связаны комнаты, маршруты и сад. Дата пресс-кита и год завершения строительства разведены.",
+  "intro": "Две истории этого выпуска — реконструкция бывшего театра для животных в Сеуле и центр ухода в Чэнду. В обоих проектах новая функция читается через конкретные решения: свет, виды, маршруты и устройство общих пространств.",
   "featured": {
     "lead": "chuntaiwang-care-2026",
-    "secondary": "muuk-oconnor-residence-2026",
+    "secondary": "seoul-childrens-art-center-2026",
     "stories": [
       "chuntaiwang-care-2026",
+      "seoul-childrens-art-center-2026",
       "muuk-oconnor-residence-2026",
       "atelier-write-unravel-2026",
       "trocadero-east-gardens-2026"
@@ -17,6 +18,11 @@
       "id": "chuntaiwang-care-2026",
       "time": "4 минуты",
       "reason": "Здесь стоит смотреть не на обещание «лечебного сада», а на проверяемые решения: низкие окна, внутренний двор, планы отделений и разделённые маршруты."
+    },
+    {
+      "id": "seoul-childrens-art-center-2026",
+      "time": "5 минут",
+      "reason": "Здесь старый театр не снесли после смены этических норм: сохранили каркас и заново настроили свет, акустику и масштаб зала для детей."
     }
   ],
   "featurePitches": [
@@ -24,6 +30,11 @@
       "article": "chuntaiwang-care-2026",
       "title": "Окно из кровати: проектировать повседневность в учреждениях ухода",
       "text": "Сравнить планировки центров ухода и реабилитации: как высота окон, маршруты сотрудников и доступ к общему саду влияют на устройство здания. Отделить замысел архитекторов от данных о реальной эксплуатации и медицинских результатах."
+    },
+    {
+      "article": "seoul-childrens-art-center-2026",
+      "title": "Что можно сохранить, когда здание пережило свою функцию",
+      "text": "Сравнить адаптивные реконструкции общественных зданий, где каркас ещё работает, а прежняя программа уже устарела. На примере сеульского театра разобрать, как новый свет, акустика и детский масштаб меняют здание без полного сноса."
     }
   ],
   "radar": {
@@ -56,25 +67,28 @@
         "previousLatestPublication": "2026-12-02",
         "latestPublication": "2026-12-03",
         "added": [
-          "chuntaiwang-care-2026"
+          "chuntaiwang-care-2026",
+          "seoul-childrens-art-center-2026"
         ],
-        "note": "Проектный пресс-кит вышел 2 декабря; публикация TECTONICA датирована 3 декабря. Завершение комплекса в июле 2022 года указано отдельно."
+        "note": "Проектный пресс-кит вышел 2 декабря; публикация TECTONICA датирована 3 декабря. Завершение комплекса в июле 2022 года указано отдельно. Дополнительно: бывший театр для животных переоборудован в детский зал; пресс-кит ArchDaily вышел 2 декабря, бюро датирует проект 2022–2025 годами."
       },
       "interiors": {
         "previousLatestPublication": "2026-12-02",
         "latestPublication": "2026-12-03",
         "added": [
-          "chuntaiwang-care-2026"
+          "chuntaiwang-care-2026",
+          "seoul-childrens-art-center-2026"
         ],
-        "note": "Свежий проектный источник раскрывает планировку жилых и реабилитационных помещений; дату завершения не выдаём за новостную дату."
+        "note": "Свежий проектный источник раскрывает планировку жилых и реабилитационных помещений; дату завершения не выдаём за новостную дату. Обновление зала включает новый дневной свет, акустический потолок и отделку в масштабе ребёнка."
       },
       "designers": {
         "previousLatestPublication": "2026-12-02",
         "latestPublication": "2026-12-03",
         "added": [
-          "chuntaiwang-care-2026"
+          "chuntaiwang-care-2026",
+          "seoul-childrens-art-center-2026"
         ],
-        "note": "Указаны Yi Jian Architects, команда проекта и проектировщики/ландшафтные архитекторы; авторство фото и схем вынесено в кредиты."
+        "note": "Указаны Yi Jian Architects, команда проекта и проектировщики/ландшафтные архитекторы; авторство фото и схем вынесено в кредиты. Указаны 1+A Architects и команда проекта; авторство использованного фото приведено по официальной странице парка."
       },
       "landscape": {
         "previousLatestPublication": "2026-12-02",
@@ -112,9 +126,10 @@
         "previousLatestPublication": "2026-12-02",
         "latestPublication": "2026-12-03",
         "added": [
-          "chuntaiwang-care-2026"
+          "chuntaiwang-care-2026",
+          "seoul-childrens-art-center-2026"
         ],
-        "note": "Технологические сведения о Passive House переданы как заявление проектной команды; независимые эксплуатационные данные не представлены."
+        "note": "Технологические сведения о Passive House переданы как заявление проектной команды; независимые эксплуатационные данные не представлены. Новая акустика и размещение воздуховодов описаны как решения проектной команды; независимые эксплуатационные данные не представлены."
       },
       "exhibitions": {
         "previousLatestPublication": "2026-12-02",
@@ -133,11 +148,16 @@
       "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
       "https://www.v2com-newswire.com/en/newsroom/press-kits",
       "https://muar.ru/dom-melnikova/",
-      "https://architime.ru/news/melnikov_1/melnikov_house_restoration.htm"
+      "https://architime.ru/news/melnikov_1/melnikov_house_restoration.htm",
+      "https://www.archdaily.com/1189543/seoul-childrens-grand-park-art-center-1-plus-a-architects",
+      "https://1aarchitects.com/17-Theater-in-the-Park",
+      "https://www.sisul.or.kr/open_content/childrenpark/guidance/facility/rent_artcenter.jsp",
+      "https://www.mcst.go.kr/site/s_open/kogl/koglType.jsp?pTab=02"
     ],
     "notes": [
       "Просмотрены все 11 рубрик, включая даты последних публикаций, свежие первоисточники и повторы. Новый проект обновляет архитектуру, интерьеры, дизайнеров и ландшафт; технологическая рубрика обновлена только в связи с отдельно атрибутированными сведениями о Passive House.",
-      "Открытие Дома Мельникова в Москве 3 декабря — сильная российская тема, но найденные кадры сопровождены фотокредитами без ясных условий повторной публикации. Не используем их без разрешения; кредит сам по себе прав не подтверждает."
+      "Открытие Дома Мельникова в Москве 3 декабря — сильная российская тема, но найденные кадры сопровождены фотокредитами без ясных условий повторной публикации. Не используем их без разрешения; кредит сам по себе прав не подтверждает.",
+      "Для сеульского проекта отдельно сверены официальный сайт бюро, официальная страница арт-центра и условия Public Nuri Type 1. Использована одна официальная фотография; серия ArchDaily из 36 фотоматериалов/чертежей не перепубликуется без разрешения, каждое изображение внесено в imageReview.excluded."
     ]
   },
   "articles": [
@@ -342,6 +362,191 @@
           "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com."
         }
       ]
+    },
+    {
+      "id": "seoul-childrens-art-center-2026",
+      "title": "Вместо театра животных — детский зал, открытый к парку",
+      "category": "architecture",
+      "categories": [
+        "interiors",
+        "designers",
+        "technology"
+      ],
+      "format": "Проект",
+      "place": "Сеул, Южная Корея",
+      "dek": "В бывшем театре при зоопарке оставили несущий каркас, уменьшили зал с 800 до 450 мест и впустили в него дневной свет и виды на лес.",
+      "body": "В сеульском детском парке бывший театр, где когда-то показывали представления с участием животных, стал залом для детских и семейных спектаклей. ArchDaily опубликовал проект 1+A Architects 2 декабря 2026 года; бюро указывает, что проектирование и работа шли с 2022 по 2025 год. Это новая публикация реализованной реконструкции, а не сообщение об открытии.\\n\\nЗдание 2001 года оставалось конструктивно исправным, но его прежняя функция устарела. Архитекторы сохранили веерную схему зала и несущую пространственную конструкцию, а вместимость сократили с 800 до 450 зрителей. Зал раскрыли к дневному свету и деревьям парка, акустику пересобрали под обычные спектакли.\\n\\nВ интерьере особенно точна работа с масштабом ребёнка: новые фанерные панели поднимаются лишь до 1,2 метра, выше остаются открытые бетонные колонны. Подвесной потолок собран из криволинейных акустических панелей, которые напоминают кроны и одновременно рассеивают звук. Часть инженерных каналов разместили в пустотах старой конструкции, а для новых общественных помещений выборочно прорезали плиты и добавили лёгкую стальную площадку.\\n\\nПоказывать этот проект стоит как пример реконструкции, где сначала проверили, что действительно нужно менять: здание сохранило каркас, но получило другую этику, программу и акустическую настройку. Для российских детских и культурных центров полезно отдельно проверить, можно ли оставить работающую конструкцию, открыть фойе к саду или двору и проектировать отделку на высоте, до которой дети действительно дотягиваются — с учётом местных норм и условий эксплуатации.",
+      "source": "https://www.archdaily.com/1189543/seoul-childrens-grand-park-art-center-1-plus-a-architects",
+      "sources": [
+        {
+          "title": "ArchDaily: Seoul Children's Grand Park Art Center / 1+A Architects, публикация 2 декабря 2026",
+          "url": "https://www.archdaily.com/1189543/seoul-childrens-grand-park-art-center-1-plus-a-architects"
+        },
+        {
+          "title": "1+A Architects: Seoul Children’s Grand Park Art Center, проект 2022–2025",
+          "url": "https://1aarchitects.com/17-Theater-in-the-Park"
+        },
+        {
+          "title": "Seoul Children’s Grand Park: страница арт-центра и официальное фото",
+          "url": "https://www.sisul.or.kr/open_content/childrenpark/guidance/facility/rent_artcenter.jsp"
+        }
+      ],
+      "image": "seoul-childrens-art-center-2026",
+      "imageAlt": "Официальная фотография арт-центра в Seoul Children’s Grand Park",
+      "event": "ArchDaily опубликовал проект 2 декабря 2026 года; официальная страница бюро указывает период работ 2022–2025.",
+      "credit": "Фото: Seoul Children’s Grand Park / Seoul Facilities Corporation; источник: официальный сайт парка, Public Nuri Type 1.",
+      "imageReview": {
+        "sourceImageCount": 37,
+        "excluded": [
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e98/medium_jpg/Bae_Jihun_22_front_elevation.jpg?1796138618",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8c/medium_jpg/Bae_Jihun_10_lobby.jpg?1796138503",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e92/medium_jpg/Bae_Jihun_15_mezz_lounge.jpg?1796138499",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e85/medium_jpg/Bae_Jihun_01_performance_hall_open.jpg?1796138497",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9c/medium_jpg/Bae_Jihun_26_fan_shaped_art_center.jpg?1796138532",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9a/medium_jpg/Bae_Jihun_24_east_elevation.jpg?1796138514",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e99/medium_jpg/Bae_Jihun_23_corner_detail.jpg?1796138652",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8e/medium_jpg/Bae_Jihun_11_lobby_main_desk.jpg?1796138511",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8b/medium_jpg/Bae_Jihun_09_lobby_structural_cut.jpg?1796138501",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e90/medium_jpg/Bae_Jihun_13_lobby_alcove.jpg?1796138514",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8f/medium_jpg/Bae_Jihun_12_lobby_view_to_park.jpg?1796138519",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e91/medium_jpg/Bae_Jihun_14_lobby_vertical_expansion.jpg?1796138512",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e93/medium_jpg/Bae_Jihun_16_2nd_fl_lounge.jpg?1796138512",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e94/medium_jpg/Bae_Jihun_17_2nd_fl_lounge_view_to_park.jpg?1796138553",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e96/medium_jpg/Bae_Jihun_19_dressing_room.jpg?1796138510",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e83/medium_jpg/Bae_Jihun_05_performance_hall_side_light.jpg?1796138493",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e86/medium_jpg/Bae_Jihun_02_performance_hall_closed.jpg?1796138500",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e87/medium_jpg/Bae_Jihun_04_performance_hall_side.jpg?1796138501",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e84/medium_jpg/Bae_Jihun_05_performance_hall_side_light.jpg?1796138493",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e88/medium_jpg/Bae_Jihun_06_stage_and_substage.jpg?1796138500",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e89/medium_jpg/Bae_Jihun_07_seating_area_close_up.jpg?1796138501",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8a/medium_jpg/Bae_Jihun_08_seating_area.jpg?1796138506",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e95/medium_jpg/Bae_Jihun_18_multipurpose_hall.jpg?1796138540",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9d/medium_jpg/Kyung_H_Won_existing_animal_cage_BW.jpg?1796138530",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9b/medium_jpg/Bae_Jihun_25_art_center_in_the_urban_park.jpg?1796138587",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e97/medium_jpg/Bae_Jihun_20_entrance_stair.jpg?1796138575",
+            "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea2/medium_jpg/01_Contextual_Plan.jpg?1796138555",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea1/medium_jpg/02_Site_Plan_BW.jpg?1796138546",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea3/medium_jpg/03_First_Floor_Plan_BW.jpg?1796138592",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea4/medium_jpg/04_Second_Floor_Plan_BW.jpg?1796138627",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea5/medium_jpg/05_Cross_Section_BW.jpg?1796138609",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea6/medium_jpg/06_Longitudinal_Section_BW.jpg?1796138567",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea8/medium_jpg/08_North_Elevation_BW.jpg?1796138665",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea9/medium_jpg/09_West_Elevation_BW.jpg?1796138538",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea7/medium_jpg/07_Structural_Diagram.jpg?1796138657",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          },
+          {
+            "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3eaa/medium_jpg/10_Acoustic_panel_Detail.jpg?1796138564",
+            "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+          }
+        ],
+        "rightsSource": "https://www.mcst.go.kr/site/s_open/kogl/koglType.jsp?pTab=02",
+        "note": "Использована одна официальная фотография арт-центра с сайта Seoul Children’s Grand Park. Страница помечена Public Nuri Type 1: разрешено коммерческое и некоммерческое использование при указании источника. Галерея ArchDaily проверена целиком: 36 её фото и проектных изображений исключены, поскольку для повторной публикации нет разрешения; кредиты авторов сами по себе его не дают."
+      },
+      "gallery": []
     }
   ],
   "images": [
@@ -519,6 +724,13 @@
       "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
       "caption": "Разрез реабилитационного центра",
       "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com."
+    },
+    {
+      "id": "seoul-childrens-art-center-2026",
+      "url": "https://www.sisul.or.kr/open_content/childrenpark/images/sub/zone_photo/zone_photo71.jpg",
+      "source": "https://www.sisul.or.kr/open_content/childrenpark/guidance/facility/rent_artcenter.jsp",
+      "caption": "Арт-центр в Сеульском детском парке.",
+      "credit": "Фото: Seoul Children’s Grand Park / Seoul Facilities Corporation; Public Nuri Type 1."
     }
   ]
 }
