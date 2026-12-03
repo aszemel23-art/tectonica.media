@@ -3459,5 +3459,13 @@
     "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com.",
     "width": 800,
     "height": 566
+  },
+  "seoul-childrens-art-center-2026": {
+    "url": "https://www.sisul.or.kr/open_content/childrenpark/images/sub/zone_photo/zone_photo71.jpg",
+    "fetch_url": "https://www.sisul.or.kr/open_content/childrenpark/images/sub/zone_photo/zone_photo71.jpg",
+    "source": "https://www.sisul.or.kr/open_content/childrenpark/guidance/facility/rent_artcenter.jsp",
+    "credit": "Фото: Seoul Children’s Grand Park / Seoul Facilities Corporation; Public Nuri Type 1.",
+    "width": 578,
+    "height": 360
   }
 }

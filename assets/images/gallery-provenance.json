@@ -30893,5 +30893,28 @@
         566
       ]
     }
+  },
+  "seoul-childrens-art-center-2026": {
+    "url": "https://www.sisul.or.kr/open_content/childrenpark/images/sub/zone_photo/zone_photo71.jpg",
+    "fetch_url": "https://www.sisul.or.kr/open_content/childrenpark/images/sub/zone_photo/zone_photo71.jpg",
+    "source": "https://www.sisul.or.kr/open_content/childrenpark/guidance/facility/rent_artcenter.jsp",
+    "credit": "Фото: Seoul Children’s Grand Park / Seoul Facilities Corporation; Public Nuri Type 1.",
+    "width": 578,
+    "height": 360,
+    "id": "seoul-childrens-art-center-2026",
+    "sizes": {
+      "640": [
+        578,
+        360
+      ],
+      "1080": [
+        578,
+        360
+      ],
+      "1440": [
+        578,
+        360
+      ]
+    }
   }
 }

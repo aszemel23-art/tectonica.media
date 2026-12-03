@@ -6505,7 +6505,8 @@
         "caption": "Разрез реабилитационного центра",
         "credit": "Проектная документация; пресс-материалы Yi Jian Architects / v2com."
       }
-    ]
+    ],
+    "seoul-childrens-art-center-2026": []
   },
   "covers": [
     {
@@ -8414,6 +8415,157 @@
       "excluded": [],
       "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7478-01/chuntaiwang-rehabilitation-and-elderly-care-institution",
       "note": "Проверены все 25 изображений пресс-кита в исходном порядке: обложка, фотографии интерьеров и экстерьеров, затем планы и схемы. v2com прямо указывает, что фотографии можно публиковать при обязательном корректном кредите и ссылке на источник; подписи и авторство сохранены для всех 25 материалов. Включены 13 фотографий и 12 проектных схем/чертежей; превью не увеличиваются сверх исходного разрешения."
+    },
+    "seoul-childrens-art-center-2026": {
+      "sourceImageCount": 37,
+      "excluded": [
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e98/medium_jpg/Bae_Jihun_22_front_elevation.jpg?1796138618",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8c/medium_jpg/Bae_Jihun_10_lobby.jpg?1796138503",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e92/medium_jpg/Bae_Jihun_15_mezz_lounge.jpg?1796138499",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e85/medium_jpg/Bae_Jihun_01_performance_hall_open.jpg?1796138497",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9c/medium_jpg/Bae_Jihun_26_fan_shaped_art_center.jpg?1796138532",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9a/medium_jpg/Bae_Jihun_24_east_elevation.jpg?1796138514",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e99/medium_jpg/Bae_Jihun_23_corner_detail.jpg?1796138652",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8e/medium_jpg/Bae_Jihun_11_lobby_main_desk.jpg?1796138511",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8b/medium_jpg/Bae_Jihun_09_lobby_structural_cut.jpg?1796138501",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e90/medium_jpg/Bae_Jihun_13_lobby_alcove.jpg?1796138514",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8f/medium_jpg/Bae_Jihun_12_lobby_view_to_park.jpg?1796138519",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e91/medium_jpg/Bae_Jihun_14_lobby_vertical_expansion.jpg?1796138512",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e93/medium_jpg/Bae_Jihun_16_2nd_fl_lounge.jpg?1796138512",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e94/medium_jpg/Bae_Jihun_17_2nd_fl_lounge_view_to_park.jpg?1796138553",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e96/medium_jpg/Bae_Jihun_19_dressing_room.jpg?1796138510",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e83/medium_jpg/Bae_Jihun_05_performance_hall_side_light.jpg?1796138493",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e86/medium_jpg/Bae_Jihun_02_performance_hall_closed.jpg?1796138500",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e87/medium_jpg/Bae_Jihun_04_performance_hall_side.jpg?1796138501",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e84/medium_jpg/Bae_Jihun_05_performance_hall_side_light.jpg?1796138493",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e88/medium_jpg/Bae_Jihun_06_stage_and_substage.jpg?1796138500",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e89/medium_jpg/Bae_Jihun_07_seating_area_close_up.jpg?1796138501",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e3/3a16/4b00/0109/3e8a/medium_jpg/Bae_Jihun_08_seating_area.jpg?1796138506",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e95/medium_jpg/Bae_Jihun_18_multipurpose_hall.jpg?1796138540",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9d/medium_jpg/Kyung_H_Won_existing_animal_cage_BW.jpg?1796138530",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e9b/medium_jpg/Bae_Jihun_25_art_center_in_the_urban_park.jpg?1796138587",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3e97/medium_jpg/Bae_Jihun_20_entrance_stair.jpg?1796138575",
+          "reason": "Фотография из серии ArchDaily, авторство Bae Jihun (либо отдельный автор проекта); фотограф указывает, что копирование без разрешения запрещено. Разрешение не получено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea2/medium_jpg/01_Contextual_Plan.jpg?1796138555",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea1/medium_jpg/02_Site_Plan_BW.jpg?1796138546",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea3/medium_jpg/03_First_Floor_Plan_BW.jpg?1796138592",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea4/medium_jpg/04_Second_Floor_Plan_BW.jpg?1796138627",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea5/medium_jpg/05_Cross_Section_BW.jpg?1796138609",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea6/medium_jpg/06_Longitudinal_Section_BW.jpg?1796138567",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea8/medium_jpg/08_North_Elevation_BW.jpg?1796138665",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea9/medium_jpg/09_West_Elevation_BW.jpg?1796138538",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3ea7/medium_jpg/07_Structural_Diagram.jpg?1796138657",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        },
+        {
+          "url": "https://images.adsttc.com/media/images/6b0e/e5e4/3a16/4b00/0109/3eaa/medium_jpg/10_Acoustic_panel_Detail.jpg?1796138564",
+          "reason": "Проектный чертёж/схема с ArchDaily; отдельное разрешение на повторную публикацию не найдено."
+        }
+      ],
+      "rightsSource": "https://www.mcst.go.kr/site/s_open/kogl/koglType.jsp?pTab=02",
+      "note": "Использована одна официальная фотография арт-центра с сайта Seoul Children’s Grand Park. Страница помечена Public Nuri Type 1: разрешено коммерческое и некоммерческое использование при указании источника. Галерея ArchDaily проверена целиком: 36 её фото и проектных изображений исключены, поскольку для повторной публикации нет разрешения; кредиты авторов сами по себе его не дают."
     }
   }
 }
