@@ -18,7 +18,7 @@ jobs:
           # Source-only generator changes are rebuilt and published by publish-editorial after merge.
           if [[ "${{ github.event_name }}" == "push" && "${{ github.ref }}" == "refs/heads/main" ]] && git rev-parse HEAD^ >/dev/null 2>&1; then
             changed=$(git diff-tree --no-commit-id --name-only -r HEAD^ HEAD)
-            if [[ -n "$changed" ]] && ! printf '%s\\n' "$changed" | grep -Evq '^(editorial/releases/[^/]+\\.json|editorial/revision\\.json|editorial/event-end-dates\\.json|scripts/build\\.mjs|assets/community\\.css)$'; then
+            if [[ -n "$changed" ]] && ! printf '%s\n' "$changed" | grep -Evq '^(editorial/releases/[^/]+\.json|editorial/revision\.json|editorial/event-end-dates\.json|scripts/build\.mjs|assets/community\.css)$'; then
               echo "Editorial input or site generator commit: publication workflow validates and commits generated pages."
               exit 0
             fi
