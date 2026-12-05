@@ -1,0 +1,518 @@
+{
+  "date": "2026-12-05",
+  "window": "4–5 декабря 2026, Новосибирск",
+  "intro": "В центре выпуска — парижская École 42: кампус увеличили более чем вдвое за счёт надстройки, сохранив прежнее здание и занятия. На крыше появились сады и новые общие пространства.",
+  "featured": {
+    "lead": "ecole-42up-campus-paris-2026",
+    "stories": [
+      "ecole-42up-campus-paris-2026"
+    ]
+  },
+  "editorialPicks": [
+    {
+      "id": "ecole-42up-campus-paris-2026",
+      "time": "5 минут",
+      "reason": "Показываем, как школа увеличила площадь с 3 600 до 9 025 м², не расширяя участок: через сохранённый корпус, стальную надстройку, планы и сады на крыше."
+    }
+  ],
+  "featurePitches": [
+    {
+      "article": "ecole-42up-campus-paris-2026",
+      "title": "Когда кампусу некуда расширяться",
+      "text": "Разобрать план и разрез 42UP: как вертикальная надстройка увеличивает полезную площадь и какие пространства выносятся на крышу. Сопоставить с российскими проектами переустройства учебных и общественных зданий, отдельно проверив конструктивные ограничения, пожарные требования, доступность и эксплуатационные расходы."
+    }
+  ],
+  "radar": {
+    "title": "Что мы увидели раньше рынка",
+    "subtitle": "Крыша как продолжение школьной жизни",
+    "text": "Гипотеза, пока не доказанная тенденция: в плотной городской застройке крыша может работать как полноценный этаж кампуса — с местами для занятий, отдыха и садом. В 42UP это часть программы, но для вывода о тенденции нужны сравнимые проекты и данные об эксплуатации.",
+    "sources": [
+      {
+        "title": "AR Studio d’Architectures — официальный проект 42 UP",
+        "url": "https://ar.fr/portfolio/42-up/"
+      },
+      {
+        "title": "Пресс-кит 42UP от 4 декабря 2026 года",
+        "url": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013"
+      }
+    ]
+  },
+  "rubricReview": {
+    "checked": [
+      "architecture",
+      "interiors",
+      "designers",
+      "landscape",
+      "objects",
+      "furniture",
+      "lighting",
+      "materials",
+      "technology",
+      "exhibitions",
+      "people"
+    ],
+    "results": {
+      "architecture": {
+        "previousLatestPublication": "2026-12-03",
+        "latestPublication": "2026-12-05",
+        "added": [
+          "ecole-42up-campus-paris-2026"
+        ],
+        "note": "В v2com проектный пресс-кит вышел 4 декабря 2026 года; сама надстройка завершена в мае 2025-го. Это новая подробная публикация, а не объявление о сегодняшнем открытии."
+      },
+      "interiors": {
+        "previousLatestPublication": "2026-12-03",
+        "latestPublication": "2026-12-05",
+        "added": [
+          "ecole-42up-campus-paris-2026"
+        ],
+        "note": "Добавлен материал о рабочих пространствах, амфитеатре, библиотеке, патио и внутренних зонах кампуса; фотографии подписаны по исходному пресс-киту."
+      },
+      "designers": {
+        "previousLatestPublication": "2026-12-03",
+        "latestPublication": "2026-12-05",
+        "added": [
+          "ecole-42up-campus-paris-2026"
+        ],
+        "note": "Указаны AR Studio d’Architectures и ландшафтные архитекторы Atelier MOABI; фотокредиты распределены по исходным изображениям."
+      },
+      "landscape": {
+        "previousLatestPublication": "2026-12-03",
+        "latestPublication": "2026-12-05",
+        "added": [
+          "ecole-42up-campus-paris-2026"
+        ],
+        "note": "Включены в содержательном соответствии: доступные сады на крыше и террасы спроектированы как часть программы кампуса."
+      },
+      "objects": {
+        "previousLatestPublication": "2026-12-02",
+        "latestPublication": "2026-12-02",
+        "added": [],
+        "note": "В просмотренных за день источниках не нашлось самостоятельной сильной новости о предметах с подходящими первичными материалами; не добавляем предмет ради количества."
+      },
+      "furniture": {
+        "previousLatestPublication": "2026-12-02",
+        "latestPublication": "2026-12-02",
+        "added": [],
+        "note": "Нового предметного проекта мебели, который соответствовал бы уровню выпуска и имел проверенные материалы, в просмотренных источниках не найдено."
+      },
+      "lighting": {
+        "previousLatestPublication": "2026-12-02",
+        "latestPublication": "2026-12-02",
+        "added": [],
+        "note": "В окне выпуска не нашлось новой сильной истории о свете с достаточной проектной фактурой и подтверждёнными фото для публикации."
+      },
+      "materials": {
+        "previousLatestPublication": "2026-12-02",
+        "latestPublication": "2026-12-05",
+        "added": [
+          "ecole-42up-campus-paris-2026"
+        ],
+        "note": "Добавлено как архитектурно-материальный разбор сохранения корпуса 1962 года и новой стальной надстройки; не выделяем отдельный материал без самостоятельного повода."
+      },
+      "technology": {
+        "previousLatestPublication": "2026-12-03",
+        "latestPublication": "2026-12-03",
+        "added": [],
+        "note": "Хотя кампус предназначен для цифровой школы, свежий пресс-кит раскрывает архитектуру, а не новую технологию; не размечаем категорию по названию учебного заведения."
+      },
+      "exhibitions": {
+        "previousLatestPublication": "2026-12-02",
+        "latestPublication": "2026-12-02",
+        "added": [],
+        "note": "Новой выставочной темы с проверяемым поводом и разрешёнными изображениями в источниках за день не обнаружено."
+      },
+      "people": {
+        "previousLatestPublication": "2026-12-02",
+        "latestPublication": "2026-12-02",
+        "added": [],
+        "note": "Новая публикация подробно раскрывает команду проекта, но отдельной свежей истории о человеке или бюро с достаточным самостоятельным поводом нет."
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": "ecole-42up-campus-paris-2026",
+      "title": "В Париже школу École 42 нарастили вверх, не закрывая кампус",
+      "category": "architecture",
+      "categories": [
+        "interiors",
+        "designers",
+        "landscape",
+        "materials"
+      ],
+      "format": "Проект",
+      "place": "Париж, Франция",
+      "dek": "Площадь кампуса выросла с 3 600 до 9 025 м² благодаря надстройке. Старый корпус остался в работе, а на крыше появились сады и новые общие пространства.",
+      "body": "Подробный пресс-кит 42UP появился 4 декабря 2026 года. Сам кампус завершили раньше — в мае 2025-го, поэтому речь не о сегодняшнем открытии, а о новой публикации проекта.\n\nÉcole 42 нужна была дополнительная площадь, но расширяться за счёт участка школа не могла. AR Studio d’Architectures сохранило здание 1962 года и нарастило кампус вверх: площадь увеличилась с 3 600 до 9 025 м². В проекте появился пятиэтажный стальной объём-мост и балка длиной 42 метра; занятия при этом продолжались.\n\nВнутри разместили рабочие места для 1 400 студентов, амфитеатр, библиотеку, спортивные зоны, студии звукозаписи и места для отдыха. На крыше — сады Atelier MOABI: одни задуманы для активного использования, другие тише и уединённее. Это не просто зелёная кровля, а ещё один уровень школьной жизни.\n\nКоллеге стоит показать фотографии «до и после», план и разрез: они лучше всего объясняют, как новый объём встал над существующим зданием и как связаны пространства кампуса. Для российских школ, вузов и общественных зданий здесь полезен сам ход — сначала проверить, что можно сохранить и надстроить, а затем считать новый корпус. Переносить его напрямую нельзя: нужны обследование конструкций, проверка эвакуации, доступности и стоимости обслуживания крыши.",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "sources": [
+        {
+          "title": "Пресс-кит 42UP, AR Studio d’Architectures / v2com, 4 декабря 2026",
+          "url": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013"
+        },
+        {
+          "title": "AR Studio d’Architectures — официальный проект 42 UP",
+          "url": "https://ar.fr/portfolio/42-up/"
+        }
+      ],
+      "image": "ecole-42up-campus-paris-2026",
+      "imageAlt": "Надстройка École 42 над парижским кварталом",
+      "event": "Пресс-кит опубликован 4 декабря 2026 года · кампус завершён в мае 2025 года",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com.",
+      "imageReview": {
+        "sourceImageCount": 25,
+        "excluded": [],
+        "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+        "note": "Проверены все 25 изображений пресс-кита. Страница предназначена для журналистов; в условиях указано, что фотографии можно публиковать с корректным кредитом и ссылкой на v2com. Все 25 кадров включены, подписи и авторство сохранены; фотографии, монтажи, планы и разрезы обозначены по типу. Используются доступные превью без увеличения разрешения."
+      },
+      "gallery": [
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-01",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124409/preview_7802-1_124409_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Деталь наружной оболочки из белых перфорированных металлических панелей",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-02",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124410/preview_7802-1_124410_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Терраса третьего уровня под консолью",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-03",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124411/preview_7802-1_124411_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Рабочее пространство на четвёртом этаже",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-04",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124412/preview_7802-1_124412_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Рабочее пространство с диагональными связями стальной фермы вдоль фасада",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-05",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124413/preview_7802-1_124413_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Ниши с красной тканевой отделкой внутри стальной фермы, четвёртый этаж",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-06",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124414/preview_7802-1_124414_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Амфитеатр — общий вид",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-07",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124415/preview_7802-1_124415_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Амфитеатр — второй ракурс",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-08",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124416/preview_7802-1_124416_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Зелёная кровля в центре квартала",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-09",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124417/preview_7802-1_124417_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Патио",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-10",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124420/preview_7802-1_124420_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Лестница со стрит-артом",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-11",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124421/preview_7802-1_124421_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Здание 1962 года до реконструкции",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-12",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124422/preview_7802-1_124422_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Здание после первой реконструкции AR Studio в 2013 году",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-13",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124407/preview_7802-1_124407_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Угол бульвара Бесьер, дневной вид",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-14",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124418/preview_7802-1_124418_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Угол бульвара Бесьер в сумерках",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-15",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124423/preview_7802-1_124423_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Съёмка участка с дрона до строительства",
+          "credit": "Фото/монтаж: IMGS+; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-16",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124424/preview_7802-1_124424_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Фотомонтаж предлагаемой надстройки",
+          "credit": "Фото/монтаж: IMGS+; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-17",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124419/preview_7802-1_124419_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Фасад со стороны бульвара в сумерках",
+          "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-18",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124425/preview_7802-1_124425_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Вид с существующего корпуса (с 2013 года)",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-19",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124426/preview_7802-1_124426_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Положение пристройки",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-20",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124427/preview_7802-1_124427_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Предлагаемая вертикальная надстройка",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-21",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124428/preview_7802-1_124428_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Существующий разрез",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-22",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124429/preview_7802-1_124429_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "Предлагаемый разрез",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-23",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124430/preview_7802-1_124430_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "План верхнего уровня первого этажа",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        },
+        {
+          "id": "gallery-ecole-42up-campus-paris-2026-24",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124431/preview_7802-1_124431_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+          "caption": "План крыши",
+          "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "id": "ecole-42up-campus-paris-2026",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124408/preview_7802-1_124408_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Фасадная надстройка École 42 над парижским кварталом",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-01",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124409/preview_7802-1_124409_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Деталь наружной оболочки из белых перфорированных металлических панелей",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-02",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124410/preview_7802-1_124410_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Терраса третьего уровня под консолью",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-03",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124411/preview_7802-1_124411_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Рабочее пространство на четвёртом этаже",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-04",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124412/preview_7802-1_124412_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Рабочее пространство с диагональными связями стальной фермы вдоль фасада",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-05",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124413/preview_7802-1_124413_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Ниши с красной тканевой отделкой внутри стальной фермы, четвёртый этаж",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-06",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124414/preview_7802-1_124414_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Амфитеатр — общий вид",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-07",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124415/preview_7802-1_124415_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Амфитеатр — второй ракурс",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-08",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124416/preview_7802-1_124416_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Зелёная кровля в центре квартала",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-09",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124417/preview_7802-1_124417_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Патио",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-10",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124420/preview_7802-1_124420_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Лестница со стрит-артом",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-11",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124421/preview_7802-1_124421_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Здание 1962 года до реконструкции",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-12",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124422/preview_7802-1_124422_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Здание после первой реконструкции AR Studio в 2013 году",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-13",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124407/preview_7802-1_124407_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Угол бульвара Бесьер, дневной вид",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-14",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124418/preview_7802-1_124418_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Угол бульвара Бесьер в сумерках",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-15",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124423/preview_7802-1_124423_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Съёмка участка с дрона до строительства",
+      "credit": "Фото/монтаж: IMGS+; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-16",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124424/preview_7802-1_124424_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Фотомонтаж предлагаемой надстройки",
+      "credit": "Фото/монтаж: IMGS+; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-17",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124419/preview_7802-1_124419_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Фасад со стороны бульвара в сумерках",
+      "credit": "Фото: 11h45; пресс-материалы AR Studio d’Architectures / v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-18",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124425/preview_7802-1_124425_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Вид с существующего корпуса (с 2013 года)",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-19",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124426/preview_7802-1_124426_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Положение пристройки",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-20",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124427/preview_7802-1_124427_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Предлагаемая вертикальная надстройка",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-21",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124428/preview_7802-1_124428_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Существующий разрез",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-22",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124429/preview_7802-1_124429_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "Предлагаемый разрез",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-23",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124430/preview_7802-1_124430_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "План верхнего уровня первого этажа",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    },
+    {
+      "id": "gallery-ecole-42up-campus-paris-2026-24",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124431/preview_7802-1_124431_sc_v2com.jpg",
+      "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
+      "caption": "План крыши",
+      "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
+    }
+  ]
+}
