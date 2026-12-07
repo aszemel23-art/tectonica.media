@@ -3667,5 +3667,165 @@
     "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com.",
     "width": 800,
     "height": 566
+  },
+  "bianni-wool-paper-arudeko": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124613/preview_7997-1_124613_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124613/preview_7997-1_124613_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+    "credit": "Фото: Bianca Streich / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "regent-park-4a": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124592/preview_1199-1_124592_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124592/preview_1199-1_124592_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+    "credit": "Визуализация: Cobe Architects / v2com",
+    "width": 800,
+    "height": 1063
+  },
+  "balnea-overnight": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122423/preview_1408-4_122423_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122423/preview_1408-4_122423_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+    "credit": "Фото: James Brittain / v2com",
+    "width": 800,
+    "height": 538
+  },
+  "arboria-quebec": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124466/preview_5174-10_124466_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124466/preview_5174-10_124466_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+    "credit": "Фото: Jessy Bernier / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "optima-aero-bromont": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124801/preview_5621-6_124801_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124801/preview_5621-6_124801_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+    "credit": "Фото: Phil Bernard / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "perma-serifos-mold": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124825/preview_5839-2_124825_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124825/preview_5839-2_124825_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+    "credit": "Фото: Giorgos Sfakianakis / v2com",
+    "width": 800,
+    "height": 599
+  },
+  "uqam-alexandra-school": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124599/preview_612-31_124599_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124599/preview_612-31_124599_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+    "credit": "Фото: Adrien Williams / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "mets-residence-block722": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123522/preview_6827-3_123522_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123522/preview_6827-3_123522_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+    "credit": "Фото: Ana Santl / v2com",
+    "width": 800,
+    "height": 1199
+  },
+  "euclid-ensuite": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122073/preview_7516-3_122073_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122073/preview_7516-3_122073_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+    "credit": "Фото: Riley Snelling / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "mira-earth-studios": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124622/preview_7977-1_124622_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124622/preview_7977-1_124622_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+    "credit": "Фото: César Béjar Studio / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "casa-do-lago-basilio": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124658/preview_7980-1_124658_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124658/preview_7980-1_124658_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+    "credit": "Фото: Felipe Araujo / v2com",
+    "width": 800,
+    "height": 483
+  },
+  "napoli-centro-direzionale": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124566/preview_810-2_124566_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124566/preview_810-2_124566_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+    "credit": "Изображение: Roland Halbe / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "camilo-framing-solitude": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124397/preview_7991-1_124397_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124397/preview_7991-1_124397_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+    "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "lit-lighting-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124503/preview_7501-18_124503_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124503/preview_7501-18_124503_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+    "credit": "Изображение: HGEsch / v2com",
+    "width": 800,
+    "height": 666
+  },
+  "rosselli-hillside": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124240/preview_7929-3_124240_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124240/preview_7929-3_124240_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+    "credit": "Изображение: Moshav Financial / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "reco-reconnaissance": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124403/preview_685-26_124403_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124403/preview_685-26_124403_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/685-26/reco-launches-reconaissance-its-awards-and-its-2030-campaign-to-accelerate-the-reuse-of-building-materials",
+    "credit": "Фото: Youssef Shoufan / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "melnikov-workshop-return": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Melnikov_House%2C_May_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Melnikov_House%2C_May_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Melnikov_House,_May_2021.jpg",
+    "credit": "Paulkuz · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 2662,
+    "height": 3550
+  },
+  "uram-kazan-riders": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Uram_Extreme_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Uram_Extreme_Park_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_01.jpg",
+    "credit": "MBH · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 9248,
+    "height": 6936
+  },
+  "kaban-waterside-kazan": {
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/kaban.jpg",
+    "fetch_url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/kaban.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%9A%D0%B0%D0%B1%D0%B0%D0%BD.jpg",
+    "credit": "Zilyagaripova (в EXIF указан Daniil Shvedov) · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0",
+    "width": 1920,
+    "height": 1282
+  },
+  "bentwood-side-chair-met": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Bentwood_Side_Chair_MET_235591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Bentwood_Side_Chair_MET_235591.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentwood_Side_Chair_MET_235591.jpg",
+    "credit": "The Metropolitan Museum of Art · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "width": 1796,
+    "height": 2308
   }
 }

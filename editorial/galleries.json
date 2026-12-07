@@ -6676,7 +6676,2347 @@
         "caption": "План крыши",
         "credit": "Проектное изображение: AR Studio d’Architectures / пресс-материалы v2com."
       }
-    ]
+    ],
+    "bianni-wool-paper-arudeko": [
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-1",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124616/preview_7997-1_124616_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Работа с волокном при изготовлении ковра",
+        "credit": "Фото: ARUDEKO / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-2",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124620/preview_7997-1_124620_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Остатки шерсти до переработки",
+        "credit": "Фото: ARUDEKO / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-3",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124618/preview_7997-1_124618_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Бумага из шерстяных волокон",
+        "credit": "Фото: ARUDEKO / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-4",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124619/preview_7997-1_124619_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Полотно из шерстяной бумаги",
+        "credit": "Фото: ARUDEKO / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-5",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124615/preview_7997-1_124615_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Переплетение абажура настольной лампы",
+        "credit": "Фото: Bianca Streich / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-6",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124614/preview_7997-1_124614_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Светильник Bianni в руках у автора",
+        "credit": "Фото: Bianca Streich / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-7",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124617/preview_7997-1_124617_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Структура материала под микроскопом",
+        "credit": "Фото: ARUDEKO / v2com"
+      },
+      {
+        "id": "gallery-bianni-wool-paper-arudeko-8",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124621/preview_7997-1_124621_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper",
+        "caption": "Цветные полосы в тканом полотне",
+        "credit": "Фото: Bianca Streich / v2com"
+      }
+    ],
+    "regent-park-4a": [
+      {
+        "id": "gallery-regent-park-4a-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124591/preview_1199-1_124591_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Освещённый первый этаж со стороны улицы",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      },
+      {
+        "id": "gallery-regent-park-4a-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124593/preview_1199-1_124593_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Угловой корпус",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      },
+      {
+        "id": "gallery-regent-park-4a-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124594/preview_1199-1_124594_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Балконы над тротуаром",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      },
+      {
+        "id": "gallery-regent-park-4a-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124595/preview_1199-1_124595_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Двор с деревьями",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      },
+      {
+        "id": "gallery-regent-park-4a-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124596/preview_1199-1_124596_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Вход со стороны двора",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      },
+      {
+        "id": "gallery-regent-park-4a-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124597/preview_1199-1_124597_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Вестибюль с видом на озеленение",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      },
+      {
+        "id": "gallery-regent-park-4a-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124598/preview_1199-1_124598_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a",
+        "caption": "Проход через вестибюль",
+        "credit": "Визуализация: Cobe Architects / v2com"
+      }
+    ],
+    "balnea-overnight": [
+      {
+        "id": "gallery-balnea-overnight-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122424/preview_1408-4_122424_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Кресла у окна в сад",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122425/preview_1408-4_122425_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Место для чтения у остеклённой стены",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122426/preview_1408-4_122426_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Камин в деревянной перегородке",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122427/preview_1408-4_122427_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Стол у входа в общую комнату",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122436/preview_1408-4_122436_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Спальное место у окна",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122428/preview_1408-4_122428_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Спальня с видом на зелень",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122433/preview_1408-4_122433_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Светильник у изголовья",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122438/preview_1408-4_122438_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Корпус среди посадок",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122429/preview_1408-4_122429_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Спальня и оконная ниша",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122430/preview_1408-4_122430_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Столик в номере",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122431/preview_1408-4_122431_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Кровать напротив окна",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122432/preview_1408-4_122432_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Вид из глубины спальни",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122434/preview_1408-4_122434_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Проход к санузлу",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122435/preview_1408-4_122435_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Раковина в деревянной нише",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122441/preview_1408-4_122441_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Крытая площадка у сада",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122442/preview_1408-4_122442_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Длинный обеденный стол у окна",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122444/preview_1408-4_122444_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Обеденный зал с деревянными рейками",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122445/preview_1408-4_122445_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Проход между гостиной и камином",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122446/preview_1408-4_122446_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Гостиная со стороны обеденной зоны",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122447/preview_1408-4_122447_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Кресла и диван в общей комнате",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122449/preview_1408-4_122449_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Кухня за стойкой",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122450/preview_1408-4_122450_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Широкое окно рядом с кроватью",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122451/preview_1408-4_122451_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Оконная ниша в номере",
+        "credit": "Фото: James Brittain / v2com"
+      },
+      {
+        "id": "gallery-balnea-overnight-24",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122440/preview_1408-4_122440_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination",
+        "caption": "Корпус и дорожка вечером",
+        "credit": "Фото: James Brittain / v2com"
+      }
+    ],
+    "arboria-quebec": [
+      {
+        "id": "gallery-arboria-quebec-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124468/preview_5174-10_124468_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Фасад с лоджиями",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124471/preview_5174-10_124471_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Торец со стороны улицы",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124473/preview_5174-10_124473_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Корпус за деревьями",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124463/preview_5174-10_124463_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Угловой вид с перекрёстка",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124476/preview_5174-10_124476_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Балконы над первым этажом",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124472/preview_5174-10_124472_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Окна светлого фасада",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124467/preview_5174-10_124467_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Вход между кирпичными стенами",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124464/preview_5174-10_124464_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Остекление со стороны газона",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124465/preview_5174-10_124465_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Круглое окно в кирпичной стене",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124469/preview_5174-10_124469_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Проход между корпусами",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124470/preview_5174-10_124470_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Главный фасад в сумерках",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124475/preview_5174-10_124475_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Вечерний вид с угла",
+        "credit": "Фото: Jessy Bernier / v2com"
+      },
+      {
+        "id": "gallery-arboria-quebec-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124474/preview_5174-10_124474_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city",
+        "caption": "Дом с освещёнными окнами",
+        "credit": "Фото: Jessy Bernier / v2com"
+      }
+    ],
+    "optima-aero-bromont": [
+      {
+        "id": "gallery-optima-aero-bromont-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124800/preview_5621-6_124800_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Остеклённый вход",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124799/preview_5621-6_124799_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Угловой вид на светлый корпус",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124802/preview_5621-6_124802_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Высокий портал над входом",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124803/preview_5621-6_124803_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Двор между корпусами",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124804/preview_5621-6_124804_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Металлическая обшивка и эмблема",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124798/preview_5621-6_124798_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Вид сверху на места для отдыха",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124805/preview_5621-6_124805_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Винтовая лестница в холле",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124806/preview_5621-6_124806_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Ступени и центральная опора",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124807/preview_5621-6_124807_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Вертолёт в производственном помещении",
+        "credit": "Фото: Phil Bernard / v2com"
+      },
+      {
+        "id": "gallery-optima-aero-bromont-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124808/preview_5621-6_124808_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero",
+        "caption": "Остеклённый фасад со стороны посадок",
+        "credit": "Фото: Phil Bernard / v2com"
+      }
+    ],
+    "perma-serifos-mold": [
+      {
+        "id": "gallery-perma-serifos-mold-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124827/preview_5839-2_124827_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Дома на фоне горы",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124826/preview_5839-2_124826_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Дворы между каменными стенами",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124824/preview_5839-2_124824_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Вид из-за скальных выступов",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124844/preview_5839-2_124844_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Резиденции над морем",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124843/preview_5839-2_124843_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Комплекс сверху",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124828/preview_5839-2_124828_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Бассейн и мощение сверху",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124829/preview_5839-2_124829_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Посадки между стенами",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124830/preview_5839-2_124830_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Границы дворов сверху",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124847/preview_5839-2_124847_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Проход вдоль воды",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124833/preview_5839-2_124833_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Стол в открытом дворике",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124834/preview_5839-2_124834_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Тень у каменной стены",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124835/preview_5839-2_124835_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Балки над переходом",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124836/preview_5839-2_124836_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Ступени во дворе",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124849/preview_5839-2_124849_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Фактура камня",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124831/preview_5839-2_124831_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Узкий вид между стенами",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124845/preview_5839-2_124845_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Балки на фоне неба",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124846/preview_5839-2_124846_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Спальня с видом к морю",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124842/preview_5839-2_124842_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Проход внутри дома",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124818/preview_5839-2_124818_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Ниша с раковинами",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124838/preview_5839-2_124838_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Кровля на фоне острова",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124839/preview_5839-2_124839_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Бассейн над склоном",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124848/preview_5839-2_124848_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Каменный столб у моря",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124840/preview_5839-2_124840_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Тень балки на стене",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      },
+      {
+        "id": "gallery-perma-serifos-mold-24",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124819/preview_5839-2_124819_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos",
+        "caption": "Комплекс среди скал вечером",
+        "credit": "Фото: Giorgos Sfakianakis / v2com"
+      }
+    ],
+    "uqam-alexandra-school": [
+      {
+        "id": "gallery-uqam-alexandra-school-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124609/preview_612-31_124609_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Старый корпус и надстройка с угла улицы",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124610/preview_612-31_124610_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Каменный фасад вдоль тротуара",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124608/preview_612-31_124608_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Надстройка над рядами старых окон",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124611/preview_612-31_124611_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Переход между корпусами",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124604/preview_612-31_124604_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Стык надстройки и каменной кладки",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124607/preview_612-31_124607_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Лестница у остеклённого атриума",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124600/preview_612-31_124600_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Внутренние ступени и коридор",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124603/preview_612-31_124603_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Переход со стеклянным ограждением",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124601/preview_612-31_124601_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Вид на нижний уровень",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124602/preview_612-31_124602_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Коридор у учебных помещений",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124605/preview_612-31_124605_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Аудитория со ступенчатыми рядами",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124606/preview_612-31_124606_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Открытая терраса",
+        "credit": "Фото: Adrien Williams / v2com"
+      },
+      {
+        "id": "gallery-uqam-alexandra-school-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124612/preview_612-31_124612_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin",
+        "caption": "Уличный фасад целиком",
+        "credit": "Фото: Adrien Williams / v2com"
+      }
+    ],
+    "mets-residence-block722": [
+      {
+        "id": "gallery-mets-residence-block722-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123520/preview_6827-3_123520_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Балконы с посадками",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123521/preview_6827-3_123521_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Окна над зелёным двором",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123523/preview_6827-3_123523_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Растения у каменной стены",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123588/preview_6827-3_123588_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Кухня и деревянный остров",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123589/preview_6827-3_123589_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Общий вид кухни и столовой",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123590/preview_6827-3_123590_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Стол у стены с нишей",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123591/preview_6827-3_123591_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Гостиная со светлым диваном",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123592/preview_6827-3_123592_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Проход между кухней и столовой",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123593/preview_6827-3_123593_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Спальня с деревянным изголовьем",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123594/preview_6827-3_123594_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Кресла на лоджии",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123595/preview_6827-3_123595_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Лестница внутри дома",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123596/preview_6827-3_123596_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Городской пейзаж с крыши",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123597/preview_6827-3_123597_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Бассейн на верхней террасе",
+        "credit": "Фото: Ana Santl / v2com"
+      },
+      {
+        "id": "gallery-mets-residence-block722-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123598/preview_6827-3_123598_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence",
+        "caption": "Место для отдыха рядом с бассейном",
+        "credit": "Фото: Ana Santl / v2com"
+      }
+    ],
+    "euclid-ensuite": [
+      {
+        "id": "gallery-euclid-ensuite-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122077/preview_7516-3_122077_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Проход из спальни к раковине",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122068/preview_7516-3_122068_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Окно рядом со столешницей",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122065/preview_7516-3_122065_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Пергола во дворе",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122059/preview_7516-3_122059_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Вид вдоль деревянного настила",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122062/preview_7516-3_122062_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Растения под открытым небом",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122074/preview_7516-3_122074_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Ванная с окном в торце",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122070/preview_7516-3_122070_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Отделка душевой",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122072/preview_7516-3_122072_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Вид между душевой и коридором",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122082/preview_7516-3_122082_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Душевая в вечернем свете",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122075/preview_7516-3_122075_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Раковина рядом с душевой",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122076/preview_7516-3_122076_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Дверь в ванной",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122069/preview_7516-3_122069_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Коридор к спальне",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122067/preview_7516-3_122067_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Окно у кровати",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122071/preview_7516-3_122071_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Встроенная полка рядом с окном",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122066/preview_7516-3_122066_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Спальня со стороны изголовья",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122060/preview_7516-3_122060_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Скамья у ограждения двора",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122061/preview_7516-3_122061_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Угол двора с подушками",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122064/preview_7516-3_122064_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Балки перголы",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122083/preview_7516-3_122083_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Круглая деталь в облицовке",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122084/preview_7516-3_122084_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Углубление в каменной поверхности",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122081/preview_7516-3_122081_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Стык плоскостей отделки",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122087/preview_7516-3_122087_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Вид на двор сверху",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122088/preview_7516-3_122088_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Дом среди соседних строений",
+        "credit": "Фото: Riley Snelling / v2com"
+      },
+      {
+        "id": "gallery-euclid-ensuite-24",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122089/preview_7516-3_122089_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite",
+        "caption": "Участок и окружающий квартал сверху",
+        "credit": "Фото: Riley Snelling / v2com"
+      }
+    ],
+    "mira-earth-studios": [
+      {
+        "id": "gallery-mira-earth-studios-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124623/preview_7977-1_124623_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Дорожки между корпусами сверху",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124624/preview_7977-1_124624_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Расположение домиков на участке",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124625/preview_7977-1_124625_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Панорама долины",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124626/preview_7977-1_124626_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Пейзаж за стеной террасы",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124627/preview_7977-1_124627_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Группа корпусов среди валунов",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124628/preview_7977-1_124628_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Дома у подножия холмов",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124629/preview_7977-1_124629_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Стены рядом со скальными выходами",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124630/preview_7977-1_124630_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Круглая купель у террасы",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124631/preview_7977-1_124631_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Общие помещения в вечернем свете",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124632/preview_7977-1_124632_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Высокая стена у прохода",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124633/preview_7977-1_124633_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Терраса у бассейна",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124634/preview_7977-1_124634_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Небольшой двор у корпуса",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124635/preview_7977-1_124635_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Вода и настил открытой площадки",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124636/preview_7977-1_124636_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Двор с посадками",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124637/preview_7977-1_124637_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Обеденная площадка под навесом",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124638/preview_7977-1_124638_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Открытые полки в интерьере",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124639/preview_7977-1_124639_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Вход между массивами камня",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124640/preview_7977-1_124640_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Спальня в земляных тонах",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124641/preview_7977-1_124641_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Деревянные двери внутри номера",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124642/preview_7977-1_124642_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Кресло в глубине комнаты",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124643/preview_7977-1_124643_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Дорожка между валунами",
+        "credit": "Фото: César Béjar Studio / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124644/preview_7977-1_124644_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Круглое окно в потолке",
+        "credit": "Фото: Technicolor Shot Dh / v2com"
+      },
+      {
+        "id": "gallery-mira-earth-studios-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124645/preview_7977-1_124645_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios",
+        "caption": "Боковой свет на стене из трамбованной земли",
+        "credit": "Фото: Javier Ramirez / v2com"
+      }
+    ],
+    "casa-do-lago-basilio": [
+      {
+        "id": "gallery-casa-do-lago-basilio-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124659/preview_7980-1_124659_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Корпус за кронами",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124660/preview_7980-1_124660_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Остеклённый этаж над садом",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124661/preview_7980-1_124661_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Деревянный фасад со стороны склона",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124662/preview_7980-1_124662_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Ажурная стена вдоль лужайки",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124663/preview_7980-1_124663_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Двор и бассейн",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124664/preview_7980-1_124664_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Открытая площадка у дерева",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124665/preview_7980-1_124665_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Экран вдоль фасада",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124666/preview_7980-1_124666_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Ступени между посадками",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124667/preview_7980-1_124667_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Дерево рядом с террасой",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124668/preview_7980-1_124668_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Терраса в сумерках",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124669/preview_7980-1_124669_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Балкон под свесом крыши",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124670/preview_7980-1_124670_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Край балкона",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124671/preview_7980-1_124671_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Галерея у кромки леса",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124672/preview_7980-1_124672_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Окно в сторону крон",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124673/preview_7980-1_124673_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Двусветная гостиная",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124674/preview_7980-1_124674_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Проход по верхнему этажу",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124675/preview_7980-1_124675_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Тени от экрана на полу",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124676/preview_7980-1_124676_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Длинная галерея",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124677/preview_7980-1_124677_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Поворот галереи",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124678/preview_7980-1_124678_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Столовая рядом с кухней",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124679/preview_7980-1_124679_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Гостиная у остеклённой стены",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124680/preview_7980-1_124680_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Стол у окна",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124681/preview_7980-1_124681_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Кухня за деревянной стойкой",
+        "credit": "Фото: Felipe Araujo / v2com"
+      },
+      {
+        "id": "gallery-casa-do-lago-basilio-24",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124682/preview_7980-1_124682_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature",
+        "caption": "Лестница над зоной отдыха",
+        "credit": "Фото: Felipe Araujo / v2com"
+      }
+    ],
+    "napoli-centro-direzionale": [
+      {
+        "id": "gallery-napoli-centro-direzionale-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124567/preview_810-2_124567_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Кровля со стороны площади",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124565/preview_810-2_124565_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Павильон вечером",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124568/preview_810-2_124568_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Волнистый край кровли",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124570/preview_810-2_124570_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Деревянные рёбра над входом",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124571/preview_810-2_124571_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Опоры и лестница под навесом",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124572/preview_810-2_124572_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Ступени под сводом",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124573/preview_810-2_124573_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Спуск с площади",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124577/preview_810-2_124577_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Цветная облицовка платформы",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124575/preview_810-2_124575_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Опора у края навеса",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124576/preview_810-2_124576_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Деревянные рёбра вблизи",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124578/preview_810-2_124578_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Вестибюль под землёй",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124580/preview_810-2_124580_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Проход вдоль красной стены",
+        "credit": "Изображение: Roland Halbe / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124581/preview_810-2_124581_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Бенедетта Тальябуэ у станции",
+        "credit": "Изображение: Paolo Fassoli / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124582/preview_810-2_124582_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "План станции в квартале",
+        "credit": "Изображение: Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124583/preview_810-2_124583_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Схема подходов",
+        "credit": "Изображение: Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124584/preview_810-2_124584_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Поперечный разрез",
+        "credit": "Изображение: Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124585/preview_810-2_124585_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Продольный разрез",
+        "credit": "Изображение: Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124586/preview_810-2_124586_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Чертежи подземных уровней",
+        "credit": "Изображение: Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124587/preview_810-2_124587_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Исследование формы навеса",
+        "credit": "Изображение: Courtesy of Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124588/preview_810-2_124588_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Пространственная схема станции",
+        "credit": "Изображение: Courtesy of Benedetta Tagliabue – EMBT Architects / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124589/preview_810-2_124589_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Макет поверхности кровли",
+        "credit": "Изображение: Lluc Miralles / v2com"
+      },
+      {
+        "id": "gallery-napoli-centro-direzionale-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124590/preview_810-2_124590_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects",
+        "caption": "Макет деревянных рёбер в разрезе",
+        "credit": "Изображение: Lluc Miralles / v2com"
+      }
+    ],
+    "camilo-framing-solitude": [
+      {
+        "id": "gallery-camilo-framing-solitude-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124401/preview_7991-1_124401_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Полки и рабочее место",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124392/preview_7991-1_124392_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Вид вдоль комнаты",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124398/preview_7991-1_124398_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Предмет в нише",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124389/preview_7991-1_124389_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Разобранная пространственная схема",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124390/preview_7991-1_124390_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Разрез с фигурами людей",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124394/preview_7991-1_124394_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Последовательность движений",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124386/preview_7991-1_124386_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Фигуры и границы рабочего места",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124387/preview_7991-1_124387_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Варианты проёмов",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124388/preview_7991-1_124388_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Схема размещения перегородок",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124391/preview_7991-1_124391_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Аксонометрия рабочего пространства",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124396/preview_7991-1_124396_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Объёмная схема с верхним светом",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124399/preview_7991-1_124399_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Продольный разрез",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124402/preview_7991-1_124402_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Модель с площадкой у входа",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124400/preview_7991-1_124400_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "Модель с открытой частью",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124393/preview_7991-1_124393_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "План помещений",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      },
+      {
+        "id": "gallery-camilo-framing-solitude-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124395/preview_7991-1_124395_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude",
+        "caption": "План основного этажа",
+        "credit": "Проектная графика: Camilo Trujillo / Camilo Studio / v2com"
+      }
+    ],
+    "lit-lighting-2026": [
+      {
+        "id": "gallery-lit-lighting-2026-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124502/preview_7501-18_124502_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Собор в панораме города · Cologne Cathedral. Licht Kunst Licht AG",
+        "credit": "Изображение: HGEsch / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124504/preview_7501-18_124504_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Подвес со стеклянным плафоном · Buoy Pendant. Allied Maker",
+        "credit": "Изображение: Allied Maker / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124505/preview_7501-18_124505_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Подвес в рассеянном свете · Buoy Pendant. Allied Maker",
+        "credit": "Изображение: Allied Maker / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124508/preview_7501-18_124508_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Световой узор купола · The City of Cosmos - Update, Explore, Grow. Brandston Partnership Inc.",
+        "credit": "Изображение: bpi / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124509/preview_7501-18_124509_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Освещение вычислительного центра · Digital Economy Computing Power Center. Puri Lighting Design",
+        "credit": "Изображение: Puri Lighting Design / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124510/preview_7501-18_124510_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет в выставочном зале · Fondation Cartier pour l’art contemporain. L'Observatoire International",
+        "credit": "Изображение: Martin Argyroglo, Luc Boegly / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124511/preview_7501-18_124511_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Освещение культурного центра · Community Cultural Center. Studio K - STK Iluminación",
+        "credit": "Изображение: Francesco Russo / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124512/preview_7501-18_124512_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Подсветка моста · Benjamin Franklin Bridge. The Lighting Practice",
+        "credit": "Изображение: Elevated Angles and Alyssa Chiampi / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124513/preview_7501-18_124513_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет вдоль переправы · Williams Crossing Bridge. Domingo Gonzalez Associates",
+        "credit": "Изображение: High Caliber Captures / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124514/preview_7501-18_124514_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Подвесы над столами · Onuki at The Ilisian. EDEKO Lighting Studio",
+        "credit": "Изображение: Gavriil Papadiotis / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124515/preview_7501-18_124515_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Вход в ресторан · Boro Restaurant. ESTUDIO DEDÓS",
+        "credit": "Изображение: Ricardo Sánchez - Alejandro henao / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124516/preview_7501-18_124516_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет в гостевой зоне · Foogu. Kirana Tata Cahaya",
+        "credit": "Изображение: Kung Photograph / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124517/preview_7501-18_124517_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Подсветка фасада · Ekiben South. 18Fifty",
+        "credit": "Изображение: Gavriil Papadiotis / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124518/preview_7501-18_124518_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет на городской площади · 1221 Avenue of the Americas East Plaza Renovation. Lighting Beyond",
+        "credit": "Изображение: Tom Sibley / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124519/preview_7501-18_124519_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Освещение выставки · Jeff Koons: ‘Venus’ Lespugue Exhibition. ASlight Studio",
+        "credit": "Изображение: Paris Tavitian © Museum of Cycladic Art / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124520/preview_7501-18_124520_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет в интерьере · 113 Spring. Tillotson Design Associates",
+        "credit": "Изображение: Hanna Grankvist / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124521/preview_7501-18_124521_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Вход в бутик · Maison Rahul Mishra. studioEVM.",
+        "credit": "Изображение: Pankaj Anand / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124522/preview_7501-18_124522_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Освещение каменного дома · Wishing Well. Ström",
+        "credit": "Изображение: FRENCH+TYE / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124523/preview_7501-18_124523_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет на террасе виллы · VILLA 49. Kris Lin International Design",
+        "credit": "Изображение: Kris Lin international Design / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124524/preview_7501-18_124524_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Освещение футбольного центра · Xi'an International Football Center. Lichtvision Design Limited",
+        "credit": "Изображение: Seilaojiong / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124525/preview_7501-18_124525_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Ночной маршрут через парк · Nightscape Regeneration of Songshan Cultural and Creative Park. J.Y.Lighting Design",
+        "credit": "Изображение: Rex Chu / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124526/preview_7501-18_124526_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Кровля с подсветкой · The Red Sea Edition. CD+M Lighting Design Group LLC",
+        "credit": "Изображение: Red Sea Global; The Red Sea Edition / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124527/preview_7501-18_124527_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет в доме с крутой крышей · Kanolly Hakuba. DAY & LIGHT",
+        "credit": "Изображение: Yasutake Kondo / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-24",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124528/preview_7501-18_124528_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Фасад в вечернем свете · La maison Cauchie. Light-to-Light",
+        "credit": "Изображение: Light to Light / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-25",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124529/preview_7501-18_124529_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Освещение крепости · Akershus Fortress. Zenisk",
+        "credit": "Изображение: Mara Hein, Annichen Piene / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-26",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124530/preview_7501-18_124530_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет в зоне ожидания · Howarth Plastic Surgery. Light Directions",
+        "credit": "Изображение: Kevin Brost / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-27",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124541/preview_7501-18_124541_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Фестивальная инсталляция · Betweenness - Main Installation of Shanghai International Light Festival Jinji Lake Sub Venue. Brandston Partnership Inc.",
+        "credit": "Изображение: Fei Yan / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-28",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124542/preview_7501-18_124542_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Сценический свет · The Last Dinner Party - From The Pyre. Dusk Creative Ltd",
+        "credit": "Изображение: Nora Nishevci / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-29",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124546/preview_7501-18_124546_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Световая проекция · Motime Night Painting. Sanseshi Design Institute",
+        "credit": "Изображение: Original on-site shooting of the project's night scene / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-30",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124547/preview_7501-18_124547_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Подсветка фасада · Netflix House Philadelphia. Visual Terrain, Inc.",
+        "credit": "Изображение: Courtesy of Netflix / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-31",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124549/preview_7501-18_124549_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Миниатюрный светильник · The MINI G — Invisible Light. Significant Impact. MAERICH / @maerich_official",
+        "credit": "Изображение: MAERICH / @maerich_official / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-32",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124551/preview_7501-18_124551_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Коллекция светильников · The Anisora Collection by White Teak. The White Teak Company by Asian Paints",
+        "credit": "Изображение: The White Teak Company by Asian Paints / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-33",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124554/preview_7501-18_124554_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Скульптурные светильники · IVY. Waxy Design",
+        "credit": "Изображение: Waxy Design / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-34",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124557/preview_7501-18_124557_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Настольные лампы · WOAW - Single Double Table Lamp. Mr.John's Goods by Nader Gammas",
+        "credit": "Изображение: Additional Photography: Matthew Carasella / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-35",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124559/preview_7501-18_124559_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Интерактивная световая конструкция · Parallels – Interactive Structures. TRANSVERSAL Studio",
+        "credit": "Изображение: Stéphane Brügger, Hamie Robitaille / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-36",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124562/preview_7501-18_124562_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Свет среди каменных стен · STONE-BUILT MEMORIES: Lighting Design for a Cultural Centre in Folegandros. National Technical University of Athens. Emmanouil Ashkar. Professor Sofia Tsiraki.",
+        "credit": "Изображение: Emmanouil Ashkar / v2com"
+      },
+      {
+        "id": "gallery-lit-lighting-2026-37",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124563/preview_7501-18_124563_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners",
+        "caption": "Точечный свет в инсталляции · Drewdrops. University of California Los Angeles. Shahab Askarian.",
+        "credit": "Изображение: Shahab Askarian. / v2com"
+      }
+    ],
+    "rosselli-hillside": [
+      {
+        "id": "gallery-rosselli-hillside-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124244/preview_7929-3_124244_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Терраса над гаванью",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124241/preview_7929-3_124241_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Изгиб фасада",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124243/preview_7929-3_124243_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Вид на город между корпусами",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-04",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124242/preview_7929-3_124242_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Колоннада открытой террасы",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-05",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124237/preview_7929-3_124237_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Каменные ступени",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-06",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124239/preview_7929-3_124239_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Проём в сторону гавани",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-07",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124238/preview_7929-3_124238_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Проход с верхним светом",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-08",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124249/preview_7929-3_124249_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Закруглённое окно",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-09",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124234/preview_7929-3_124234_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Угол с панорамным остеклением",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-10",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124235/preview_7929-3_124235_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Мост через окно",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-11",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124265/preview_7929-3_124265_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Винтовая лестница",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-12",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124270/preview_7929-3_124270_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Овальное окно у лестницы",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-13",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124260/preview_7929-3_124260_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Светлая кухня",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-14",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124279/preview_7929-3_124279_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Кухня со стороны гостиной",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-15",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124245/preview_7929-3_124245_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Закруглённый край столешницы",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-16",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124246/preview_7929-3_124246_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Стык дерева и светлого камня",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-17",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124278/preview_7929-3_124278_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Гостиная с видом на город",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-18",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124261/preview_7929-3_124261_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Камин у белой стены",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-19",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124255/preview_7929-3_124255_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Настенная деталь",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-20",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124273/preview_7929-3_124273_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Ниша для скульптуры",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-21",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124257/preview_7929-3_124257_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Стол у панорамного окна",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-22",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124271/preview_7929-3_124271_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Гостиная с мягкой мебелью",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-23",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124281/preview_7929-3_124281_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Обеденное место и камин",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-24",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124259/preview_7929-3_124259_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Проход в сад",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-25",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124266/preview_7929-3_124266_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Открытая кухня",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-26",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124269/preview_7929-3_124269_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Раковина у зеркала",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-27",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124236/preview_7929-3_124236_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Каменная облицовка ванной",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-28",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124267/preview_7929-3_124267_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Спальня с выходом наружу",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-29",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124268/preview_7929-3_124268_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Тень решётки у спальни",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-30",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124262/preview_7929-3_124262_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Проход между колоннами",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-31",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124254/preview_7929-3_124254_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Колонны из камня",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-32",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124274/preview_7929-3_124274_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Окна над бассейном",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-33",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124272/preview_7929-3_124272_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Бассейн и лестница в интерьере",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-34",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124258/preview_7929-3_124258_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Корпус вдоль бассейна",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-35",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124263/preview_7929-3_124263_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Терраса у воды",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-36",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124264/preview_7929-3_124264_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Площадка у скруглённого фасада",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-37",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124251/preview_7929-3_124251_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Перфорированная ставня",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-38",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124275/preview_7929-3_124275_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Малое окно под кровлей",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-39",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124248/preview_7929-3_124248_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Свет сквозь узорчатое стекло",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-40",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124247/preview_7929-3_124247_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Закат через круглое окно",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-41",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124276/preview_7929-3_124276_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Терраса в вечернем свете",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-42",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124252/preview_7929-3_124252_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Вид в сторону города из комнаты",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-43",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124280/preview_7929-3_124280_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Кровля и дальняя панорама",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-44",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124250/preview_7929-3_124250_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Торец корпуса в сумерках",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-45",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124253/preview_7929-3_124253_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Вечерняя подсветка фасада",
+        "credit": "Изображение: Moshav Financial / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-46",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124381/preview_7929-3_124381_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Авторский рисунок фасада",
+        "credit": "Изображение: Luigi Rosselli Sketch / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-47",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124382/preview_7929-3_124382_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Аксонометрический эскиз участка",
+        "credit": "Изображение: Luigi Rosselli Sketch / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-48",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124383/preview_7929-3_124383_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Эскиз внутреннего двора",
+        "credit": "Изображение: Luigi Rosselli Sketch / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-49",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124384/preview_7929-3_124384_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Эскиз прохода",
+        "credit": "Изображение: Luigi Rosselli Sketch / v2com"
+      },
+      {
+        "id": "gallery-rosselli-hillside-50",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124385/preview_7929-3_124385_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour",
+        "caption": "Эскиз входа",
+        "credit": "Изображение: Luigi Rosselli Sketch / v2com"
+      }
+    ],
+    "reco-reconnaissance": [
+      {
+        "id": "gallery-reco-reconnaissance-01",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124404/preview_685-26_124404_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/685-26/reco-launches-reconaissance-its-awards-and-its-2030-campaign-to-accelerate-the-reuse-of-building-materials",
+        "caption": "Знак премии RECOnaissance",
+        "credit": "Фото: Youssef Shoufan / v2com"
+      },
+      {
+        "id": "gallery-reco-reconnaissance-02",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124405/preview_685-26_124405_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/685-26/reco-launches-reconaissance-its-awards-and-its-2030-campaign-to-accelerate-the-reuse-of-building-materials",
+        "caption": "Гости церемонии",
+        "credit": "Фото: Youssef Shoufan / v2com"
+      },
+      {
+        "id": "gallery-reco-reconnaissance-03",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124406/preview_685-26_124406_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/685-26/reco-launches-reconaissance-its-awards-and-its-2030-campaign-to-accelerate-the-reuse-of-building-materials",
+        "caption": "Презентация кампании RÉCO",
+        "credit": "Фото: Youssef Shoufan / v2com"
+      }
+    ],
+    "melnikov-workshop-return": [],
+    "uram-kazan-riders": [
+      {
+        "id": "gallery-uram-kazan-riders-2",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-02.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_02.jpg",
+        "caption": "На закате виден плавный переход от дорожки к площадке для катания.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-3",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-03.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_03.jpg",
+        "caption": "За бетонными волнами скейт-парка проходит эстакада.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-4",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-04.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_04.jpg",
+        "caption": "План парка у входа показывает расположение площадок.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-5",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-05.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_05.jpg",
+        "caption": "Пролёты моста «Миллениум» над Казанкой.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-6",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-06.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_06.jpg",
+        "caption": "Сквозной бетонный тоннель на площадке для катания.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-7",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-07.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_07.jpg",
+        "caption": "Велосипедисты у края чаши под мостом.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-8",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-08.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_08.jpg",
+        "caption": "Переход между чашами скейт-парка.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-9",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-09.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_09.jpg",
+        "caption": "Открытая площадка у травяного откоса.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-10",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-10.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_10.jpg",
+        "caption": "Ступени и наклонные плоскости на одной площадке.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-11",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-11.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_11.jpg",
+        "caption": "Мост «Миллениум» со стороны набережной.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-12",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-12.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_12.jpg",
+        "caption": "Газон у моста служит местом отдыха.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-13",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-13.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_13.jpg",
+        "caption": "Бетонные блоки разной высоты на площадке для паркура.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-14",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-14.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_14.jpg",
+        "caption": "Боковой свет подчёркивает изгиб стенки рампы.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-15",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-15.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_15.jpg",
+        "caption": "Вид через деревянные элементы конструкции.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-16",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-16.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_16.jpg",
+        "caption": "Круглая площадка с перекладинами.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-17",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-17.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_17.jpg",
+        "caption": "Скамьи у площадки для катания.",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      },
+      {
+        "id": "gallery-uram-kazan-riders-18",
+        "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-06/uram-gallery-18.webp",
+        "source": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_from_Millennium_bridge.jpg",
+        "caption": "Парк с высоты моста «Миллениум».",
+        "credit": "Фото: MBH / Wikimedia Commons, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)."
+      }
+    ],
+    "kaban-waterside-kazan": [],
+    "bentwood-side-chair-met": []
   },
   "covers": [
     {
@@ -8742,6 +11082,106 @@
       "excluded": [],
       "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7802-01/42up-extension-of-the-42-paris-campus-originally-delivered-in-2013",
       "note": "Проверены все 25 изображений пресс-кита. Страница предназначена для журналистов; в условиях указано, что фотографии можно публиковать с корректным кредитом и ссылкой на v2com. Все 25 кадров включены, подписи и авторство сохранены; фотографии, монтажи, планы и разрезы обозначены по типу. Используются доступные превью без увеличения разрешения."
+    },
+    "bianni-wool-paper-arudeko": {
+      "sourceImageCount": 9,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7997-01/bianni-wool-paper"
+    },
+    "regent-park-4a": {
+      "sourceImageCount": 8,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1199-01/architects-alliance-and-cobe-win-canadian-architect-award-of-excellence-for-regent-park-building-4a"
+    },
+    "balnea-overnight": {
+      "sourceImageCount": 25,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1408-04/balnea-reinvents-itself-as-a-nature-based-stay-destination"
+    },
+    "arboria-quebec": {
+      "sourceImageCount": 14,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5174-10/arboria-105-units-in-the-heart-of-the-d-estimauville-eco-neighborhood-in-quebec-city"
+    },
+    "optima-aero-bromont": {
+      "sourceImageCount": 11,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5621-06/optima-aero"
+    },
+    "perma-serifos-mold": {
+      "sourceImageCount": 25,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5839-02/perma-serifos"
+    },
+    "uqam-alexandra-school": {
+      "sourceImageCount": 14,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-31/uqam-s-entrepreneurship-and-innovation-pavilion-the-former-alexandra-school-rehabilitated-in-the-heart-of-the-quartier-latin"
+    },
+    "mets-residence-block722": {
+      "sourceImageCount": 15,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6827-03/mets-residence"
+    },
+    "euclid-ensuite": {
+      "sourceImageCount": 25,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7516-03/euclid-ensuite"
+    },
+    "mira-earth-studios": {
+      "sourceImageCount": 24,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7977-01/mira-earth-studios"
+    },
+    "casa-do-lago-basilio": {
+      "sourceImageCount": 25,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7980-01/casa-do-lago-architecture-in-harmony-with-nature"
+    },
+    "napoli-centro-direzionale": {
+      "sourceImageCount": 23,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/810-02/naples-underground-central-station-centro-direzionale-by-benedetta-tagliabue-embt-architects"
+    },
+    "camilo-framing-solitude": {
+      "sourceImageCount": 17,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7991-01/framing-solitude"
+    },
+    "lit-lighting-2026": {
+      "sourceImageCount": 38,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/7501-18/cologne-cathedral-and-a-dome-in-shanghai-lead-the-lit-lighting-design-awards-2026-winners"
+    },
+    "rosselli-hillside": {
+      "sourceImageCount": 51,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7929-03/luigi-rosselli-completes-a-203-million-italian-hill-estate-above-sydney-harbour"
+    },
+    "reco-reconnaissance": {
+      "sourceImageCount": 4,
+      "excluded": [],
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/685-26/reco-launches-reconaissance-its-awards-and-its-2030-campaign-to-accelerate-the-reuse-of-building-materials"
+    },
+    "melnikov-workshop-return": {
+      "sourceImageCount": 1,
+      "excluded": [],
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Melnikov_House,_May_2021.jpg"
+    },
+    "uram-kazan-riders": {
+      "sourceImageCount": 18,
+      "excluded": [],
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Uram_Extreme_Park_01.jpg"
+    },
+    "kaban-waterside-kazan": {
+      "sourceImageCount": 1,
+      "excluded": [],
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B1%D0%B5%D1%80%D0%B5%D0%B6%D0%BD%D0%B0%D1%8F_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0_%D0%9A%D0%B0%D0%B1%D0%B0%D0%BD.jpg"
+    },
+    "bentwood-side-chair-met": {
+      "sourceImageCount": 1,
+      "excluded": [],
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Bentwood_Side_Chair_MET_235591.jpg"
     }
   }
 }
