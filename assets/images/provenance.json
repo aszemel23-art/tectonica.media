@@ -3827,5 +3827,165 @@
     "credit": "The Metropolitan Museum of Art · CC0 · http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "width": 1796,
     "height": 2308
+  },
+  "aghdam-three-building-types": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123666/preview_2250-4_123666_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123666/preview_2250-4_123666_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2250-04/willli-for-aghdam-between-reconstruction-and-identity-social-housing-azerbaijan",
+    "credit": "Графика: nerma linsberger studio / v2com",
+    "width": 800,
+    "height": 489
+  },
+  "arkobject-istanbul-objects": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122455/preview_7948-2_122455_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122455/preview_7948-2_122455_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7948-02/arkobject-istanbul-s-craft-culture-takes-contemporary-form",
+    "credit": "Фото: Sinan Çırak / v2com",
+    "width": 800,
+    "height": 999
+  },
+  "bengaluru-material-lab": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119941/preview_7002-3_119941_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119941/preview_7002-3_119941_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7002-03/the-material-lab",
+    "credit": "Фото: Ishita Sitwala / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "patrick-bernier-aedifica": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123829/preview_675-14_123829_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123829/preview_675-14_123829_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/675-14/aedifica-names-patrick-bernier-as-president-building-on-40-years-of-leadership",
+    "credit": "Фото: Justine Latour / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "chemin-carrieres-alsace": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/54003/preview_2220-3_54003_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/54003/preview_2220-3_54003_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/2220-03/chemin-des-carrieres",
+    "credit": "Фото: Florent Michel @11h45 / v2com",
+    "width": 800,
+    "height": 1000
+  },
+  "gronningen-bispeparken-sla": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119635/preview_5748-1_119635_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119635/preview_5748-1_119635_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5748-01/form-follows-nature-in-copenhagen-s-new-climate-park",
+    "credit": "Фото: SLA/Marie Damsgaard / v2com",
+    "width": 800,
+    "height": 640
+  },
+  "hanging-house-valle-bravo": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123799/preview_4687-3_123799_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123799/preview_4687-3_123799_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/4687-03/hanging-house",
+    "credit": "Фото: Alfonso de Béjar / v2com",
+    "width": 800,
+    "height": 1120
+  },
+  "kebag-enova-zuchwil": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123623/preview_6570-2_123623_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123623/preview_6570-2_123623_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-architecture/press-kits/6570-02/kva-kebag-enova",
+    "credit": "Фото: Bruno Augsburger / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "kohlerstraumann-bottmingen": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123564/preview_7855-11_123564_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123564/preview_7855-11_123564_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7855-11/kohlerstraumann-shapes-a-residential-ensemble-balancing-scale-privacy-and-landscape-in-bottmingen",
+    "credit": "Фото: Maris Mezulis / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "lavery-acdf-place-ville-marie": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118883/preview_1317-34_118883_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118883/preview_1317-34_118883_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1317-34/the-lavery-offices-reinventing-the-summit-of-a-modernist-icon-into-an-immersive-and-collaborative-hub",
+    "credit": "Фото: Adrien Williams / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "les-epars-nta": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123621/preview_2367-3_123621_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123621/preview_2367-3_123621_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2367-03/les-epars-e5469a93-2cf4-4373-8579-f12638b2c67c",
+    "credit": "Фото: Mathieu Lévesque / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "marseille-mac-gallery-light": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123654/preview_1188-6_123654_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123654/preview_1188-6_123654_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1188-06/museum-of-contemporary-art",
+    "credit": "Фото: Bureau Architecture Méditerranée / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "metis-alternative-geographies": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121691/preview_837-56_121691_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121691/preview_837-56_121691_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/837-56/the-international-garden-festival-launches-its-call-for-projects-for-the-2027-edition",
+    "credit": "Фото: Martin Bond / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "moono-shre-slider": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114997/preview_7812-1_114997_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/114997/preview_7812-1_114997_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7812-01/award-winning-moono-sliding-pendant-light-a-new-typology-of-light-by-shre-studio",
+    "credit": "Фото: Giorgi Parkaia / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "pauline-leprince-kaia": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116451/preview_7861-1_116451_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116451/preview_7861-1_116451_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7861-01/kaia-presents-first-collection-with-pauline-leprince-beneath-the-surface",
+    "credit": "Фото: N/A / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "shan-pepe-llaudet-faro": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122635/preview_1144-11_122635_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122635/preview_1144-11_122635_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1144-11/as-homes-move-beyond-the-big-light-faro-barcelona-introduces-shan",
+    "credit": "Фото: Faro Barcelona / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "soft-structure-canadian-studios": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117510/preview_2351-6_117510_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117510/preview_2351-6_117510_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/2351-06/five-female-led-studios-champion-canadian-furniture-and-lighting-at-wanted-new-york",
+    "credit": "Фото: Ryan McCoy / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "tabakerka-ket-envelope": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122892/preview_7779-2_122892_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122892/preview_7779-2_122892_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7779-02/tabakerka-a-project-to-reconstruct-the-facade-theater",
+    "credit": "Материалы проекта: .ket bureau / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "villa-miami-beach-room-studio": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124432/preview_7994-1_124432_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124432/preview_7994-1_124432_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7994-01/villa-miami-beach",
+    "credit": "Фото: THE ROOM STUDIO / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "vitality-la-brea": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124233/preview_4369-5_124233_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124233/preview_4369-5_124233_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/4369-05/vitality-institute",
+    "credit": "Фото: Ye Rin Mok / v2com",
+    "width": 800,
+    "height": 533
   }
 }
