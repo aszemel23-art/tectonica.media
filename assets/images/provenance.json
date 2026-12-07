@@ -3987,5 +3987,165 @@
     "credit": "Фото: Ye Rin Mok / v2com",
     "width": 800,
     "height": 533
+  },
+  "golmorad-zav-kuhsar": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124985/preview_4019-1_124985_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124985/preview_4019-1_124985_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/4019-01/gelareh-house",
+    "credit": "Parham Taghioff / v2com",
+    "width": 800,
+    "height": 500
+  },
+  "iuav-sant-erasmo-lagoon": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124905/preview_8024-1_124905_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124905/preview_8024-1_124905_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-architecture/press-kits/8024-01/line-of-resilience",
+    "credit": "Kristina Stepanyan / v2com",
+    "width": 800,
+    "height": 609
+  },
+  "de-rungs-ts-building": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123527/preview_7850-1_123527_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123527/preview_7850-1_123527_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7850-01/ts-building",
+    "credit": "Ariadna Polo / v2com",
+    "width": 800,
+    "height": 1160
+  },
+  "sid-lee-clayfield": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122148/preview_1303-30_122148_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122148/preview_1303-30_122148_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-30/sid-lee-architecture-completes-the-clayfield-hotel-a-new-landmark-for-niagara-on-the-lake-s-evolving-wine-community",
+    "credit": "James Brittain / v2com",
+    "width": 800,
+    "height": 563
+  },
+  "front-biomason-mimmik": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124506/preview_7999-1_124506_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124506/preview_7999-1_124506_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7999-01/mimmik-tile-wins-dezeen-award-2026-for-material-innovation-of-the-year",
+    "credit": "FRONT / v2com",
+    "width": 800,
+    "height": 627
+  },
+  "sanjay-puri-prestige-university": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124324/preview_661-95_124324_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124324/preview_661-95_124324_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/661-95/prestige-university-by-sanjay-puri-architects-in-indore-india-has-been-declared-the-world-building-of-the-year",
+    "credit": "Фото: Vinay Panjwani / World Architecture Festival / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "atelier-barda-beloeil": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117934/preview_1677-10_117934_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117934/preview_1677-10_117934_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/1677-10/residence-beloeil-heritage-and-refinement",
+    "credit": "Alex Lesage / v2com",
+    "width": 800,
+    "height": 597
+  },
+  "brinkworth-theon-preservation": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118826/preview_7917-1_118826_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118826/preview_7917-1_118826_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7917-01/theon-design-and-brinkworth-ask-a-simple-question-what-should-we-preserve",
+    "credit": "Theon Design / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "bossa-coletivo-penthouse": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115529/preview_3039-4_115529_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/115529/preview_3039-4_115529_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/3039-04/bossa-penthouse",
+    "credit": "Fran Parente / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "anna-maya-ginga": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120287/preview_4232-33_120287_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120287/preview_4232-33_120287_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/4232-33/anna-maya-and-the-contemporary-brazil-of-ginga",
+    "credit": "© Anna Maya / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "luminaire-authentik-king-east": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121564/preview_1942-9_121564_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121564/preview_1942-9_121564_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-09/luminaire-authentik-unveils-its-new-showroom-in-toronto-s-king-east-design-district",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "aire-commune-espace-solaire": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121842/preview_3358-1_121842_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121842/preview_3358-1_121842_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3358-01/aire-commune-unveils-espace-solaire-at-montreal-s-olympic-park",
+    "credit": "Constance de Driésen / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "eglinton-crosstown-daoust": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118980/preview_718-5_118980_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118980/preview_718-5_118980_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/718-05/eglinton-crosstown-lrt-elevating-the-quality-of-design-in-the-public-realm",
+    "credit": "Tom Arban / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "vello-via-folding-bike": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118422/preview_1833-10_118422_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118422/preview_1833-10_118422_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-10/vello-presents-the-world-s-first-electric-folding-bike-featuring-the-new-bosch-hubline-drive-system",
+    "credit": "Doleschal / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "sag-harbor-bay-laguardia": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120358/preview_7899-1_120358_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120358/preview_7899-1_120358_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7899-01/sag-harbor-bay",
+    "credit": "Anthony Crisafulli / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "sitedot-mirinae-garden": {
+    "url": "https://cloudfront.v2com-newswire.com/data/press_kit/vignette/6984/standard_7990-01.jpg?v=1795653711",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/press_kit/vignette/6984/standard_7990-01.jpg?v=1795653711",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7990-01/mirinae-house-garden",
+    "credit": "Фото: SiteDot Co., Ltd. / v2com",
+    "width": 800,
+    "height": 566
+  },
+  "taktik-bistro-louis-xvi": {
+    "url": "https://cloudfront.v2com-newswire.com/data/press_kit/vignette/6075/standard_1299-16.jpg?v=1790086998",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/press_kit/vignette/6075/standard_1299-16.jpg?v=1790086998",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1299-16/bistro-le-louis-xvi-taktik-design-turns-the-18th-century-into-a-creative-playground",
+    "credit": "Фото: Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "meljac-fd-bambou": {
+    "url": "https://cloudfront.v2com-newswire.com/data/press_kit/vignette/6645/standard_2630-23.jpg?v=1793361520",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/press_kit/vignette/6645/standard_2630-23.jpg?v=1793361520",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-23/meljac-expands-its-range-of-brass-reading-lamps-with-the-bambou-model",
+    "credit": "Фото: Meljac / v2com",
+    "width": 800,
+    "height": 537
+  },
+  "pushkin-japonism-line-wind": {
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media-source/pushkin-japonism-line-wind/pushkin-japonism-line-wind.jpg",
+    "fetch_url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media-source/pushkin-japonism-line-wind/pushkin-japonism-line-wind.jpg",
+    "source": "https://disk.yandex.ru/d/jNd6ZxG8zcBYcA",
+    "credit": "ГМИИ им. А. С. Пушкина",
+    "width": 2400,
+    "height": 1749
+  },
+  "igel-estate-restoration-auction": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/60_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/3/39/60_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80_03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:60_%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B8%D0%B9_%D0%BF%D1%80_03.JPG",
+    "credit": "Фото: Максим Хлопов, 12 сентября 2015 года · CC BY-SA 4.0",
+    "width": 3888,
+    "height": 2592
   }
 }
