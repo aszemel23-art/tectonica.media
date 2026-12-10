@@ -1,0 +1,54 @@
+name: Deploy optimized TECTONICA Pages
+on:
+  pull_request:
+    paths:
+      - 'scripts/stage-pages.py'
+      - '.github/workflows/deploy-pages.yml'
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows:
+      - Publish editorial revision
+      - Publish TECTONICA release
+      - Publish article galleries
+      - Refresh reviewed project photographs
+    types: [completed]
+    branches: [main]
+
+concurrency:
+  group: tectonica-pages-${{ github.event_name == 'pull_request' && github.ref || 'live' }}
+  cancel-in-progress: false
+
+jobs:
+  package:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.ref }}
+      - name: Stage and check Pages package
+        run: python3 scripts/stage-pages.py "$RUNNER_TEMP/tectonica-pages"
+      - uses: actions/upload-pages-artifact@v3
+        if: github.event_name != 'pull_request'
+        with:
+          path: ${{ runner.temp }}/tectonica-pages
+          include-hidden-files: true
+
+  deploy:
+    if: github.event_name != 'pull_request'
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy validated package
+        id: deployment
+        uses: actions/deploy-pages@v4
