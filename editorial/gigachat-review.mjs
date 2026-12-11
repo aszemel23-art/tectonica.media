@@ -54,7 +54,7 @@ function post(url, body, headers, ca, step) {
     });
     const timer=setTimeout(()=>req.destroy(Object.assign(Error('Timeout'),{code:'ETIMEDOUT'})),45000);
     req.once('close',()=>clearTimeout(timer));
-    req.once('error', e => reject(Error(`${step}: ${e.code==='ETIMEDOUT'?'истекло время ожидания':/CERT|SELF_SIGNED|VERIFY/.test(e.code??'')?'проверьте доверенный сертификат Минцифры (GIGACHAT_CA_FILE)':'не удалось связаться с API'}.`)));
+    req.once('error', e => reject(Error(`${step}: ${e.code==='ETIMEDOUT'?'истекло время ожидания':/CERT|SELF_SIGNED|VERIFY/.test(e.code??'')?'проверьте цепочку доверия TLS':'не удалось связаться с API'}.`)));
     req.end(body);
   });
 }
@@ -75,6 +75,19 @@ async function main() {
   const messages=[{role:'system',content:style},{role:'user',content:payload}];
   if(values.preview){console.log(JSON.stringify({messages},null,2));return;}
   if(!values.out||!values.out.toLowerCase().endsWith('.md')||resolve(values.out)===resolve(path))throw Error('Укажите отдельный новый .md в --out.');
+  const provider=process.env.GIGACHAT_PROVIDER?.trim()||'cloud';
+  if(!['cloud','sber'].includes(provider))throw Error('Неизвестный GIGACHAT_PROVIDER.');
+  if(provider==='cloud'){
+    const key=process.env.CLOUDRU_API_KEY?.trim();
+    if(!key||!/^[!-~]{12,2048}$/.test(key))throw Error('Нужен API-ключ Cloud.ru Foundation Models в CLOUDRU_API_KEY. Не вставляйте ключ в файл проекта или чат.');
+    const model=process.env.GIGACHAT_MODEL?.trim()||'ai-sage/GigaChat3-10B-A1.8B';
+    if(!/gigachat/i.test(model))throw Error('Выберите модель GigaChat в каталоге Cloud.ru.');
+    const response=await post('https://foundation-models.api.cloud.ru/v1/chat/completions',
+      JSON.stringify({model,messages,temperature:0.25,stream:false,max_tokens:4800}),
+      {Authorization:`Bearer ${key}`,'Content-Type':'application/json'},undefined,'Cloud.ru редактура');
+    await saveReview(response,values.out);
+    return;
+  }
   const key=process.env.GIGACHAT_AUTH_KEY?.trim();
   if(!key||!/^[a-zA-Z0-9+/_=-]{12,2048}$/.test(key))throw Error('Нужен ключ авторизации GigaChat API в GIGACHAT_AUTH_KEY. Не вставляйте ключ в файл проекта или чат.');
   const scope=process.env.GIGACHAT_SCOPE?.trim()||'GIGACHAT_API_PERS';
@@ -88,9 +101,13 @@ async function main() {
   const response=await post(chatURL,JSON.stringify({model,messages,temperature:0.25,stream:false,max_tokens:4800}),{
     Authorization:`Bearer ${token.access_token}`,'Content-Type':'application/json',
   },ca,'GigaChat редактура');
+  await saveReview(response,values.out);
+}
+
+async function saveReview(response,out) {
   const choice=response.choices?.[0],review=choice?.message?.content;
   if(typeof review!=='string'||!review.trim()||choice?.finish_reason!=='stop')throw Error('GigaChat не вернул полную редактуру. Исходник не изменён.');
-  await writeFile(values.out,'# Предложения GigaChat\n\nЧерновик для редактора. Факты и ссылки требуют проверки.\n\n'+review.trim()+'\n',{encoding:'utf8',flag:'wx',mode:0o600});
+  await writeFile(out,'# Предложения GigaChat\n\nЧерновик для редактора. Факты и ссылки требуют проверки.\n\n'+review.trim()+'\n',{encoding:'utf8',flag:'wx',mode:0o600});
   console.log('Редактура сохранена отдельно. Исходный материал не изменён.');
 }
 
