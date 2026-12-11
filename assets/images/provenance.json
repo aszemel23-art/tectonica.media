@@ -4307,5 +4307,165 @@
     "credit": "Common Ground Studios / v2com",
     "width": 800,
     "height": 600
+  },
+  "pretty-plastic": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125256/preview_7998-1_125256_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125256/preview_7998-1_125256_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "tempus-terra": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125244/preview_8020-1_125244_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125244/preview_8020-1_125244_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "moroni-villa-gi-sondrio": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123394/preview_7970-1_123394_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123394/preview_7970-1_123394_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "navy-yard": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123292/preview_1472-25_123292_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123292/preview_1472-25_123292_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "la-minerve": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122910/preview_2038-12_122910_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122910/preview_2038-12_122910_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "earth-valley-theater": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121247/preview_3524-7_121247_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121247/preview_3524-7_121247_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "demidov-grivtsova-restoration": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%D0%A3%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D1%81_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%D0%A3%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D1%81_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D1%81_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9.jpg",
+    "credit": "Ворошилова Мария / Wikimedia Commons / CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+    "width": 3264,
+    "height": 2448
+  },
+  "shigeru-ban-curates-metz": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Shigeru_Ban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Shigeru_Ban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Shigeru_Ban.jpg",
+    "credit": "準建築人手札網站 / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Кадрирование — Alonso de Mendoza.",
+    "width": 1128,
+    "height": 1066
+  },
+  "sid-lee-bota-bota-pavillon": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124033/preview_1303-31_124033_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124033/preview_1303-31_124033_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "credit": "David Boyer / v2com",
+    "width": 800,
+    "height": 664
+  },
+  "ikea-liljebagge": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/zg3vhynkb1mgmjwvlhql9r",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/zg3vhynkb1mgmjwvlhql9r",
+    "source": "https://www.mynewsdesk.com/se/ikea/images/ikea-liljebagge-punkt-jpg-3593858",
+    "credit": "Пресс-служба IKEA Sverige / Mynewsdesk",
+    "width": 1100,
+    "height": 618
+  },
+  "kalmar-slott-miniatyrer": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/fokrgro74hfkvqogdanjo4",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/fokrgro74hfkvqogdanjo4",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-1920x1080-2-punkt-jpg-3594045",
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "width": 1920,
+    "height": 1080
+  },
+  "nordstan-gothenburg-north": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/llrb1j8atcutzdtxarkpcu",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/llrb1j8atcutzdtxarkpcu",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/nytt-undertak-med-julbelysning-lilla-klaedpressaregatan-nordstan-punkt-jpg-3594347",
+    "credit": "Пресс-служба Nordstan",
+    "width": 3600,
+    "height": 2400
+  },
+  "elastique-fatboy-soft-faces-essen": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/8mz4fe6rwxhf1jjmidwzx8",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/8mz4fe6rwxhf1jjmidwzx8",
+    "source": "https://www.mynewsdesk.com/de/red-dot-design-award/images/soft-faces-elastique-punkt-fatboy-punkt-jpg-3579444",
+    "credit": "Elastique. и Fatboy, пресс-служба Red Dot Design Award",
+    "width": 1080,
+    "height": 1164
+  },
+  "daniel-rybakken-mas-dr-light-01": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/13161/80/13161-80-46f098a6e6f075b11bbf54f190184c23-3900x2596.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/13161/80/13161-80-46f098a6e6f075b11bbf54f190184c23-3900x2596.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000080.000013161.html",
+    "credit": "Пресс-служба Karimoku Furniture / PR TIMES",
+    "width": 3900,
+    "height": 2596
+  },
+  "yoshirotten-wave-garden-roppongi-1": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-fba4accec04a0abd92022d4190391476-3900x2925.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-fba4accec04a0abd92022d4190391476-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000082.000147007.html",
+    "credit": "Kazuki Miyamae / FHG hotels",
+    "width": 3900,
+    "height": 2925
+  },
+  "tischler-wald-ort-okazaki": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/194835/1/194835-1-3c60d37bc767b36b2b95eeba86d2c2d1-1440x863.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/194835/1/194835-1-3c60d37bc767b36b2b95eeba86d2c2d1-1440x863.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000001.000194835.html",
+    "credit": "Мастерская Tischler / PR TIMES",
+    "width": 1440,
+    "height": 863
+  },
+  "jasper-morrison-jins-titanium-4": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-bd55352fc0f5968f2ad1ec9ef7a25b50-1000x500.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-bd55352fc0f5968f2ad1ec9ef7a25b50-1000x500.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "width": 1000,
+    "height": 500
+  },
+  "dom-radio-peterburg-restavraciya-studii-1-142": {
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-142.webp",
+    "fetch_url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-142.webp",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "width": 1920,
+    "height": 1281
+  },
+  "cainz-haribote-japan-childrens-furniture": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-fec4dda5aa043620697c845669ceeb23-3900x2600.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-fec4dda5aa043620697c845669ceeb23-3900x2600.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600
+  },
+  "odori-garden-yokohama": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Yokohama---2024-09-07_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Yokohama---2024-09-07_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Yokohama---2024-09-07_005.jpg",
+    "credit": "RuinDig/Yuki Uchida / Wikimedia Commons, CC BY 4.0",
+    "width": 3648,
+    "height": 2736
   }
 }

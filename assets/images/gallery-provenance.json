@@ -48443,5 +48443,5242 @@
         534
       ]
     }
+  },
+  "pretty-plastic": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125256/preview_7998-1_125256_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125256/preview_7998-1_125256_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 534,
+    "id": "pretty-plastic",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "tempus-terra": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125244/preview_8020-1_125244_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125244/preview_8020-1_125244_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 600,
+    "id": "tempus-terra",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "moroni-villa-gi-sondrio": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123394/preview_7970-1_123394_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123394/preview_7970-1_123394_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "id": "moroni-villa-gi-sondrio",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "navy-yard": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123292/preview_1472-25_123292_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123292/preview_1472-25_123292_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "navy-yard",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "la-minerve": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122910/preview_2038-12_122910_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122910/preview_2038-12_122910_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "id": "la-minerve",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "earth-valley-theater": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121247/preview_3524-7_121247_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121247/preview_3524-7_121247_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 600,
+    "id": "earth-valley-theater",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "demidov-grivtsova-restoration": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%D0%A3%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D1%81_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/%D0%A3%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D1%81_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%A3%D1%81%D0%B0%D0%B4%D0%B5%D0%B1%D0%BD%D1%8B%D0%B9_%D0%B4%D0%BE%D0%BC_%D1%81_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D0%B5%D0%B9.jpg",
+    "credit": "Ворошилова Мария / Wikimedia Commons / CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+    "width": 3264,
+    "height": 2448,
+    "id": "demidov-grivtsova-restoration",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "shigeru-ban-curates-metz": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Shigeru_Ban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Shigeru_Ban.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Shigeru_Ban.jpg",
+    "credit": "準建築人手札網站 / Wikimedia Commons, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/). Кадрирование — Alonso de Mendoza.",
+    "width": 1128,
+    "height": 1066,
+    "id": "shigeru-ban-curates-metz",
+    "sizes": {
+      "640": [
+        640,
+        605
+      ],
+      "1080": [
+        1080,
+        1021
+      ],
+      "1440": [
+        1128,
+        1066
+      ]
+    }
+  },
+  "sid-lee-bota-bota-pavillon": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124033/preview_1303-31_124033_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/124033/preview_1303-31_124033_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "credit": "David Boyer / v2com",
+    "width": 800,
+    "height": 664,
+    "id": "sid-lee-bota-bota-pavillon",
+    "sizes": {
+      "640": [
+        640,
+        531
+      ],
+      "1080": [
+        800,
+        664
+      ],
+      "1440": [
+        800,
+        664
+      ]
+    }
+  },
+  "ikea-liljebagge": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/zg3vhynkb1mgmjwvlhql9r",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/zg3vhynkb1mgmjwvlhql9r",
+    "source": "https://www.mynewsdesk.com/se/ikea/images/ikea-liljebagge-punkt-jpg-3593858",
+    "credit": "Пресс-служба IKEA Sverige / Mynewsdesk",
+    "width": 1100,
+    "height": 618,
+    "id": "ikea-liljebagge",
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        1080,
+        607
+      ],
+      "1440": [
+        1100,
+        618
+      ]
+    }
+  },
+  "kalmar-slott-miniatyrer": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/fokrgro74hfkvqogdanjo4",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/fokrgro74hfkvqogdanjo4",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-1920x1080-2-punkt-jpg-3594045",
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "width": 1920,
+    "height": 1080,
+    "id": "kalmar-slott-miniatyrer",
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        1080,
+        608
+      ],
+      "1440": [
+        1440,
+        810
+      ]
+    }
+  },
+  "nordstan-gothenburg-north": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/llrb1j8atcutzdtxarkpcu",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/llrb1j8atcutzdtxarkpcu",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/nytt-undertak-med-julbelysning-lilla-klaedpressaregatan-nordstan-punkt-jpg-3594347",
+    "credit": "Пресс-служба Nordstan",
+    "width": 3600,
+    "height": 2400,
+    "id": "nordstan-gothenburg-north",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "elastique-fatboy-soft-faces-essen": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/8mz4fe6rwxhf1jjmidwzx8",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/8mz4fe6rwxhf1jjmidwzx8",
+    "source": "https://www.mynewsdesk.com/de/red-dot-design-award/images/soft-faces-elastique-punkt-fatboy-punkt-jpg-3579444",
+    "credit": "Elastique. и Fatboy, пресс-служба Red Dot Design Award",
+    "width": 1080,
+    "height": 1164,
+    "id": "elastique-fatboy-soft-faces-essen",
+    "sizes": {
+      "640": [
+        640,
+        690
+      ],
+      "1080": [
+        1080,
+        1164
+      ],
+      "1440": [
+        1080,
+        1164
+      ]
+    }
+  },
+  "daniel-rybakken-mas-dr-light-01": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/13161/80/13161-80-46f098a6e6f075b11bbf54f190184c23-3900x2596.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/13161/80/13161-80-46f098a6e6f075b11bbf54f190184c23-3900x2596.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000080.000013161.html",
+    "credit": "Пресс-служба Karimoku Furniture / PR TIMES",
+    "width": 3900,
+    "height": 2596,
+    "id": "daniel-rybakken-mas-dr-light-01",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        1080,
+        719
+      ],
+      "1440": [
+        1440,
+        959
+      ]
+    }
+  },
+  "yoshirotten-wave-garden-roppongi-1": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-fba4accec04a0abd92022d4190391476-3900x2925.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-fba4accec04a0abd92022d4190391476-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000082.000147007.html",
+    "credit": "Kazuki Miyamae / FHG hotels",
+    "width": 3900,
+    "height": 2925,
+    "id": "yoshirotten-wave-garden-roppongi-1",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "tischler-wald-ort-okazaki": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/194835/1/194835-1-3c60d37bc767b36b2b95eeba86d2c2d1-1440x863.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/194835/1/194835-1-3c60d37bc767b36b2b95eeba86d2c2d1-1440x863.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000001.000194835.html",
+    "credit": "Мастерская Tischler / PR TIMES",
+    "width": 1440,
+    "height": 863,
+    "id": "tischler-wald-ort-okazaki",
+    "sizes": {
+      "640": [
+        640,
+        384
+      ],
+      "1080": [
+        1080,
+        647
+      ],
+      "1440": [
+        1440,
+        863
+      ]
+    }
+  },
+  "jasper-morrison-jins-titanium-4": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-bd55352fc0f5968f2ad1ec9ef7a25b50-1000x500.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-bd55352fc0f5968f2ad1ec9ef7a25b50-1000x500.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "width": 1000,
+    "height": 500,
+    "id": "jasper-morrison-jins-titanium-4",
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "dom-radio-peterburg-restavraciya-studii-1-142": {
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-142.webp",
+    "fetch_url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-142.webp",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "width": 1920,
+    "height": 1281,
+    "id": "dom-radio-peterburg-restavraciya-studii-1-142",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "cainz-haribote-japan-childrens-furniture": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-fec4dda5aa043620697c845669ceeb23-3900x2600.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-fec4dda5aa043620697c845669ceeb23-3900x2600.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600,
+    "id": "cainz-haribote-japan-childrens-furniture",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "odori-garden-yokohama": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Yokohama---2024-09-07_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Yokohama---2024-09-07_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:Yokohama---2024-09-07_005.jpg",
+    "credit": "RuinDig/Yuki Uchida / Wikimedia Commons, CC BY 4.0",
+    "width": 3648,
+    "height": 2736,
+    "id": "odori-garden-yokohama",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-pretty-plastic-001": {
+    "id": "gallery-pretty-plastic-001",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125259/preview_7998-1_125259_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Лаборатория Plus Ultra III в Вагенингене.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-pretty-plastic-003": {
+    "id": "gallery-pretty-plastic-003",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125257/preview_7998-1_125257_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Торец лабораторного корпуса.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-pretty-plastic-004": {
+    "id": "gallery-pretty-plastic-004",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125255/preview_7998-1_125255_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Рисунок плитки между окнами.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-pretty-plastic-005": {
+    "id": "gallery-pretty-plastic-005",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125254/preview_7998-1_125254_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Три зелёных образца Basic Third.",
+    "credit": "Pretty Plastic / v2com",
+    "width": 800,
+    "height": 452,
+    "sizes": {
+      "640": [
+        640,
+        362
+      ],
+      "1080": [
+        800,
+        452
+      ],
+      "1440": [
+        800,
+        452
+      ]
+    }
+  },
+  "gallery-pretty-plastic-006": {
+    "id": "gallery-pretty-plastic-006",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125258/preview_7998-1_125258_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Углублённый вход в корпус.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-pretty-plastic-007": {
+    "id": "gallery-pretty-plastic-007",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125260/preview_7998-1_125260_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Лаборатория со стороны улицы.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-pretty-plastic-008": {
+    "id": "gallery-pretty-plastic-008",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125261/preview_7998-1_125261_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Облицовка павильона BLOK.",
+    "credit": "Stijn Poelstra / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-pretty-plastic-009": {
+    "id": "gallery-pretty-plastic-009",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125270/preview_7998-1_125270_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Фасад комплекса Tongelreep в Эйндховене.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-pretty-plastic-010": {
+    "id": "gallery-pretty-plastic-010",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125264/preview_7998-1_125264_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Корпус университета Howest в Брюгге.",
+    "credit": "Howest University / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-pretty-plastic-011": {
+    "id": "gallery-pretty-plastic-011",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125265/preview_7998-1_125265_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Проект офиса MONACO в Мюнхене. Изображение MVRDV.",
+    "credit": "MVRDV / v2com",
+    "width": 800,
+    "height": 571,
+    "sizes": {
+      "640": [
+        640,
+        457
+      ],
+      "1080": [
+        800,
+        571
+      ],
+      "1440": [
+        800,
+        571
+      ]
+    }
+  },
+  "gallery-pretty-plastic-012": {
+    "id": "gallery-pretty-plastic-012",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125280/preview_7998-1_125280_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Вход в школу Tamboerijn.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-pretty-plastic-013": {
+    "id": "gallery-pretty-plastic-013",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125262/preview_7998-1_125262_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Терракотовая плитка First One.",
+    "credit": "Pretty Plastic / v2com",
+    "width": 800,
+    "height": 1152,
+    "sizes": {
+      "640": [
+        640,
+        922
+      ],
+      "1080": [
+        800,
+        1152
+      ],
+      "1440": [
+        800,
+        1152
+      ]
+    }
+  },
+  "gallery-pretty-plastic-014": {
+    "id": "gallery-pretty-plastic-014",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125263/preview_7998-1_125263_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "First One в раскладке на стене.",
+    "credit": "Howest University / v2com",
+    "width": 800,
+    "height": 508,
+    "sizes": {
+      "640": [
+        640,
+        406
+      ],
+      "1080": [
+        800,
+        508
+      ],
+      "1440": [
+        800,
+        508
+      ]
+    }
+  },
+  "gallery-pretty-plastic-015": {
+    "id": "gallery-pretty-plastic-015",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125266/preview_7998-1_125266_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Гранёная плитка Second High.",
+    "credit": "Pretty Plastic / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-pretty-plastic-016": {
+    "id": "gallery-pretty-plastic-016",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125267/preview_7998-1_125267_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Рельеф облицовки из Second High.",
+    "credit": "Pretty Plastic / v2com",
+    "width": 800,
+    "height": 457,
+    "sizes": {
+      "640": [
+        640,
+        366
+      ],
+      "1080": [
+        800,
+        457
+      ],
+      "1440": [
+        800,
+        457
+      ]
+    }
+  },
+  "gallery-pretty-plastic-017": {
+    "id": "gallery-pretty-plastic-017",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125268/preview_7998-1_125268_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Тёмно-зелёная Basic Third.",
+    "credit": "Pretty Plastic / v2com",
+    "width": 800,
+    "height": 1393,
+    "sizes": {
+      "640": [
+        640,
+        1114
+      ],
+      "1080": [
+        800,
+        1393
+      ],
+      "1440": [
+        800,
+        1393
+      ]
+    }
+  },
+  "gallery-pretty-plastic-018": {
+    "id": "gallery-pretty-plastic-018",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125269/preview_7998-1_125269_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Розовые вставки среди серо-зелёных рядов Basic Third.",
+    "credit": "Marcel IJzerman / v2com",
+    "width": 800,
+    "height": 437,
+    "sizes": {
+      "640": [
+        640,
+        350
+      ],
+      "1080": [
+        800,
+        437
+      ],
+      "1440": [
+        800,
+        437
+      ]
+    }
+  },
+  "gallery-pretty-plastic-019": {
+    "id": "gallery-pretty-plastic-019",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125271/preview_7998-1_125271_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Окно в облицовке Tongelreep.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-pretty-plastic-020": {
+    "id": "gallery-pretty-plastic-020",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125272/preview_7998-1_125272_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Диагональная раскладка плитки в Эйндховене.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-pretty-plastic-021": {
+    "id": "gallery-pretty-plastic-021",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125275/preview_7998-1_125275_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Входная галерея комплекса.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-pretty-plastic-022": {
+    "id": "gallery-pretty-plastic-022",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125276/preview_7998-1_125276_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Деревянная лестница перед фасадом Tongelreep.",
+    "credit": "Marcel van der Burg / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-pretty-plastic-023": {
+    "id": "gallery-pretty-plastic-023",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125277/preview_7998-1_125277_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Угол здания со стороны деревьев.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 802,
+    "sizes": {
+      "640": [
+        640,
+        642
+      ],
+      "1080": [
+        800,
+        802
+      ],
+      "1440": [
+        800,
+        802
+      ]
+    }
+  },
+  "gallery-pretty-plastic-024": {
+    "id": "gallery-pretty-plastic-024",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125278/preview_7998-1_125278_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Оконный проём и край облицовки.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-pretty-plastic-025": {
+    "id": "gallery-pretty-plastic-025",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125279/preview_7998-1_125279_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7998-01/from-waste-to-design-pretty-plastic-wins-dezeen-surface-design-of-the-year",
+    "caption": "Крупный план нахлёста плиток.",
+    "credit": "Maarten van Apeldoorn / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-tempus-terra-001": {
+    "id": "gallery-tempus-terra-001",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125242/preview_8020-1_125242_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Дубовый циферблат с белой подсветкой.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-tempus-terra-002": {
+    "id": "gallery-tempus-terra-002",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125243/preview_8020-1_125243_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Часы над диваном.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-tempus-terra-005": {
+    "id": "gallery-tempus-terra-005",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125246/preview_8020-1_125246_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Фиолетовая подсветка.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-tempus-terra-006": {
+    "id": "gallery-tempus-terra-006",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125247/preview_8020-1_125247_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Оранжевая подсветка.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-tempus-terra-007": {
+    "id": "gallery-tempus-terra-007",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125248/preview_8020-1_125248_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Розовые и бирюзовые сегменты.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-tempus-terra-008": {
+    "id": "gallery-tempus-terra-008",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125249/preview_8020-1_125249_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Бирюзовый свет на фоне дуба.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 502,
+    "sizes": {
+      "640": [
+        640,
+        402
+      ],
+      "1080": [
+        800,
+        502
+      ],
+      "1440": [
+        800,
+        502
+      ]
+    }
+  },
+  "gallery-tempus-terra-009": {
+    "id": "gallery-tempus-terra-009",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125250/preview_8020-1_125250_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Часы над стойкой спа. Изображение студии.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-tempus-terra-010": {
+    "id": "gallery-tempus-terra-010",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125251/preview_8020-1_125251_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Цветные кольца в комнате отдыха. Изображение студии.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-tempus-terra-011": {
+    "id": "gallery-tempus-terra-011",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125252/preview_8020-1_125252_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Тёмный корпус из венге.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-tempus-terra-012": {
+    "id": "gallery-tempus-terra-012",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125253/preview_8020-1_125253_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8020-01/tempus-terra-edition",
+    "caption": "Вариант из американского чёрного ореха.",
+    "credit": "Ben Rousseau / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-001": {
+    "id": "gallery-moroni-villa-gi-sondrio-001",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123395/preview_7970-1_123395_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Камин у прохода из кухни в гостиную.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-003": {
+    "id": "gallery-moroni-villa-gi-sondrio-003",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123396/preview_7970-1_123396_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Кухонный остров и деревянные шкафы за ним.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-004": {
+    "id": "gallery-moroni-villa-gi-sondrio-004",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123397/preview_7970-1_123397_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Рабочая поверхность острова и вид из кухни.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-005": {
+    "id": "gallery-moroni-villa-gi-sondrio-005",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123405/preview_7970-1_123405_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Ниша для поленьев в оштукатуренной стене камина.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-006": {
+    "id": "gallery-moroni-villa-gi-sondrio-006",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123400/preview_7970-1_123400_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Круглый стол у окна.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-007": {
+    "id": "gallery-moroni-villa-gi-sondrio-007",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123406/preview_7970-1_123406_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "За ограждением из вертикальных прутьев виден лестничный марш.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-008": {
+    "id": "gallery-moroni-villa-gi-sondrio-008",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123402/preview_7970-1_123402_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Проход между бетонной колонной и стеной камина.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-009": {
+    "id": "gallery-moroni-villa-gi-sondrio-009",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123398/preview_7970-1_123398_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Синий блок с телевизором разделяет комнаты.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-010": {
+    "id": "gallery-moroni-villa-gi-sondrio-010",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123399/preview_7970-1_123399_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Ряд колонн между двумя зонами отдыха.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-011": {
+    "id": "gallery-moroni-villa-gi-sondrio-011",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123403/preview_7970-1_123403_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Полосатый диван у синей стены.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-012": {
+    "id": "gallery-moroni-villa-gi-sondrio-012",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123404/preview_7970-1_123404_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Лестница за бетонной опорой.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-013": {
+    "id": "gallery-moroni-villa-gi-sondrio-013",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123409/preview_7970-1_123409_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Тёмное ограждение рядом со светлыми ступенями.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-014": {
+    "id": "gallery-moroni-villa-gi-sondrio-014",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123407/preview_7970-1_123407_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Окно на лестничной площадке.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-015": {
+    "id": "gallery-moroni-villa-gi-sondrio-015",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123408/preview_7970-1_123408_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Вид через просвет в ограждении лестницы.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-016": {
+    "id": "gallery-moroni-villa-gi-sondrio-016",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123419/preview_7970-1_123419_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Коридор с окном в торце.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-017": {
+    "id": "gallery-moroni-villa-gi-sondrio-017",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123413/preview_7970-1_123413_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Деревянные полки по обе стороны входа в гардеробную.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-018": {
+    "id": "gallery-moroni-villa-gi-sondrio-018",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123416/preview_7970-1_123416_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Две раковины на деревянной тумбе.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-019": {
+    "id": "gallery-moroni-villa-gi-sondrio-019",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123412/preview_7970-1_123412_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Реечная перегородка пропускает свет в ванную.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-020": {
+    "id": "gallery-moroni-villa-gi-sondrio-020",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123417/preview_7970-1_123417_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Встроенная полка в душевой.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-021": {
+    "id": "gallery-moroni-villa-gi-sondrio-021",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123410/preview_7970-1_123410_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Вход в спальню.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-022": {
+    "id": "gallery-moroni-villa-gi-sondrio-022",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123411/preview_7970-1_123411_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Подсветка стены за изголовьем.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-023": {
+    "id": "gallery-moroni-villa-gi-sondrio-023",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123414/preview_7970-1_123414_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Раковина рядом с деревянной перегородкой.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-024": {
+    "id": "gallery-moroni-villa-gi-sondrio-024",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123415/preview_7970-1_123415_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Отдельно стоящая ванна под скатом крыши.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-moroni-villa-gi-sondrio-025": {
+    "id": "gallery-moroni-villa-gi-sondrio-025",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123418/preview_7970-1_123418_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7970-01/villa-g-i-living-through-structure",
+    "caption": "Светлый фасад со стороны террасы.",
+    "credit": "Marcello Mariana / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-navy-yard-001": {
+    "id": "gallery-navy-yard-001",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123286/preview_1472-25_123286_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Квартал между рекой и стадионом",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 449,
+    "sizes": {
+      "640": [
+        640,
+        359
+      ],
+      "1080": [
+        800,
+        449
+      ],
+      "1440": [
+        800,
+        449
+      ]
+    }
+  },
+  "gallery-navy-yard-002": {
+    "id": "gallery-navy-yard-002",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123283/preview_1472-25_123283_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Угол квартала со стороны сквера",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-003": {
+    "id": "gallery-navy-yard-003",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123284/preview_1472-25_123284_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Фасады на перекрёстке",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-004": {
+    "id": "gallery-navy-yard-004",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123285/preview_1472-25_123285_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Верхние этажи отступают от улицы",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 449,
+    "sizes": {
+      "640": [
+        640,
+        359
+      ],
+      "1080": [
+        800,
+        449
+      ],
+      "1440": [
+        800,
+        449
+      ]
+    }
+  },
+  "gallery-navy-yard-005": {
+    "id": "gallery-navy-yard-005",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123287/preview_1472-25_123287_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Квартал сверху",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 449,
+    "sizes": {
+      "640": [
+        640,
+        359
+      ],
+      "1080": [
+        800,
+        449
+      ],
+      "1440": [
+        800,
+        449
+      ]
+    }
+  },
+  "gallery-navy-yard-006": {
+    "id": "gallery-navy-yard-006",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123288/preview_1472-25_123288_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Двор и бассейн сверху",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 449,
+    "sizes": {
+      "640": [
+        640,
+        359
+      ],
+      "1080": [
+        800,
+        449
+      ],
+      "1440": [
+        800,
+        449
+      ]
+    }
+  },
+  "gallery-navy-yard-007": {
+    "id": "gallery-navy-yard-007",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123289/preview_1472-25_123289_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Терраса между жилыми корпусами",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 449,
+    "sizes": {
+      "640": [
+        640,
+        359
+      ],
+      "1080": [
+        800,
+        449
+      ],
+      "1440": [
+        800,
+        449
+      ]
+    }
+  },
+  "gallery-navy-yard-008": {
+    "id": "gallery-navy-yard-008",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123290/preview_1472-25_123290_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Вход с улицы",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-009": {
+    "id": "gallery-navy-yard-009",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123291/preview_1472-25_123291_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Жёлтый портал вестибюля",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-011": {
+    "id": "gallery-navy-yard-011",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123293/preview_1472-25_123293_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Скамья в вестибюле",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-012": {
+    "id": "gallery-navy-yard-012",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123294/preview_1472-25_123294_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Почтовая комната",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-013": {
+    "id": "gallery-navy-yard-013",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123295/preview_1472-25_123295_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Лифтовой холл",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-014": {
+    "id": "gallery-navy-yard-014",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123296/preview_1472-25_123296_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Угловая гостиная",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-015": {
+    "id": "gallery-navy-yard-015",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123297/preview_1472-25_123297_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Кухня с видом на мост",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-016": {
+    "id": "gallery-navy-yard-016",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123298/preview_1472-25_123298_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Обеденное место у окна",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-017": {
+    "id": "gallery-navy-yard-017",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123299/preview_1472-25_123299_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Спальня рядом с гостиной",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-018": {
+    "id": "gallery-navy-yard-018",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123300/preview_1472-25_123300_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Зал для силовых тренировок",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 525,
+    "sizes": {
+      "640": [
+        640,
+        420
+      ],
+      "1080": [
+        800,
+        525
+      ],
+      "1440": [
+        800,
+        525
+      ]
+    }
+  },
+  "gallery-navy-yard-019": {
+    "id": "gallery-navy-yard-019",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123301/preview_1472-25_123301_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Дорожки у окна",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-020": {
+    "id": "gallery-navy-yard-020",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123302/preview_1472-25_123302_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Светлый зал с ковриками",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-021": {
+    "id": "gallery-navy-yard-021",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123303/preview_1472-25_123303_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Общий стол на открытой террасе",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-022": {
+    "id": "gallery-navy-yard-022",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123304/preview_1472-25_123304_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Бассейн рядом со стадионом",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-023": {
+    "id": "gallery-navy-yard-023",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123305/preview_1472-25_123305_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Гостиная в офисе аренды",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-024": {
+    "id": "gallery-navy-yard-024",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123306/preview_1472-25_123306_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Вечернее освещение прохода через двор",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-navy-yard-025": {
+    "id": "gallery-navy-yard-025",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123307/preview_1472-25_123307_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1472-25/navy-yard-urby",
+    "caption": "Вид на дом со стороны газона",
+    "credit": "Robert Tsai / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-la-minerve-001": {
+    "id": "gallery-la-minerve-001",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122915/preview_2038-12_122915_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Красная дверь в металлическом фасаде",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-002": {
+    "id": "gallery-la-minerve-002",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122904/preview_2038-12_122904_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Крытая терраса со стороны луга",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1206,
+    "sizes": {
+      "640": [
+        640,
+        965
+      ],
+      "1080": [
+        800,
+        1206
+      ],
+      "1440": [
+        800,
+        1206
+      ]
+    }
+  },
+  "gallery-la-minerve-004": {
+    "id": "gallery-la-minerve-004",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122907/preview_2038-12_122907_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Диван Dive у окна в лес",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-005": {
+    "id": "gallery-la-minerve-005",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122917/preview_2038-12_122917_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Мягкий уголок гостиной",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-la-minerve-006": {
+    "id": "gallery-la-minerve-006",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122938/preview_2038-12_122938_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Печь и запас дров рядом с диваном",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-007": {
+    "id": "gallery-la-minerve-007",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122916/preview_2038-12_122916_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Рабочая поверхность под окном",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-008": {
+    "id": "gallery-la-minerve-008",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122923/preview_2038-12_122923_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Тёмные шкафы вдоль кухни",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-009": {
+    "id": "gallery-la-minerve-009",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122937/preview_2038-12_122937_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Обеденный стол рядом с проходом",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-010": {
+    "id": "gallery-la-minerve-010",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122919/preview_2038-12_122919_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Спальня в торце дома",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-la-minerve-011": {
+    "id": "gallery-la-minerve-011",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122906/preview_2038-12_122906_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Кровать на подиуме",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-la-minerve-012": {
+    "id": "gallery-la-minerve-012",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122908/preview_2038-12_122908_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Торец дома среди валунов",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-la-minerve-013": {
+    "id": "gallery-la-minerve-013",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122909/preview_2038-12_122909_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Окно у земли",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-la-minerve-015": {
+    "id": "gallery-la-minerve-015",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122924/preview_2038-12_122924_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Мотоциклист перед домом",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-016": {
+    "id": "gallery-la-minerve-016",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122912/preview_2038-12_122912_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Вечерний свет за остеклением террасы",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-017": {
+    "id": "gallery-la-minerve-017",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122911/preview_2038-12_122911_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Угол дома и крытый настил",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-018": {
+    "id": "gallery-la-minerve-018",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122931/preview_2038-12_122931_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Стык металлических плоскостей",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 599,
+    "sizes": {
+      "640": [
+        640,
+        479
+      ],
+      "1080": [
+        800,
+        599
+      ],
+      "1440": [
+        800,
+        599
+      ]
+    }
+  },
+  "gallery-la-minerve-019": {
+    "id": "gallery-la-minerve-019",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122913/preview_2038-12_122913_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Окна в сумерках",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-la-minerve-020": {
+    "id": "gallery-la-minerve-020",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122914/preview_2038-12_122914_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Дом со стороны леса вечером",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-la-minerve-021": {
+    "id": "gallery-la-minerve-021",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122936/preview_2038-12_122936_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2038-12/i-remember-when-memory-takes-shape",
+    "caption": "Планы этажей. Чертёж студии Pavillon",
+    "credit": "Pavillon / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-001": {
+    "id": "gallery-earth-valley-theater-001",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121246/preview_3524-7_121246_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Театр в горной долине, вид сверху",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-003": {
+    "id": "gallery-earth-valley-theater-003",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121248/preview_3524-7_121248_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Террасы служебного корпуса",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-004": {
+    "id": "gallery-earth-valley-theater-004",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121249/preview_3524-7_121249_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Дорожки после дождя",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-005": {
+    "id": "gallery-earth-valley-theater-005",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121250/preview_3524-7_121250_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Зрители спускаются к своим местам",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-006": {
+    "id": "gallery-earth-valley-theater-006",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121251/preview_3524-7_121251_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Представление под открытым небом",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-007": {
+    "id": "gallery-earth-valley-theater-007",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121252/preview_3524-7_121252_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Представление в дождливый день",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 700,
+    "sizes": {
+      "640": [
+        640,
+        560
+      ],
+      "1080": [
+        800,
+        700
+      ],
+      "1440": [
+        800,
+        700
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-008": {
+    "id": "gallery-earth-valley-theater-008",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121253/preview_3524-7_121253_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Зрительные ряды сверху",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-009": {
+    "id": "gallery-earth-valley-theater-009",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121254/preview_3524-7_121254_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Извилистая дорожка у входа",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-010": {
+    "id": "gallery-earth-valley-theater-010",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121255/preview_3524-7_121255_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Фактура формованного бетона",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-011": {
+    "id": "gallery-earth-valley-theater-011",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121256/preview_3524-7_121256_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Зона вольеров",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-012": {
+    "id": "gallery-earth-valley-theater-012",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121257/preview_3524-7_121257_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Рельеф фасадов",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-013": {
+    "id": "gallery-earth-valley-theater-013",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121258/preview_3524-7_121258_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Входной зал и переход через ручей",
+    "credit": "© CHEN Xi Studio / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-014": {
+    "id": "gallery-earth-valley-theater-014",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121259/preview_3524-7_121259_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Генеральный план",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 673,
+    "sizes": {
+      "640": [
+        640,
+        538
+      ],
+      "1080": [
+        800,
+        673
+      ],
+      "1440": [
+        800,
+        673
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-015": {
+    "id": "gallery-earth-valley-theater-015",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121260/preview_3524-7_121260_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "План первого этажа",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 484,
+    "sizes": {
+      "640": [
+        640,
+        387
+      ],
+      "1080": [
+        800,
+        484
+      ],
+      "1440": [
+        800,
+        484
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-016": {
+    "id": "gallery-earth-valley-theater-016",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121261/preview_3524-7_121261_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "План второго этажа",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 484,
+    "sizes": {
+      "640": [
+        640,
+        387
+      ],
+      "1080": [
+        800,
+        484
+      ],
+      "1440": [
+        800,
+        484
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-017": {
+    "id": "gallery-earth-valley-theater-017",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121262/preview_3524-7_121262_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "План третьего этажа",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 484,
+    "sizes": {
+      "640": [
+        640,
+        387
+      ],
+      "1080": [
+        800,
+        484
+      ],
+      "1440": [
+        800,
+        484
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-018": {
+    "id": "gallery-earth-valley-theater-018",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121263/preview_3524-7_121263_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "План четвёртого этажа",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 483,
+    "sizes": {
+      "640": [
+        640,
+        386
+      ],
+      "1080": [
+        800,
+        483
+      ],
+      "1440": [
+        800,
+        483
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-019": {
+    "id": "gallery-earth-valley-theater-019",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121264/preview_3524-7_121264_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Разрез и фасад",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 638,
+    "sizes": {
+      "640": [
+        640,
+        510
+      ],
+      "1080": [
+        800,
+        638
+      ],
+      "1440": [
+        800,
+        638
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-020": {
+    "id": "gallery-earth-valley-theater-020",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121265/preview_3524-7_121265_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Конструкция вольера",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 566,
+    "sizes": {
+      "640": [
+        640,
+        453
+      ],
+      "1080": [
+        800,
+        566
+      ],
+      "1440": [
+        800,
+        566
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-021": {
+    "id": "gallery-earth-valley-theater-021",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121266/preview_3524-7_121266_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Устройство площадки сцены",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-022": {
+    "id": "gallery-earth-valley-theater-022",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121267/preview_3524-7_121267_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Образцы материалов",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 889,
+    "sizes": {
+      "640": [
+        640,
+        711
+      ],
+      "1080": [
+        800,
+        889
+      ],
+      "1440": [
+        800,
+        889
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-023": {
+    "id": "gallery-earth-valley-theater-023",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121268/preview_3524-7_121268_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Схема входа зрителей",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-024": {
+    "id": "gallery-earth-valley-theater-024",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121269/preview_3524-7_121269_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Траектории полёта птиц относительно зрительских мест",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-earth-valley-theater-025": {
+    "id": "gallery-earth-valley-theater-025",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121270/preview_3524-7_121270_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3524-07/the-earth-valley-theater",
+    "caption": "Обработка поверхности бетона",
+    "credit": "© GOA / v2com",
+    "width": 800,
+    "height": 901,
+    "sizes": {
+      "640": [
+        640,
+        721
+      ],
+      "1080": [
+        800,
+        901
+      ],
+      "1440": [
+        800,
+        901
+      ]
+    }
+  },
+  "gallery-demidov-grivtsova-restoration-001": {
+    "id": "gallery-demidov-grivtsova-restoration-001",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%AD%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82_%D1%87%D1%83%D0%B3%D1%83%D0%BD%D0%BD%D0%BE%D0%B9_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D1%8B.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%AD%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82_%D1%87%D1%83%D0%B3%D1%83%D0%BD%D0%BD%D0%BE%D0%B9_%D0%BB%D0%B5%D1%81%D1%82%D0%BD%D0%B8%D1%86%D1%8B.jpg",
+    "caption": "Рисунок ограждения на повороте лестницы. Архивная съёмка, октябрь 2014 года.",
+    "credit": "Ворошилова Мария / Wikimedia Commons / CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)",
+    "width": 4272,
+    "height": 2848,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-demidov-grivtsova-restoration-002": {
+    "id": "gallery-demidov-grivtsova-restoration-002",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/%D0%93%D1%80%D0%B8%D0%B2%D1%86%D0%BE%D0%B2%D0%B0_1%2C_%D0%BE%D0%B1%D1%89%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "source": "https://commons.wikimedia.org/wiki/File:%D0%93%D1%80%D0%B8%D0%B2%D1%86%D0%BE%D0%B2%D0%B0_1,_%D0%BE%D0%B1%D1%89%D0%B8%D0%B9_%D0%B2%D0%B8%D0%B4.jpg",
+    "caption": "Застройка усадьбы со стороны переулка Гривцова. Архивная съёмка, июль 2023 года.",
+    "credit": "Екатерина Борисова / Wikimedia Commons / CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)",
+    "width": 4896,
+    "height": 3672,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-bota-2": {
+    "caption": "Вид сверху на чашу бассейна и соседнюю террасу.",
+    "credit": "Thibault Carron / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124065/preview_1303-31_124065_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-2",
+    "width": 800,
+    "height": 1422,
+    "sizes": {
+      "640": [
+        640,
+        1138
+      ],
+      "1080": [
+        800,
+        1422
+      ],
+      "1440": [
+        800,
+        1422
+      ]
+    }
+  },
+  "gallery-bota-4": {
+    "caption": "Стальные купели стоят вдоль окна.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124040/preview_1303-31_124040_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-4",
+    "width": 800,
+    "height": 668,
+    "sizes": {
+      "640": [
+        640,
+        534
+      ],
+      "1080": [
+        800,
+        668
+      ],
+      "1440": [
+        800,
+        668
+      ]
+    }
+  },
+  "gallery-bota-9": {
+    "caption": "Павильон и бассейны на фоне Старого порта.",
+    "credit": "Thibault Carron / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124064/preview_1303-31_124064_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-9",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-bota-10": {
+    "caption": "Проход вдоль ограждения верхней палубы.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124035/preview_1303-31_124035_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-10",
+    "width": 800,
+    "height": 722,
+    "sizes": {
+      "640": [
+        640,
+        578
+      ],
+      "1080": [
+        800,
+        722
+      ],
+      "1440": [
+        800,
+        722
+      ]
+    }
+  },
+  "gallery-bota-12": {
+    "caption": "Белые стойки каркаса вокруг бассейна.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124032/preview_1303-31_124032_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-12",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bota-15": {
+    "caption": "У борта бассейна устроен островок с растениями.",
+    "credit": "Constance Carpanese / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124052/preview_1303-31_124052_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-15",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-bota-16": {
+    "caption": "Места для отдыха у воды под открытым стальным каркасом.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124036/preview_1303-31_124036_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-16",
+    "width": 800,
+    "height": 749,
+    "sizes": {
+      "640": [
+        640,
+        599
+      ],
+      "1080": [
+        800,
+        749
+      ],
+      "1440": [
+        800,
+        749
+      ]
+    }
+  },
+  "gallery-bota-19": {
+    "caption": "Душевая с зелёной стеной.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124038/preview_1303-31_124038_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-19",
+    "width": 800,
+    "height": 807,
+    "sizes": {
+      "640": [
+        640,
+        646
+      ],
+      "1080": [
+        800,
+        807
+      ],
+      "1440": [
+        800,
+        807
+      ]
+    }
+  },
+  "gallery-bota-20": {
+    "caption": "Каменка у входа и деревянные полки вдоль остекления.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124051/preview_1303-31_124051_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-20",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bota-21": {
+    "caption": "Сеанс парения у панорамного окна.",
+    "credit": "Constance Carpanese / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124057/preview_1303-31_124057_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-21",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bota-22": {
+    "caption": "С верхнего полка видна река.",
+    "credit": "Constance Carpanese / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124058/preview_1303-31_124058_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-22",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bota-24": {
+    "caption": "Свет проходит сквозь рифлёную перегородку.",
+    "credit": "Constance Carpanese / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124060/preview_1303-31_124060_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-24",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-bota-25": {
+    "caption": "Две купели у окна с видом на деревья.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124041/preview_1303-31_124041_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-25",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bota-28": {
+    "caption": "Изогнутая скамья под навесом палубы.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124045/preview_1303-31_124045_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-28",
+    "width": 800,
+    "height": 688,
+    "sizes": {
+      "640": [
+        640,
+        550
+      ],
+      "1080": [
+        800,
+        688
+      ],
+      "1440": [
+        800,
+        688
+      ]
+    }
+  },
+  "gallery-bota-31": {
+    "caption": "Остеклённый фасад павильона со стороны воды.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124048/preview_1303-31_124048_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-31",
+    "width": 800,
+    "height": 1023,
+    "sizes": {
+      "640": [
+        640,
+        818
+      ],
+      "1080": [
+        800,
+        1023
+      ],
+      "1440": [
+        800,
+        1023
+      ]
+    }
+  },
+  "gallery-bota-33": {
+    "caption": "Переход с белыми перфорированными ограждениями.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124042/preview_1303-31_124042_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-33",
+    "width": 800,
+    "height": 755,
+    "sizes": {
+      "640": [
+        640,
+        604
+      ],
+      "1080": [
+        800,
+        755
+      ],
+      "1440": [
+        800,
+        755
+      ]
+    }
+  },
+  "gallery-bota-34": {
+    "caption": "Стык лестничного ограждения и диагональных связей каркаса.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124044/preview_1303-31_124044_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-34",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-bota-35": {
+    "caption": "Белая лестница у входа в тёмный коридор.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124043/preview_1303-31_124043_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-35",
+    "width": 800,
+    "height": 665,
+    "sizes": {
+      "640": [
+        640,
+        532
+      ],
+      "1080": [
+        800,
+        665
+      ],
+      "1440": [
+        800,
+        665
+      ]
+    }
+  },
+  "gallery-bota-36": {
+    "caption": "Деревянные скамьи между рядами шкафчиков.",
+    "credit": "David Boyer / v2com",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/124030/preview_1303-31_124030_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/1303-31/sid-lee-architecture-designs-the-pavillon-bota-bota-s-new-expansion-on-montreal-s-old-port",
+    "id": "gallery-bota-36",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-ikea-liljebagge-1": {
+    "source": "https://www.mynewsdesk.com/se/ikea/images/ikea-liljebagge-2-punkt-jpg-3593859",
+    "credit": "Пресс-служба IKEA Sverige / Mynewsdesk",
+    "caption": "В приложении IKEA Home smart комнаты показаны отдельными карточками.",
+    "id": "gallery-ikea-liljebagge-1",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/1qbu5akmxwddebsbvleany",
+    "width": 1100,
+    "height": 1100,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        1080,
+        1080
+      ],
+      "1440": [
+        1100,
+        1100
+      ]
+    }
+  },
+  "gallery-ikea-liljebagge-2": {
+    "source": "https://www.mynewsdesk.com/se/ikea/images/ikea-liljebagge-3-punkt-jpg-3593860",
+    "credit": "Пресс-служба IKEA Sverige / Mynewsdesk",
+    "caption": "Регулятор на клапане под подоконником.",
+    "id": "gallery-ikea-liljebagge-2",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/bmonfkkvypcsty0cokt834",
+    "width": 4000,
+    "height": 4000,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        1080,
+        1080
+      ],
+      "1440": [
+        1440,
+        1440
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-1": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Железнодорожный состав и дома под красными крышами.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/mrikfl7sq6ru5aly87vkje",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-1-punkt-jpg-3594071",
+    "id": "gallery-kalmar-slott-miniatyrer-1",
+    "width": 4989,
+    "height": 3326,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-2": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "В окнах маленьких домов горит свет.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/ydhlxdgsp40jnpi9332grj",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-10-punkt-jpg-3594063",
+    "id": "gallery-kalmar-slott-miniatyrer-2",
+    "width": 4338,
+    "height": 2892,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-3": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Стол с миниатюрными предметами за стеклом.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/tdlia91dko7k7aivdxik1p",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-11-punkt-jpg-3594070",
+    "id": "gallery-kalmar-slott-miniatyrer-3",
+    "width": 3648,
+    "height": 5472,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-4": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Дома и деревья на небольшом квадратном основании.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/yjjrvjo2yzumnkpudkzojs",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-12-punkt-jpg-3594073",
+    "id": "gallery-kalmar-slott-miniatyrer-4",
+    "width": 3393,
+    "height": 5090,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-5": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Два высоких фасада в музейной витрине.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/sb3b83g2jxc9a4uyjmcukm",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-13-punkt-jpg-3594074",
+    "id": "gallery-kalmar-slott-miniatyrer-5",
+    "width": 5472,
+    "height": 3648,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-6": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Коллекция миниатюрных автомобилей.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/8zn050gopay37wrq5h3uou",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-14-punkt-jpg-3594075",
+    "id": "gallery-kalmar-slott-miniatyrer-6",
+    "width": 2883,
+    "height": 4325,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-7": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Дорожка к башням Кальмарского замка.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/adzoa8x9qdes9xa3jim1kr",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-15-punkt-jpg-3594076",
+    "id": "gallery-kalmar-slott-miniatyrer-7",
+    "width": 3648,
+    "height": 5472,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-8": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Вид на замок с противоположного берега.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/itn3ae3tuvetdfpmtd8wyh",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-16-punkt-jpg-3594067",
+    "id": "gallery-kalmar-slott-miniatyrer-8",
+    "width": 5104,
+    "height": 3403,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-9": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Цветные деревянные дома в миниатюре.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/6hat75ry7l4wnzjila8mnh",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-2-punkt-jpg-3594072",
+    "id": "gallery-kalmar-slott-miniatyrer-9",
+    "width": 2659,
+    "height": 3989,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-10": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Синий автомобиль у перекрёстка в макете города.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/szbtfkcunrtja1etb9xzei",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-3-punkt-jpg-3594064",
+    "id": "gallery-kalmar-slott-miniatyrer-10",
+    "width": 5472,
+    "height": 3648,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-11": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Витрины в зале выставки.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/a0o6rboilxwylg4659m2oo",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-4-punkt-jpg-3594068",
+    "id": "gallery-kalmar-slott-miniatyrer-11",
+    "width": 3648,
+    "height": 5472,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-12": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Модель парусника с подробным такелажем.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/2vhfoqq09sx0adf3602rhh",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-5-punkt-jpg-3594062",
+    "id": "gallery-kalmar-slott-miniatyrer-12",
+    "width": 5472,
+    "height": 3648,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-13": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "У входа в магазинчик стоит тележка.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/fiqfbtg3r6ml2tdwet8jns",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-7-punkt-jpg-3594065",
+    "id": "gallery-kalmar-slott-miniatyrer-13",
+    "width": 3648,
+    "height": 5472,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-14": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Заснеженная крыша миниатюрного дома.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/zh9ip3gotwb47lh2veru24",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-8-punkt-jpg-3594066",
+    "id": "gallery-kalmar-slott-miniatyrer-14",
+    "width": 4382,
+    "height": 2921,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-kalmar-slott-miniatyrer-15": {
+    "credit": "Jon Flobrant / Destination Kalmar",
+    "caption": "Полки с книгами в миниатюрной комнате.",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/k6iwalae9mec6byflatl7k",
+    "source": "https://www.mynewsdesk.com/se/destinationkalmar/images/miniatyrer-kalmarslott-9-punkt-jpg-3594069",
+    "id": "gallery-kalmar-slott-miniatyrer-15",
+    "width": 2870,
+    "height": 4305,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-nordstan-gothenburg-north-0": {
+    "caption": "Новый вход с улицы Kanaltorgsgatan.",
+    "credit": "Пресс-служба Nordstan",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/hjs8p3q270xaaxfznkoiqi",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/ny-huvudentre-mot-kanaltorgsgatan-punkt-jpg-3594341",
+    "id": "gallery-nordstan-gothenburg-north-0",
+    "width": 3600,
+    "height": 2400,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-nordstan-gothenburg-north-2": {
+    "caption": "Медный фриз между окнами фасада.",
+    "credit": "Joel Andersson / Nordstan",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/iqf0ys2oqufihoqvbk6x4p",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/fasadens-konstrelief-foto-joel-andersson-punkt-jpg-3594340",
+    "id": "gallery-nordstan-gothenburg-north-2",
+    "width": 3600,
+    "height": 2400,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-nordstan-gothenburg-north-3": {
+    "caption": "Стык пристройки Nordstan и станционного здания.",
+    "credit": "Joel Andersson / Nordstan",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/aeae8u6bbsug6ay7dppiy5",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/nordstans-tillbyggnad-som-ansluter-till-vaestlaenkens-stationsbyggnad-foto-joel-andersson-punkt-jpg-3594342",
+    "id": "gallery-nordstan-gothenburg-north-3",
+    "width": 3600,
+    "height": 2400,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-nordstan-gothenburg-north-4": {
+    "caption": "Цветной свет вдоль крытой торговой улицы.",
+    "credit": "Пресс-служба Nordstan",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/w1p3aczxk5j9n10cartvoz",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/nytt-unikt-undertak-paa-lilla-klaedpressaregatan-nordstan-punkt-jpg-3594348",
+    "id": "gallery-nordstan-gothenburg-north-4",
+    "width": 3600,
+    "height": 2400,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-nordstan-gothenburg-north-5": {
+    "caption": "Новый фасад вдоль Kanaltorgsgatan.",
+    "credit": "Joel Andersson / Nordstan",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/zg6mie4vvxcmawi9hvjtdz",
+    "source": "https://www.mynewsdesk.com/se/nordstan/images/nordstans-tillbyggnad-mot-kanaltorgsgatan-foto-joel-andersson-punkt-jpg-3594338",
+    "id": "gallery-nordstan-gothenburg-north-5",
+    "width": 3600,
+    "height": 2400,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-yoshirotten-wave-garden-roppongi-0": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-313274a878e16d9bff7dfd3d7f186d09-3900x2601.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000082.000147007.html",
+    "credit": "Пресс-служба FHG hotels",
+    "caption": "Световые кольца у кромки воды среди чёрных камней.",
+    "id": "gallery-yoshirotten-wave-garden-roppongi-0",
+    "width": 3900,
+    "height": 2601,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-yoshirotten-wave-garden-roppongi-2": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-3f58f8ffdb7a074f2546c7deee2e43aa-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000082.000147007.html",
+    "credit": "Kazuki Miyamae / FHG hotels",
+    "caption": "Тот же ракурс через мгновение: в центре воды проступило новое кольцо.",
+    "id": "gallery-yoshirotten-wave-garden-roppongi-2",
+    "width": 3900,
+    "height": 2925,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-yoshirotten-wave-garden-roppongi-3": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-feb54f6e909c393a3f2bbfe0d1c59fe5-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000082.000147007.html",
+    "credit": "Kazuki Miyamae / FHG hotels",
+    "caption": "Стойка и четыре круглых табурета в баре на первом этаже.",
+    "id": "gallery-yoshirotten-wave-garden-roppongi-3",
+    "width": 3900,
+    "height": 2925,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-yoshirotten-wave-garden-roppongi-4": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/147007/82/147007-82-c7223ff6940ccc9fdbcab8b2aba64ced-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000082.000147007.html",
+    "credit": "Kazuki Miyamae / FHG hotels",
+    "caption": "Рисунок на столешнице и автомат с напитками у стены.",
+    "id": "gallery-yoshirotten-wave-garden-roppongi-4",
+    "width": 3900,
+    "height": 2925,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-tischler-ort-grey": {
+    "credit": "Мастерская Tischler / PR TIMES",
+    "caption": "Ort. Серая обивка закрывает подлокотник изнутри, а снаружи видна деревянная перекладина.",
+    "source": "https://prtimes.jp/main/html/rd/p/000000001.000194835.html",
+    "url": "https://prcdn.freetls.fastly.net/release_image/194835/1/194835-1-e48dae5638538d9561474ef4293fa0bd-1440x863.jpg",
+    "id": "gallery-tischler-ort-grey",
+    "width": 1440,
+    "height": 863,
+    "sizes": {
+      "640": [
+        640,
+        384
+      ],
+      "1080": [
+        1080,
+        647
+      ],
+      "1440": [
+        1440,
+        863
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-2": {
+    "id": "gallery-jasper-morrison-jins-titanium-2",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Джаспер Моррисон. Портрет из пресс-подборки JINS.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-a574f9152dd091978e2d9471f238f921-3900x2364.jpg",
+    "width": 3900,
+    "height": 2364,
+    "sizes": {
+      "640": [
+        640,
+        388
+      ],
+      "1080": [
+        1080,
+        655
+      ],
+      "1440": [
+        1440,
+        873
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-3": {
+    "id": "gallery-jasper-morrison-jins-titanium-3",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Оправа в профиль. Видно, насколько тонок ободок линзы по сравнению с дужкой.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-de4e18da475d575b3476ee6ee55df519-1000x500.jpg",
+    "width": 1000,
+    "height": 500,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-5": {
+    "id": "gallery-jasper-morrison-jins-titanium-5",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Соединение дужки с передней частью оправы, вид сверху.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-2cc3d3574db611558e6195e12d343509-1000x500.jpg",
+    "width": 1000,
+    "height": 500,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-6": {
+    "id": "gallery-jasper-morrison-jins-titanium-6",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Тёмная оправа с округлённой нижней кромкой.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-d180598fba969aca09027e3504dbc72a-1000x500.jpg",
+    "width": 1000,
+    "height": 500,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-7": {
+    "id": "gallery-jasper-morrison-jins-titanium-7",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Тёмная оправа с более прямой верхней линией.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-2bcd90eaff8a08a393795d838fdd5d06-1000x500.jpg",
+    "width": 1000,
+    "height": 500,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-8": {
+    "id": "gallery-jasper-morrison-jins-titanium-8",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Светлая оправа с округлыми линзами.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-a304684c5ea8f51719b3cbdeb1538fea-1000x500.jpg",
+    "width": 1000,
+    "height": 500,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "gallery-jasper-morrison-jins-titanium-9": {
+    "id": "gallery-jasper-morrison-jins-titanium-9",
+    "credit": "Пресс-служба JINS / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000000407.000027384.html",
+    "caption": "Светлая оправа с широкими прямоугольными линзами и скруглёнными углами.",
+    "url": "https://prcdn.freetls.fastly.net/release_image/27384/407/27384-407-f1a02d2f84801b61d83956498a271641-1000x500.jpg",
+    "width": 1000,
+    "height": 500,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        1000,
+        500
+      ],
+      "1440": [
+        1000,
+        500
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-136": {
+    "originalName": "1-136.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-136.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Реставратор за работой у стены.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-136",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1707,
+    "height": 2560,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-14": {
+    "originalName": "1-14.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-14.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Небольшой балкон под лепной аркой.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-14",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1707,
+    "height": 2560,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-145": {
+    "originalName": "1-145.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-145.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Реставратор работает у края расписной панели.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-145",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1708,
+    "height": 2560,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        1080,
+        1619
+      ],
+      "1440": [
+        1440,
+        2158
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-158": {
+    "originalName": "1-158.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-158.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Отделка балюстрады крупным планом.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-158",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-170": {
+    "originalName": "1-170.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-170.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "На стене видны фрагменты синей росписи.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-170",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1707,
+    "height": 2560,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-197": {
+    "originalName": "1-197.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-197.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Настенный светильник рядом с колонной.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-197",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1707,
+    "height": 2560,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-2": {
+    "originalName": "1-2.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-2.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Ряды круглых углублений на потолке студии.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-2",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-21": {
+    "originalName": "1-21.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-21.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Свод с геометрическим рисунком рёбер.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-21",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-61": {
+    "originalName": "1-61.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-61.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Мастер обрабатывает завиток лепной детали.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-61",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1707,
+    "height": 2560,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-78": {
+    "originalName": "1-78.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-78.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Зал во время работ. На переднем плане — временный настил.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-78",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-1-87": {
+    "originalName": "1-87.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/1-87.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Продольный вид зала поверх строительных конструкций.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-1-87",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-5-2": {
+    "originalName": "5-2.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/5-2.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Рельефы на стыке стены и свода.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-5-2",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1280,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-5-29": {
+    "originalName": "5-29.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/5-29.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Роспись на пересечении арок.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-5-29",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-5-3": {
+    "originalName": "5-3.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/5-3.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Картуш среди лепного декора.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-5-3",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-5-42": {
+    "originalName": "5-42.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/5-42.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Фрагменты живописи в простенках у двух окон.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-5-42",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-dom-radio-peterburg-restavraciya-studii-5-61": {
+    "originalName": "5-61.jpg",
+    "url": "https://raw.githubusercontent.com/aszemel23-art/tectonica.media/main/editorial/media/2026-12-11/dom-radio/5-61.webp",
+    "credit": "Ася Минеева. Фотографии предоставлены пресс-службой ВТБ.",
+    "caption": "Остекление фонаря и конструкции кровли.",
+    "id": "gallery-dom-radio-peterburg-restavraciya-studii-5-61",
+    "source": "https://disk.yandex.ru/d/TR4Q_sq3LkFd6w",
+    "width": 1920,
+    "height": 1281,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-cainz-haribote-japan-childrens-furniture-2": {
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-1f1025b31f88a27d1779a8069e20bae8-3900x2600.jpg",
+    "id": "gallery-cainz-haribote-japan-childrens-furniture-2",
+    "caption": "Вешалка Kakeru: волнистая перекладина спускается по диагонали.",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-cainz-haribote-japan-childrens-furniture-3": {
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-0181056532c08ec3e9b90d50b3c8ab9a-3900x2600.jpg",
+    "id": "gallery-cainz-haribote-japan-childrens-furniture-3",
+    "caption": "Низкая полка Seesaw Shelf с частыми поперечными перегородками.",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-cainz-haribote-japan-childrens-furniture-4": {
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-e27ec7d21aa2d407d2849ff95e663c8d-3900x2600.jpg",
+    "id": "gallery-cainz-haribote-japan-childrens-furniture-4",
+    "caption": "Игровой стол с узкой прорезью для импровизированной сетки.",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-cainz-haribote-japan-childrens-furniture-5": {
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-e7f292fafc872213d229b823c5be3e9e-3900x2600.jpg",
+    "id": "gallery-cainz-haribote-japan-childrens-furniture-5",
+    "caption": "Модули Kasanette собраны в узкую колонну.",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-cainz-haribote-japan-childrens-furniture-6": {
+    "source": "https://prtimes.jp/main/html/rd/p/000000744.000008255.html",
+    "url": "https://prcdn.freetls.fastly.net/release_image/8255/744/8255-744-d5dca04c3929069c625051f719e738cb-3900x2600.jpg",
+    "id": "gallery-cainz-haribote-japan-childrens-furniture-6",
+    "caption": "Два места для чтения MORI разделены фигурными спинками.",
+    "credit": "Пресс-служба CAINZ / PR TIMES",
+    "width": 3900,
+    "height": 2600,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-odori-garden-yokohama-0": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/51782/1191/51782-1191-e6f8b82a580310dd03918f3bc52c40db-1078x606.jpg",
+    "credit": "Проектные материалы Mitsui Fudosan / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000001191.000051782.html",
+    "id": "gallery-odori-garden-yokohama-0",
+    "caption": "Визуализация входного сада в первом секторе.",
+    "width": 1078,
+    "height": 606,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        1078,
+        606
+      ],
+      "1440": [
+        1078,
+        606
+      ]
+    }
+  },
+  "gallery-odori-garden-yokohama-1": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/51782/1191/51782-1191-dce7062f97a1804b478e4f6552c07712-783x534.jpg",
+    "credit": "Проектные материалы Mitsui Fudosan / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000001191.000051782.html",
+    "id": "gallery-odori-garden-yokohama-1",
+    "caption": "Схема парка относительно станции Каннай.",
+    "width": 783,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        436
+      ],
+      "1080": [
+        783,
+        534
+      ],
+      "1440": [
+        783,
+        534
+      ]
+    }
+  },
+  "gallery-odori-garden-yokohama-2": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/51782/1191/51782-1191-fb07653200e42ed712f8a6167c89349c-1597x475.jpg",
+    "credit": "Проектные материалы Mitsui Fudosan / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000001191.000051782.html",
+    "id": "gallery-odori-garden-yokohama-2",
+    "caption": "План трёх участков реконструкции.",
+    "width": 1597,
+    "height": 475,
+    "sizes": {
+      "640": [
+        640,
+        190
+      ],
+      "1080": [
+        1080,
+        321
+      ],
+      "1440": [
+        1440,
+        428
+      ]
+    }
+  },
+  "gallery-odori-garden-yokohama-3": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/51782/1191/51782-1191-e8173188a75381508fa4cc2d801d2b7b-865x487.jpg",
+    "credit": "Проектные материалы Mitsui Fudosan / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000001191.000051782.html",
+    "id": "gallery-odori-garden-yokohama-3",
+    "caption": "Визуализация павильона C с террасой и наружной лестницей.",
+    "width": 865,
+    "height": 487,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        865,
+        487
+      ],
+      "1440": [
+        865,
+        487
+      ]
+    }
+  },
+  "gallery-odori-garden-yokohama-4": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/51782/1191/51782-1191-09619edb87fa3e85b173b713cb286cd0-760x495.jpg",
+    "credit": "Проектные материалы Mitsui Fudosan / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000001191.000051782.html",
+    "id": "gallery-odori-garden-yokohama-4",
+    "caption": "Схема пешеходных связей с соседними площадками.",
+    "width": 760,
+    "height": 495,
+    "sizes": {
+      "640": [
+        640,
+        417
+      ],
+      "1080": [
+        760,
+        495
+      ],
+      "1440": [
+        760,
+        495
+      ]
+    }
+  },
+  "gallery-odori-garden-yokohama-6": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/51782/1191/51782-1191-c3cca06d9f8ea88711f2f3cd8524b9a6-1493x1210.png",
+    "credit": "Проектные материалы Mitsui Fudosan / PR TIMES",
+    "source": "https://prtimes.jp/main/html/rd/p/000001191.000051782.html",
+    "id": "gallery-odori-garden-yokohama-6",
+    "caption": "Обзорная карта района с выделенным участком работ.",
+    "width": 1493,
+    "height": 1210,
+    "sizes": {
+      "640": [
+        640,
+        519
+      ],
+      "1080": [
+        1080,
+        875
+      ],
+      "1440": [
+        1440,
+        1167
+      ]
+    }
   }
 }
