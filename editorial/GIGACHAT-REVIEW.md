@@ -4,10 +4,9 @@
 
 ## Первый запуск
 
-- Node.js 20+. Нужен **ключ авторизации GigaChat API**, а не пароль и не доступ к обычному чату. Передайте его через защищённую переменную среды `GIGACHAT_AUTH_KEY`, не включайте в Git, команды с открытым ключом, журналы или переписку.
-- `GIGACHAT_SCOPE` по умолчанию `GIGACHAT_API_PERS`; для рабочего договора укажите значение кабинета (`GIGACHAT_API_B2B` или `GIGACHAT_API_CORP`).
-- Если Node не доверяет сертификату OAuth, укажите путь к официальному PEM в `GIGACHAT_CA_FILE`. Проверку TLS не отключать. [Документация авторизации](https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/gigachat-api) и [сертификатов](https://developers.sber.ru/docs/ru/gigachat/certificates).
-- `GIGACHAT_MODEL` переопределяет модель, если она доступна по вашему договору. По умолчанию `GigaChat`.
+- Node.js 20+. Для нового рабочего подключения используйте [Cloud.ru Foundation Models](https://cloud.ru/docs/foundation-models/ug/topics/quickstart). Создайте ключ с доступом только к нужной модели GigaChat, задайте допустимый бюджет. Передайте ключ через защищённую переменную среды `CLOUDRU_API_KEY`; не включайте его в Git, команды с открытым ключом, журналы или переписку.
+- По умолчанию используется `ai-sage/GigaChat3-10B-A1.8B`. Переменная `GIGACHAT_MODEL` переопределяет модель GigaChat, доступную по вашему договору.
+- Для уже действующего прямого доступа Сбера предусмотрен режим `GIGACHAT_PROVIDER=sber`, ключ `GIGACHAT_AUTH_KEY`, соответствующий договору `GIGACHAT_SCOPE` и при необходимости официальный CA в `GIGACHAT_CA_FILE`. Проверку TLS не отключать. Личный Freemium не использовать для рабочих материалов издания. [Условия Сбера](https://developers.sber.ru/docs/ru/gigachat/tariffs/commercial).
 
 ```sh
 # Предпросмотр реально отправляемого текста, без сети и ключа:
