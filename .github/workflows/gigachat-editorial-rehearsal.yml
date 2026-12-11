@@ -1,0 +1,78 @@
+name: GigaChat editorial rehearsal
+on:
+  push:
+    branches: [editorial/gigachat-review]
+    paths: ['.github/workflows/gigachat-editorial-rehearsal.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gigachat-editorial-rehearsal
+  cancel-in-progress: false
+
+jobs:
+  public-article:
+    if: github.repository == 'aszemel23-art/tectonica.media' && github.ref == 'refs/heads/editorial/gigachat-review'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /editorial/gigachat-review.mjs
+            /editorial/releases/2026-12-11.json
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Confirm the article is public
+        run: curl --fail --silent --show-error --max-time 15 -o /dev/null https://tectonica.media/articles/dom-radio-peterburg-restavraciya-studii/
+      - name: Request one editorial review
+        env:
+          CLOUDRU_API_KEY: ${{ secrets.CLOUDRU_API_KEY }}
+        run: |
+          set -eu
+          umask 077
+          if [ -z "${CLOUDRU_API_KEY:-}" ]; then
+            echo 'CLOUDRU_API_KEY is missing from this repository.' >&2
+            exit 1
+          fi
+          node editorial/gigachat-review.mjs editorial/releases/2026-12-11.json --article dom-radio-peterburg-restavraciya-studii --send --out "$RUNNER_TEMP/review.md"
+      - name: Encrypt the editorial review before returning it
+        run: |
+          set -eu
+          umask 077
+          cat >"$RUNNER_TEMP/review-public.pem" <<'PEM'
+          -----BEGIN CERTIFICATE-----
+          MIIEJzCCAo+gAwIBAgIUOKWZIq7KCR+g0cXGtA5SNFlvMYkwDQYJKoZIhvcNAQEL
+          BQAwIzEhMB8GA1UEAwwYVEVDVE9OSUNBIEdpZ2FDaGF0IHBpbG90MB4XDTI2MTIx
+          MTE1MjIxMVoXDTI2MTIyNTE1MjIxMVowIzEhMB8GA1UEAwwYVEVDVE9OSUNBIEdp
+          Z2FDaGF0IHBpbG90MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAt1tK
+          1v8JfXxn3rI0gIwfSJMHconaFz88hr2ASB48cMMhED3WKGB+1l7P0PtPJucm0elF
+          Pg5imE8+QJ4hlcbZcPIagP90CRsJq2ugPHCCRIXIZJ/9dnDxE1KfKhN1eTZ0yVHc
+          3NAFd0zX3waJeThxgDQfDN1SGTFcvyKFJdR5IhAa7dsxejzU+dJehHdP8dimpg1G
+          IJx++M1BOYORdSYpY3UY4876VPPgyy0JMDhqNWwMj8ypDSJq9SCUWlAo+RpAtmQU
+          DDOd02eAZM7WLzpuXbEAc3zYVFgafLNvrf9IRbDyFhuoXiiWZEANxKme7O+5J9c2
+          zRRFB/vPMpzWrpXiC/Aj+XFpo3z8dMDrNTm/p7TL8E0RjqRV2wWK2lSDQg6quCNa
+          J2/NQJiaxftSjW/TQroEe7MrRM5UD1ZjCeA8a4SQ5BBvRQSsxStjbn1hqfPhhjQ6
+          9Bu0X/Rdn49DbFwkgskjPK63bdUPeLqRxmbyFPyU9D+Dg5nATOcGtkGKlOINAgMB
+          AAGjUzBRMB0GA1UdDgQWBBRHKu48TxoucvyqQ7UG0LaydlYOnzAfBgNVHSMEGDAW
+          gBRHKu48TxoucvyqQ7UG0LaydlYOnzAPBgNVHRMBAf8EBTADAQH/MA0GCSqGSIb3
+          DQEBCwUAA4IBgQB2VVYnuso9e8OYe3mmP89Svg003Sm7TJY2e4YMz2aFoFKzVEfa
+          BzvYaQM+Vsyf6b4OVtO2Wl/SD0t5rvA+qDs6mpQ0hk8hJ225C3HZPLj+4duX0pRA
+          BYbSPkaVk215coJ6AAid0zncifqAj/XtKBkRR0a0fiuR3zvCn+SxfRALnu0tOv8l
+          VvwBSgPohM9kM6DNDRluttZ2ZVmwJkv6P/X4mtxMibDupdzerqUw0aHaNx0jLunP
+          XgxSdWBe8uEMts+jYXUrd5XIzxX7uhKPhxm+xAO947zfqeg9CkHYZGiAUfe3IcXx
+          zHg7YA2IHlNo4Sf+Gl5CTqsS4eKtAD2vcjTh7L8Z2fD5I5RkDD0miLNtbIkfnkYv
+          8Xm2jmcDeGu/0HH5gaXmySkD0MuZWgCIM+TuCI/32F9eISH+rWa7zW/Gd+kyLRzj
+          NT3ztDvlv6WjcVLqAfJ+qqrTz1EZJlv0I8dw+Y9H7iixO3+GCSqVTDIpAcZutsia
+          LW6s3b87x2CzplQ=
+          -----END CERTIFICATE-----
+          PEM
+          openssl cms -encrypt -binary -aes256 -recip "$RUNNER_TEMP/review-public.pem" -in "$RUNNER_TEMP/review.md" -outform DER -out "$RUNNER_TEMP/review.cms"
+          printf 'REVIEW_CMS_BASE64='
+          base64 -w 0 "$RUNNER_TEMP/review.cms"
+          printf '\n'
+          rm "$RUNNER_TEMP/review.md"
