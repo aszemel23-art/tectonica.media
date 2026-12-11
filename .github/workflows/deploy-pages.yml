@@ -31,7 +31,9 @@ jobs:
         with:
           ref: ${{ github.event_name == 'workflow_run' && 'main' || github.ref }}
       - name: Stage and check Pages package
-        run: python3 scripts/stage-pages.py "$RUNNER_TEMP/tectonica-pages"
+        run: |
+          python3 -m pip install --quiet pillow
+          python3 scripts/stage-pages.py "$RUNNER_TEMP/tectonica-pages"
       - uses: actions/upload-pages-artifact@v3
         if: github.event_name != 'pull_request'
         with:

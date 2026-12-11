@@ -6,6 +6,8 @@ import shutil
 import subprocess
 import sys
 import tarfile
+from io import BytesIO
+from PIL import Image
 
 root = pathlib.Path(__file__).resolve().parents[1]
 output = pathlib.Path(sys.argv[1]).resolve()
@@ -62,6 +64,27 @@ for p in output.rglob("*"):
     tar_payload += len(tarfile.TarInfo(p.relative_to(output).as_posix()).tobuf())
     if p.is_file():
         tar_payload += ((p.stat().st_size + 511) // 512) * 512
+if tar_payload + 10240 >= 1_000_000_000:
+    # Keep every URL, pixel dimension and original in Git. Optimise the
+    # intermediate display sizes first, stopping as soon as the package fits.
+    for suffix in ("-1080.webp", "-640.webp", "-1440.webp"):
+        files = sorted((output / "assets/images").glob("*" + suffix),
+                       key=lambda file: file.stat().st_size, reverse=True)
+        for file in files:
+            if tar_payload < 990_000_000:
+                break
+            old_size = file.stat().st_size
+            with Image.open(file) as im:
+                if getattr(im, "is_animated", False):
+                    continue
+                encoded = BytesIO()
+                im.save(encoded, "WEBP", quality=88, method=4)
+            data = encoded.getvalue()
+            if len(data) < old_size:
+                file.write_bytes(data)
+                tar_payload -= ((old_size + 511)//512 - (len(data) + 511)//512) * 512
+        if tar_payload < 990_000_000:
+            break
 print(f"Pages: {len(aliases)} duplicate gallery images omitted; {saved:,} image bytes saved; {rewrites} links updated; ~{tar_payload:,} tar bytes")
 if tar_payload + 10240 >= 1_000_000_000:
     raise SystemExit("Pages staged site reached 1 GB; the previous deployment was not replaced")
