@@ -4627,5 +4627,165 @@
     "credit": "Ingmar Kurth / v2com",
     "width": 800,
     "height": 534
+  },
+  "dune-house-oregon": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120913/preview_6522-1_120913_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120913/preview_6522-1_120913_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6522-01/dune-house",
+    "credit": "Pablo Enriquez / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "shebara-island-villas": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120190/preview_3046-3_120190_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120190/preview_3046-3_120190_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3046-03/shebara-resort",
+    "credit": "© Red Sea Global 2026 / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "fastned-gentbrugge": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119849/preview_7920-1_119849_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119849/preview_7920-1_119849_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7920-01/fastned-s-all-electric-service-area-at-gentbrugge-wins-popular-choice-award-at-2026-architizer-a-awards",
+    "credit": "Fastned/Eva Bloem / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "cove-one-circular-quay": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119048/preview_7929-1_119048_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119048/preview_7929-1_119048_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/real-estate/press-kits/7929-01/australia-s-first-private-residence-in-collaboration-with-a-global-design-house-lendlease-and-armani-casa-unveil-cove-at-one-circular-quay",
+    "credit": "Lendlease / v2com",
+    "width": 800,
+    "height": 667
+  },
+  "sammarco-toronto": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117563/preview_2066-25_117563_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117563/preview_2066-25_117563_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/2066-25/sammarco-awarded-best-restaurant-design-and-named-among-canada-s-100-best-restaurants-2026",
+    "credit": "David Whittaker / v2com",
+    "width": 800,
+    "height": 540
+  },
+  "azul-los-monteros": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122694/preview_3724-20_122694_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122694/preview_3724-20_122694_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-20/azul-lounge-bar",
+    "credit": "Veerle Evens / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "concrete-77-london": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120280/preview_1472-17_120280_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120280/preview_1472-17_120280_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1472-17/concrete-unveils-77-an-immersive-nightlife-and-event-space-hidden-beneath-the-streets-of-london-and-the-botree-hotel",
+    "credit": "Jimi Herrtage / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "broadway-17-calgary": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119159/preview_1069-11_119159_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119159/preview_1069-11_119159_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1069-11/broadway-on-17th-introduces-a-new-civic-plaza-to-an-iconic-calgary-corner",
+    "credit": "Zeidler Architecture Inc. / v2com",
+    "width": 800,
+    "height": 969
+  },
+  "glade-marousi": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120327/preview_5245-1_120327_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120327/preview_5245-1_120327_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5245-01/the-glade-office-campus-introduces-a-biophilic-workplace-in-athens",
+    "credit": "URBAN SOUL PROJECT & UNS / v2com",
+    "width": 800,
+    "height": 500
+  },
+  "found-projects-blue-court": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121054/preview_7943-1_121054_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121054/preview_7943-1_121054_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7943-01/found-projects-co-founded-by-architect-miaojie-ted-zhang-named-jury-winner-for-best-x-small-firm-at-the-2026-architizer-a-awards",
+    "credit": "Schran Images / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "m-moser-one-liberty": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122988/preview_3108-3_122988_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122988/preview_3108-3_122988_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3108-03/m-moser-associates-leads-transformation-of-cleary-gottlieb-s-new-york-headquarters",
+    "credit": "M Moser Associates / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "big-debrecen-forest": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120665/preview_7932-1_120665_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120665/preview_7932-1_120665_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7932-01/the-hungarian-natural-history-museum-wins-twice-at-the-architizer-a-awards",
+    "credit": "BIG / v2com",
+    "width": 800,
+    "height": 636
+  },
+  "anony-pola": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105356/preview_2351-5_105356_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/105356/preview_2351-5_105356_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2351-05/anony-to-release-new-pola-collection-at-wanteddesign-2025",
+    "credit": "Riley Snelling / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "triptyque-breton-assemblage": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117579/preview_2001-6_117579_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117579/preview_2001-6_117579_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2001-06/assemblage-collection",
+    "credit": "Breton / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "meljac-antique-brass-na": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117976/preview_2630-22_117976_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117976/preview_2630-22_117976_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-22/meljac-celebrates-the-authenticity-of-brass-with-the-antique-brass-na-finish",
+    "credit": "Tiffany Hutter / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "novatech-doorglass": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123234/preview_5905-1_123234_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123234/preview_5905-1_123234_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/5905-01/new-doorglass-designs-from-novatech",
+    "credit": "Novatech Group / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "faro-reversible-fans": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116961/preview_1144-10_116961_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116961/preview_1144-10_116961_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-10/designing-the-air-faro-barcelona-defines-modern-ventilation",
+    "credit": "Faro Barcelona / v2com",
+    "width": 800,
+    "height": 1170
+  },
+  "panache-montpellier": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121025/preview_7937-1_121025_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121025/preview_7937-1_121025_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7937-01/panache-de-lumiere-people-s-choice-award-winner-of-the-festival-des-architectures-vives-2026",
+    "credit": "photoarchitecture.com / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "rikako-nagashima-kvadrat": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113969/preview_7828-1_113969_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113969/preview_7828-1_113969_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/graphic-design/press-kits/7828-01/rikako-nagashima-s-irreversible-scale-for-kvadrat-wins-dezeen-awards-2025-graphic-design-of-the-year",
+    "credit": "Photographer: Casper Sejersen / v2com",
+    "width": 800,
+    "height": 640
+  },
+  "krasnodar-garden-water": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/2024-06-07._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80._%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%BE%D0%B3%D0%BE._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0.jpg",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/2024-06-07._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80._%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%BE%D0%B3%D0%BE._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2024-06-07._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80._%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%BE%D0%B3%D0%BE._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0.jpg",
+    "credit": "Andrew Butko · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 9518,
+    "height": 4918
   }
 }
