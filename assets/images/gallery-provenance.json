@@ -53680,5 +53680,4582 @@
         1167
       ]
     }
+  },
+  "calme": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-b962a62da5fe2ab084055e846a53d6f6-2000x1334.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-b962a62da5fe2ab084055e846a53d6f6-2000x1334.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1334,
+    "id": "calme",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "friendship-centre": {
+    "url": "https://press.moma.org/wp-content/uploads/2026/11/The-sunken-complex-with-its-green-roof-allow-horizontal-continuity-of-the-surrounding-landscape-copy.jpg",
+    "fetch_url": "https://press.moma.org/wp-content/uploads/2026/11/The-sunken-complex-with-its-green-roof-allow-horizontal-continuity-of-the-surrounding-landscape-copy.jpg",
+    "source": "https://press.moma.org/news/ambasz-prize-winner-2026/",
+    "credit": "Photo: Hélène Binet, courtesy URBANA",
+    "width": 2000,
+    "height": 1583,
+    "id": "friendship-centre",
+    "sizes": {
+      "640": [
+        640,
+        507
+      ],
+      "1080": [
+        1080,
+        855
+      ],
+      "1440": [
+        1440,
+        1140
+      ]
+    }
+  },
+  "guggenheim-abu-dhabi-opening": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/141974/8/141974-8-3a09fa07da47999f488366a7d7cfcc29-800x533.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/141974/8/141974-8-3a09fa07da47999f488366a7d7cfcc29-800x533.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000008.000141974.html",
+    "credit": "© Department of Culture and Tourism, Abu Dhabi",
+    "width": 800,
+    "height": 533,
+    "id": "guggenheim-abu-dhabi-opening",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "hotellbryggan-3592753": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/c1tkf3rzlc5r8rbq0teuuy",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/c1tkf3rzlc5r8rbq0teuuy",
+    "source": "https://www.mynewsdesk.com/se/haninge_kommun/images/hotellbryggan-dalaroe-3592753",
+    "credit": "Olof Holdar / Haninge kommun",
+    "width": 4724,
+    "height": 2350,
+    "id": "hotellbryggan-3592753",
+    "sizes": {
+      "640": [
+        640,
+        318
+      ],
+      "1080": [
+        1080,
+        537
+      ],
+      "1440": [
+        1440,
+        716
+      ]
+    }
+  },
+  "lowya-ggyty": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/26707/186/26707-186-c2e3db85d71762c6ce739d300ab9c4e4-750x750.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/26707/186/26707-186-c2e3db85d71762c6ce739d300ab9c4e4-750x750.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000186.000026707.html",
+    "credit": "LOWYA / VEGA Corporation",
+    "width": 750,
+    "height": 750,
+    "id": "lowya-ggyty",
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        750,
+        750
+      ],
+      "1440": [
+        750,
+        750
+      ]
+    }
+  },
+  "material-poetics-nagoya": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/89084/591/89084-591-3011a850ce2a062ee65cbf033cea2814-1528x864.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/89084/591/89084-591-3011a850ce2a062ee65cbf033cea2814-1528x864.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000591.000089084.html",
+    "credit": "Материалы Nagoya Railroad / M’s Royal Gallery",
+    "width": 1528,
+    "height": 864,
+    "id": "material-poetics-nagoya",
+    "sizes": {
+      "640": [
+        640,
+        362
+      ],
+      "1080": [
+        1080,
+        611
+      ],
+      "1440": [
+        1440,
+        814
+      ]
+    }
+  },
+  "romanoparken-3591824": {
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/kgmg36o9ulp9e1e7kxjh3v",
+    "fetch_url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/kgmg36o9ulp9e1e7kxjh3v",
+    "source": "https://www.mynewsdesk.com/se/goteborgsstad/images/romanoparken-saang-om-en-plats-3591824",
+    "credit": "Frida Klingberg / Göteborgs Stad",
+    "width": 6000,
+    "height": 4000,
+    "id": "romanoparken-3591824",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "seiryu-fukuoka": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-8220c968994c24abfcf6754ca7376ebf-1593x1060.png",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-8220c968994c24abfcf6754ca7376ebf-1593x1060.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 1593,
+    "height": 1060,
+    "id": "seiryu-fukuoka",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        1080,
+        719
+      ],
+      "1440": [
+        1440,
+        958
+      ]
+    }
+  },
+  "setagaya-living-home": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-a1f1deeebb816f0903cda7c3bd91e8eb-3900x2925.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-a1f1deeebb816f0903cda7c3bd91e8eb-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 3900,
+    "height": 2925,
+    "id": "setagaya-living-home",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "takata-pine": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/52275/322/52275-322-7950bbe5e8d9131203c7fd9f5586d8f2-800x533.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/52275/322/52275-322-7950bbe5e8d9131203c7fd9f5586d8f2-800x533.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000322.000052275.html",
+    "credit": "Sumitomo Forestry / материалы производителя",
+    "width": 800,
+    "height": 533,
+    "id": "takata-pine",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "tsumugi-floor": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-2435fdd790deaf945a9fa71ef6fd6bcc-950x534.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-2435fdd790deaf945a9fa71ef6fd6bcc-950x534.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000020.000179566.html",
+    "credit": "Panasonic Housing Solutions",
+    "width": 950,
+    "height": 534,
+    "id": "tsumugi-floor",
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        950,
+        534
+      ],
+      "1440": [
+        950,
+        534
+      ]
+    }
+  },
+  "ykk-fit": {
+    "url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-80a098be49d52d5a1826de226c604ec7-3900x2716.jpg",
+    "fetch_url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-80a098be49d52d5a1826de226c604ec7-3900x2716.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000841.000006735.html",
+    "credit": "YKK AP / материалы производителя",
+    "width": 3900,
+    "height": 2716,
+    "id": "ykk-fit",
+    "sizes": {
+      "640": [
+        640,
+        446
+      ],
+      "1080": [
+        1080,
+        752
+      ],
+      "1440": [
+        1440,
+        1003
+      ]
+    }
+  },
+  "mamuli-krasnodar": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119965/preview_7928-1_119965_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119965/preview_7928-1_119965_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 533,
+    "id": "mamuli-krasnodar",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "corner-house-manila": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120490/preview_3236-2_120490_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120490/preview_3236-2_120490_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 534,
+    "id": "corner-house-manila",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "origami-istanbul": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116251/preview_7775-3_116251_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116251/preview_7775-3_116251_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 648,
+    "id": "origami-istanbul",
+    "sizes": {
+      "640": [
+        640,
+        518
+      ],
+      "1080": [
+        800,
+        648
+      ],
+      "1440": [
+        800,
+        648
+      ]
+    }
+  },
+  "common-object-strata": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109498/preview_7754-1_109498_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/109498/preview_7754-1_109498_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "credit": "Fernando Ramirez / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "common-object-strata",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "chevalier-archive-2009": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kamergersky_Lane5.jpg",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Kamergersky_Lane5.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kamergersky_Lane5.jpg",
+    "credit": "Stas Lobov / Wikimedia Commons · CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+    "width": 3384,
+    "height": 1842,
+    "id": "chevalier-archive-2009",
+    "sizes": {
+      "640": [
+        640,
+        348
+      ],
+      "1080": [
+        1080,
+        588
+      ],
+      "1440": [
+        1440,
+        784
+      ]
+    }
+  },
+  "vello-columbus": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117151/preview_1833-9_117151_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117151/preview_1833-9_117151_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "vello-columbus",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "forma-authentik": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117486/preview_1942-8_117486_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117486/preview_1942-8_117486_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "forma-authentik",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "radetz-shifting-objects": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106899/preview_3419-1_106899_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/106899/preview_3419-1_106899_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "id": "radetz-shifting-objects",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-calme-1": {
+    "id": "gallery-calme-1",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-c10ac53806bbfefcb6c99948eee1f238-2000x1334.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Жёлтая ручка среди кожаных аксессуаров",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1334,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-calme-3": {
+    "id": "gallery-calme-3",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-9b31704d1d71188a33d06bf95954f66f-2000x1334.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Цвета корпусов двух моделей",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1334,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-calme-5": {
+    "id": "gallery-calme-5",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-2cc4372fef4dc54dca21ddcd52f7dc82-2000x1334.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Разрез кнопочного механизма",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1334,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-calme-6": {
+    "id": "gallery-calme-6",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-cbd06e80d6c2e9bb2be7b6c7b982e6e9-2000x1334.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Фактура зоны хвата рядом с корпусом камеры",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1334,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-calme-7": {
+    "id": "gallery-calme-7",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-f5354f585dfdbb6f032f5942c1828168-2000x1333.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Запись в блокноте",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1333,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-calme-8": {
+    "id": "gallery-calme-8",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-1f784ff47a62bb3e901f3d5b06e4dcbc-2000x1335.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Линия от наконечника ручки",
+    "credit": "Pentel / материалы производителя",
+    "width": 2000,
+    "height": 1335,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        961
+      ]
+    }
+  },
+  "gallery-calme-9": {
+    "id": "gallery-calme-9",
+    "url": "https://prcdn.freetls.fastly.net/release_image/2857/331/2857-331-dd2adb6b26885afe3196db26d4a4345f-274x284.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000331.000002857.html",
+    "caption": "Портрет дизайнера",
+    "credit": "Pentel / материалы производителя",
+    "width": 274,
+    "height": 284,
+    "sizes": {
+      "640": [
+        274,
+        284
+      ],
+      "1080": [
+        274,
+        284
+      ],
+      "1440": [
+        274,
+        284
+      ]
+    }
+  },
+  "gallery-friendship-centre-1": {
+    "id": "gallery-friendship-centre-1",
+    "url": "https://press.moma.org/wp-content/uploads/2026/11/Broken-forms-courtyards-and-gardens-facilitate-natural-cross-ventilation.jpg",
+    "source": "https://press.moma.org/news/ambasz-prize-winner-2026/",
+    "caption": "Со стороны крыши видно, как дворы соединяют кирпичные корпуса.",
+    "credit": "Photo: Hélène Binet, courtesy URBANA",
+    "width": 2000,
+    "height": 1583,
+    "sizes": {
+      "640": [
+        640,
+        507
+      ],
+      "1080": [
+        1080,
+        855
+      ],
+      "1440": [
+        1440,
+        1140
+      ]
+    }
+  },
+  "gallery-friendship-centre-2": {
+    "id": "gallery-friendship-centre-2",
+    "url": "https://press.moma.org/wp-content/uploads/2026/11/Porosity-facilitates-natural-cross-ventilation-as-well-as-interaction-of-users.jpg",
+    "source": "https://press.moma.org/news/ambasz-prize-winner-2026/",
+    "caption": "Двор с открытыми проходами. Справа лестница поднимается к крыше.",
+    "credit": "Photo: Hélène Binet, courtesy URBANA",
+    "width": 2000,
+    "height": 1583,
+    "sizes": {
+      "640": [
+        640,
+        507
+      ],
+      "1080": [
+        1080,
+        855
+      ],
+      "1440": [
+        1440,
+        1140
+      ]
+    }
+  },
+  "gallery-friendship-centre-3": {
+    "id": "gallery-friendship-centre-3",
+    "url": "https://press.moma.org/wp-content/uploads/2026/11/Rainwater-is-collected-in-pools-which-also-helps-in-micro-climatic-cooling.jpg",
+    "source": "https://press.moma.org/news/ambasz-prize-winner-2026/",
+    "caption": "Вода и плавающие листья у ступеней во внутреннем дворе.",
+    "credit": "Photo: Hélène Binet, courtesy URBANA",
+    "width": 2000,
+    "height": 1583,
+    "sizes": {
+      "640": [
+        640,
+        507
+      ],
+      "1080": [
+        1080,
+        855
+      ],
+      "1440": [
+        1440,
+        1140
+      ]
+    }
+  },
+  "gallery-hotellbryggan-3592751": {
+    "id": "gallery-hotellbryggan-3592751",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/6gzid7v1vagkjxujo1hkyk",
+    "source": "https://www.mynewsdesk.com/se/haninge_kommun/images/hotellbryggan-dalaroe-3592751",
+    "caption": "Между тёмным домом и красным фасадом виден берег.",
+    "credit": "Olof Holdar / Haninge kommun",
+    "width": 4134,
+    "height": 2740,
+    "sizes": {
+      "640": [
+        640,
+        424
+      ],
+      "1080": [
+        1080,
+        716
+      ],
+      "1440": [
+        1440,
+        954
+      ]
+    }
+  },
+  "gallery-hotellbryggan-3592752": {
+    "id": "gallery-hotellbryggan-3592752",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/lsfqul5mig4c0yrtqacpli",
+    "source": "https://www.mynewsdesk.com/se/haninge_kommun/images/hotellbryggan-dalaroe-3592752",
+    "caption": "Застеклённые веранды выходят к причалу.",
+    "credit": "Olof Holdar / Haninge kommun",
+    "width": 4134,
+    "height": 2744,
+    "sizes": {
+      "640": [
+        640,
+        425
+      ],
+      "1080": [
+        1080,
+        717
+      ],
+      "1440": [
+        1440,
+        956
+      ]
+    }
+  },
+  "gallery-lowya-ggyty-1": {
+    "id": "gallery-lowya-ggyty-1",
+    "url": "https://prcdn.freetls.fastly.net/release_image/26707/186/26707-186-01f0ef432b8514e14b9eacef5e21445a-750x750.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000186.000026707.html",
+    "caption": "Вид со спины. Нижняя площадка на колёсах выдвинута из-под сиденья.",
+    "credit": "LOWYA / VEGA Corporation",
+    "width": 750,
+    "height": 750,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        750,
+        750
+      ],
+      "1440": [
+        750,
+        750
+      ]
+    }
+  },
+  "gallery-lowya-ggyty-2": {
+    "id": "gallery-lowya-ggyty-2",
+    "url": "https://prcdn.freetls.fastly.net/release_image/26707/186/26707-186-1245ab885b0fe69cdd82ab531022dd14-750x750.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000186.000026707.html",
+    "caption": "Два положения кресла за рабочим столом. На правом снимке площадка развёрнута в сторону.",
+    "credit": "LOWYA / VEGA Corporation",
+    "width": 750,
+    "height": 750,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        750,
+        750
+      ],
+      "1440": [
+        750,
+        750
+      ]
+    }
+  },
+  "gallery-romanoparken-3591825": {
+    "id": "gallery-romanoparken-3591825",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/t8cwvtrtkigi50uhzchx13",
+    "source": "https://www.mynewsdesk.com/se/goteborgsstad/images/detalj-baenken-romanoparken-saang-om-en-plats-3591825",
+    "caption": "На краю скамьи виден бронзовый кулак.",
+    "credit": "Frida Klingberg / Göteborgs Stad",
+    "width": 4000,
+    "height": 6000,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-romanoparken-3591826": {
+    "id": "gallery-romanoparken-3591826",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/h8vpehoxorlubbvx3ctinu",
+    "source": "https://www.mynewsdesk.com/se/goteborgsstad/images/detaljbild-vagnshjulet-romanoparken-saang-om-en-plats-3591826",
+    "caption": "Руки вокруг ступицы колеса. Фрагмент скульптуры.",
+    "credit": "Frida Klingberg / Göteborgs Stad",
+    "width": 6000,
+    "height": 4000,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-romanoparken-3591831": {
+    "id": "gallery-romanoparken-3591831",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/el9dfzvxywe5jqfje3tf0t",
+    "source": "https://www.mynewsdesk.com/se/goteborgsstad/images/detalj-skorna-romanoparken-saang-om-en-plats-3591831",
+    "caption": "Бронзовые башмаки на деревянном настиле.",
+    "credit": "Frida Klingberg / Göteborgs Stad",
+    "width": 6000,
+    "height": 4000,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-romanoparken-3591832": {
+    "id": "gallery-romanoparken-3591832",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/yjk6dbyda8dajstpvsdxdx",
+    "source": "https://www.mynewsdesk.com/se/goteborgsstad/images/detalj-vagnshjul-romanoparken-saang-om-en-plats-3591832",
+    "caption": "Колесо у ствола дерева.",
+    "credit": "Frida Klingberg / Göteborgs Stad",
+    "width": 4000,
+    "height": 6000,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        1080,
+        1620
+      ],
+      "1440": [
+        1440,
+        2160
+      ]
+    }
+  },
+  "gallery-romanoparken-3591833": {
+    "id": "gallery-romanoparken-3591833",
+    "url": "https://mnd-assets.mynewsdesk.com/image/upload/fl_attachment/uibst1vmwd4k0tsbyntcqn",
+    "source": "https://www.mynewsdesk.com/se/goteborgsstad/images/detalj-huset-paa-plataan-romanoparken-saang-om-en-plats-3591833",
+    "caption": "Контур дома на мокром настиле.",
+    "credit": "Frida Klingberg / Göteborgs Stad",
+    "width": 6000,
+    "height": 4000,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-seiryu-0": {
+    "id": "gallery-seiryu-0",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-326b1220a159e692b91038cea20a6e1a-2774x1905.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Южная площадка Canal Base между двумя павильонами. Визуализация проекта.",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 2774,
+    "height": 1905,
+    "sizes": {
+      "640": [
+        640,
+        440
+      ],
+      "1080": [
+        1080,
+        742
+      ],
+      "1440": [
+        1440,
+        989
+      ]
+    }
+  },
+  "gallery-seiryu-1": {
+    "id": "gallery-seiryu-1",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-98b24770d21aed4fdab2a8c5d389c306-2174x1066.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Схема южной части парка. Между North Wing и South Wing расположена площадка для игр.",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 2174,
+    "height": 1066,
+    "sizes": {
+      "640": [
+        640,
+        314
+      ],
+      "1080": [
+        1080,
+        530
+      ],
+      "1440": [
+        1440,
+        706
+      ]
+    }
+  },
+  "gallery-seiryu-4": {
+    "id": "gallery-seiryu-4",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-4715ff61a05d906959e7023afc583499-3900x2599.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Подъём на террасу павильона. Визуализация проекта.",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 3900,
+    "height": 2599,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-seiryu-5": {
+    "id": "gallery-seiryu-5",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-989d6ddc63516423a06ecdb7ae45a688-3900x2600.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Террасы и баскетбольная площадка сверху. Визуализация проекта.",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 3900,
+    "height": 2600,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-seiryu-6": {
+    "id": "gallery-seiryu-6",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-5635f9b1322da5ae7a40ce51566f5c23-3900x2605.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Южная часть парка вечером. Визуализация проекта.",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 3900,
+    "height": 2605,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        721
+      ],
+      "1440": [
+        1440,
+        962
+      ]
+    }
+  },
+  "gallery-seiryu-7": {
+    "id": "gallery-seiryu-7",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-d46b6976faa57cd0a4910e5068f25953-3900x2595.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Команда Clouds Architecture Office.",
+    "credit": "GION / Clouds Architecture Office",
+    "width": 3900,
+    "height": 2595,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        1080,
+        719
+      ],
+      "1440": [
+        1440,
+        958
+      ]
+    }
+  },
+  "gallery-seiryu-22": {
+    "id": "gallery-seiryu-22",
+    "url": "https://prcdn.freetls.fastly.net/release_image/22997/28/22997-28-c783150c7cccf8217e722618e6202b86-1732x1060.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000028.000022997.html",
+    "caption": "Открытая площадка у реки. Материалы оператора парка.",
+    "credit": "Fukuoka Jisho / пресс-комплект проекта",
+    "width": 1732,
+    "height": 1060,
+    "sizes": {
+      "640": [
+        640,
+        392
+      ],
+      "1080": [
+        1080,
+        661
+      ],
+      "1440": [
+        1440,
+        881
+      ]
+    }
+  },
+  "gallery-setagaya-1": {
+    "id": "gallery-setagaya-1",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-ad4dd1a3d9c25098101658756884196a-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Работа Mining Тэппэя Миякэ, стол 475 Boboli и стеллаж 114 Nuvola Rossa.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 3900,
+    "height": 2925,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-setagaya-2": {
+    "id": "gallery-setagaya-2",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-4966936f82ed4b6dae7d9a0751cc6995-2025x2700.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Кресло Cassina 875 и картина Марино Фунахаси Composed Landscapes #6.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 2025,
+    "height": 2700,
+    "sizes": {
+      "640": [
+        640,
+        853
+      ],
+      "1080": [
+        1080,
+        1440
+      ],
+      "1440": [
+        1440,
+        1920
+      ]
+    }
+  },
+  "gallery-setagaya-3": {
+    "id": "gallery-setagaya-3",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-8328542a3546c65d287effeb18fc0332-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Эскиз каменного сада Рётэна Огаты рядом со скульптурой Mining на столе Boboli.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 3900,
+    "height": 2925,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-setagaya-5": {
+    "id": "gallery-setagaya-5",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-c9d5a950c9787f63ae2739ec46e22970-3900x2925.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Общий вид гостиной. На стенах — три работы Марино Фунахаси.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 3900,
+    "height": 2925,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-setagaya-6": {
+    "id": "gallery-setagaya-6",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-6da9af722899b799553ba335c9a6973b-1280x1600.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Художник Рётэн Огата.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 1280,
+    "height": 1600,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        1080,
+        1350
+      ],
+      "1440": [
+        1280,
+        1600
+      ]
+    }
+  },
+  "gallery-setagaya-7": {
+    "id": "gallery-setagaya-7",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-a8445f1f3fcd914e09d46a26637d522b-1600x1058.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Марино Фунахаси за работой.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 1600,
+    "height": 1058,
+    "sizes": {
+      "640": [
+        640,
+        423
+      ],
+      "1080": [
+        1080,
+        714
+      ],
+      "1440": [
+        1440,
+        952
+      ]
+    }
+  },
+  "gallery-setagaya-8": {
+    "id": "gallery-setagaya-8",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-301b77060bbd79452c0c859ed732d4dd-1600x1067.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Художница Рио Тасиро.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 1600,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-setagaya-9": {
+    "id": "gallery-setagaya-9",
+    "url": "https://prcdn.freetls.fastly.net/release_image/99421/41/99421-41-f146c6f8e147936b7e64e232b7f067bb-1200x1600.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000041.000099421.html",
+    "caption": "Художник Тэппэй Миякэ.",
+    "credit": "Embedded Blue / MW, пресс-комплект выставки",
+    "width": 1200,
+    "height": 1600,
+    "sizes": {
+      "640": [
+        640,
+        853
+      ],
+      "1080": [
+        1080,
+        1440
+      ],
+      "1440": [
+        1200,
+        1600
+      ]
+    }
+  },
+  "gallery-takata-pine-0": {
+    "id": "gallery-takata-pine-0",
+    "url": "https://prcdn.freetls.fastly.net/release_image/52275/322/52275-322-de86deb786ecc18a07daf6ac3683ed15-800x629.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000322.000052275.html",
+    "caption": "Группа у пересаженного дерева",
+    "credit": "Sumitomo Forestry / материалы производителя",
+    "width": 800,
+    "height": 629,
+    "sizes": {
+      "640": [
+        640,
+        503
+      ],
+      "1080": [
+        800,
+        629
+      ],
+      "1440": [
+        800,
+        629
+      ]
+    }
+  },
+  "gallery-takata-pine-2": {
+    "id": "gallery-takata-pine-2",
+    "url": "https://prcdn.freetls.fastly.net/release_image/52275/322/52275-322-1f664a1cf5d13cfa0224c231d65d6428-900x576.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000322.000052275.html",
+    "caption": "Проектный вид территории",
+    "credit": "Sumitomo Forestry / материалы производителя",
+    "width": 900,
+    "height": 576,
+    "sizes": {
+      "640": [
+        640,
+        410
+      ],
+      "1080": [
+        900,
+        576
+      ],
+      "1440": [
+        900,
+        576
+      ]
+    }
+  },
+  "gallery-takata-pine-3": {
+    "id": "gallery-takata-pine-3",
+    "url": "https://prcdn.freetls.fastly.net/release_image/52275/322/52275-322-00f971931929ee5588032fcc1322edff-320x264.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000322.000052275.html",
+    "caption": "Архивное изображение материнской сосны",
+    "credit": "Sumitomo Forestry / материалы производителя",
+    "width": 320,
+    "height": 264,
+    "sizes": {
+      "640": [
+        320,
+        264
+      ],
+      "1080": [
+        320,
+        264
+      ],
+      "1440": [
+        320,
+        264
+      ]
+    }
+  },
+  "gallery-tsumugi-2": {
+    "id": "gallery-tsumugi-2",
+    "url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-4d8e4585037e13bbe103abcab7ed7624-1280x1056.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000020.000179566.html",
+    "caption": "Девять японских лиственных пород в коллекции.",
+    "credit": "Panasonic Housing Solutions",
+    "width": 1280,
+    "height": 1056,
+    "sizes": {
+      "640": [
+        640,
+        528
+      ],
+      "1080": [
+        1080,
+        891
+      ],
+      "1440": [
+        1280,
+        1056
+      ]
+    }
+  },
+  "gallery-tsumugi-3": {
+    "id": "gallery-tsumugi-3",
+    "url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-6a5f4b668050317b488933f9042a50b0-1000x640.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000020.000179566.html",
+    "caption": "Сравнение поверхности до и после обработки по данным производителя.",
+    "credit": "Panasonic Housing Solutions",
+    "width": 1000,
+    "height": 640,
+    "sizes": {
+      "640": [
+        640,
+        410
+      ],
+      "1080": [
+        1000,
+        640
+      ],
+      "1440": [
+        1000,
+        640
+      ]
+    }
+  },
+  "gallery-tsumugi-4": {
+    "id": "gallery-tsumugi-4",
+    "url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-73975f7e020021cd5859ce3e106eaa8b-1280x372.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000020.000179566.html",
+    "caption": "Схема планки. Над основанием из фанеры расположен лицевой слой древесины толщиной 2 мм.",
+    "credit": "Panasonic Housing Solutions",
+    "width": 1280,
+    "height": 372,
+    "sizes": {
+      "640": [
+        640,
+        186
+      ],
+      "1080": [
+        1080,
+        314
+      ],
+      "1440": [
+        1280,
+        372
+      ]
+    }
+  },
+  "gallery-tsumugi-6": {
+    "id": "gallery-tsumugi-6",
+    "url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-b516cbcb2eaf9816d185bb1d6b0dc29b-709x1063.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000020.000179566.html",
+    "caption": "Стык досок и рисунок волокон крупным планом.",
+    "credit": "Panasonic Housing Solutions",
+    "width": 709,
+    "height": 1063,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        709,
+        1063
+      ],
+      "1440": [
+        709,
+        1063
+      ]
+    }
+  },
+  "gallery-tsumugi-7": {
+    "id": "gallery-tsumugi-7",
+    "url": "https://prcdn.freetls.fastly.net/release_image/179566/20/179566-20-5122d3a43442a96007a6caa4c6a5d7ac-1280x841.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000020.000179566.html",
+    "caption": "Торец двух соединяемых планок.",
+    "credit": "Panasonic Housing Solutions",
+    "width": 1280,
+    "height": 841,
+    "sizes": {
+      "640": [
+        640,
+        420
+      ],
+      "1080": [
+        1080,
+        710
+      ],
+      "1440": [
+        1280,
+        841
+      ]
+    }
+  },
+  "gallery-ykk-fit-1": {
+    "id": "gallery-ykk-fit-1",
+    "url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-223212b9b2885a035799a945b6c03b82-836x627.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000841.000006735.html",
+    "caption": "Соединение у рамы крупным планом",
+    "credit": "YKK AP / материалы производителя",
+    "width": 836,
+    "height": 627,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        836,
+        627
+      ],
+      "1440": [
+        836,
+        627
+      ]
+    }
+  },
+  "gallery-ykk-fit-2": {
+    "id": "gallery-ykk-fit-2",
+    "url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-4a5ca7dfd6365c531b3cda3add952137-3900x2593.jpg",
+    "source": "https://prtimes.jp/main/html/rd/p/000000841.000006735.html",
+    "caption": "Пистолет для клея",
+    "credit": "YKK AP / материалы производителя",
+    "width": 3900,
+    "height": 2593,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        1080,
+        718
+      ],
+      "1440": [
+        1440,
+        957
+      ]
+    }
+  },
+  "gallery-ykk-fit-3": {
+    "id": "gallery-ykk-fit-3",
+    "url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-99c3134a90f3e34707cf9223abed8c27-1721x483.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000841.000006735.html",
+    "caption": "Сравнение двух монтажных операций",
+    "credit": "YKK AP / материалы производителя",
+    "width": 1721,
+    "height": 483,
+    "sizes": {
+      "640": [
+        640,
+        180
+      ],
+      "1080": [
+        1080,
+        303
+      ],
+      "1440": [
+        1440,
+        404
+      ]
+    }
+  },
+  "gallery-ykk-fit-4": {
+    "id": "gallery-ykk-fit-4",
+    "url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-ba5819888b8b1505eb15f149f402cd84-1268x549.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000841.000006735.html",
+    "caption": "Схема узла",
+    "credit": "YKK AP / материалы производителя",
+    "width": 1268,
+    "height": 549,
+    "sizes": {
+      "640": [
+        640,
+        277
+      ],
+      "1080": [
+        1080,
+        468
+      ],
+      "1440": [
+        1268,
+        549
+      ]
+    }
+  },
+  "gallery-ykk-fit-5": {
+    "id": "gallery-ykk-fit-5",
+    "url": "https://prcdn.freetls.fastly.net/release_image/6735/841/6735-841-3a14212b844afb90b3b91a6c5762e555-2430x558.png",
+    "source": "https://prtimes.jp/main/html/rd/p/000000841.000006735.html",
+    "caption": "Сравнительная таблица производителя",
+    "credit": "YKK AP / материалы производителя",
+    "width": 2430,
+    "height": 558,
+    "sizes": {
+      "640": [
+        640,
+        147
+      ],
+      "1080": [
+        1080,
+        248
+      ],
+      "1440": [
+        1440,
+        331
+      ]
+    }
+  },
+  "gallery-mamuli-1": {
+    "id": "gallery-mamuli-1",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119966/preview_7928-1_119966_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Белые подвесы над столом на массивных деревянных опорах.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-2": {
+    "id": "gallery-mamuli-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119967/preview_7928-1_119967_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Зелёные кресла у высокой деревянной перегородки.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-3": {
+    "id": "gallery-mamuli-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119968/preview_7928-1_119968_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Сервированные столы вдоль дивана у окна.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-4": {
+    "id": "gallery-mamuli-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119969/preview_7928-1_119969_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Полки до потолка рядом с арочным окном.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-5": {
+    "id": "gallery-mamuli-5",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119970/preview_7928-1_119970_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Длинный кожаный диван объединяет столики вдоль стены.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-mamuli-6": {
+    "id": "gallery-mamuli-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119971/preview_7928-1_119971_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Вид через зал на окна и подвесную композицию.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-mamuli-7": {
+    "id": "gallery-mamuli-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119972/preview_7928-1_119972_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Группы столов между колоннами у высоких окон.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-mamuli-8": {
+    "id": "gallery-mamuli-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119973/preview_7928-1_119973_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Столы у трёх арочных окон и рельеф на стене.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-mamuli-9": {
+    "id": "gallery-mamuli-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119974/preview_7928-1_119974_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Настенный рельеф рядом с оконным проёмом.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-10": {
+    "id": "gallery-mamuli-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119975/preview_7928-1_119975_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Лестница с перилами на тёмных точёных балясинах.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-11": {
+    "id": "gallery-mamuli-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119976/preview_7928-1_119976_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Круглый стол с зелёными креслами перед открытым стеллажом.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-12": {
+    "id": "gallery-mamuli-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119977/preview_7928-1_119977_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Зал со стороны бара и открытая перегородка с растениями.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-mamuli-13": {
+    "id": "gallery-mamuli-13",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119978/preview_7928-1_119978_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Низкая стойка между двумя крупными колоннами.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mamuli-14": {
+    "id": "gallery-mamuli-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119979/preview_7928-1_119979_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7928-01/mamuli-restaurant-design",
+    "caption": "Вид с лестницы на подвесные светильники.",
+    "credit": "Миша Чекалов / SOIA Design, v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-corner-manila-0": {
+    "id": "gallery-corner-manila-0",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120484/preview_3236-2_120484_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Здание на угловом участке в Сан-Хуане.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 599,
+    "sizes": {
+      "640": [
+        640,
+        479
+      ],
+      "1080": [
+        800,
+        599
+      ],
+      "1440": [
+        800,
+        599
+      ]
+    }
+  },
+  "gallery-corner-manila-1": {
+    "id": "gallery-corner-manila-1",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120486/preview_3236-2_120486_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Фасад со стороны газона.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-corner-manila-2": {
+    "id": "gallery-corner-manila-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120487/preview_3236-2_120487_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Со стороны улицы видна глубина наружного экрана.",
+    "credit": "Greg Mayo / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-corner-manila-3": {
+    "id": "gallery-corner-manila-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120488/preview_3236-2_120488_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Наружный угол и ограждения верхнего этажа.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-4": {
+    "id": "gallery-corner-manila-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120489/preview_3236-2_120489_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Вертикальные элементы фасада за кронами деревьев.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-6": {
+    "id": "gallery-corner-manila-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120491/preview_3236-2_120491_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Переход между уровнями и открытая галерея.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-corner-manila-7": {
+    "id": "gallery-corner-manila-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120492/preview_3236-2_120492_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Деревья у прохода на нижнем уровне.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-corner-manila-8": {
+    "id": "gallery-corner-manila-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120493/preview_3236-2_120493_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Посадки по бокам от прохода.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 973,
+    "sizes": {
+      "640": [
+        640,
+        778
+      ],
+      "1080": [
+        800,
+        973
+      ],
+      "1440": [
+        800,
+        973
+      ]
+    }
+  },
+  "gallery-corner-manila-9": {
+    "id": "gallery-corner-manila-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120494/preview_3236-2_120494_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Вид из зоны отдыха на наклонный марш.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-10": {
+    "id": "gallery-corner-manila-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120495/preview_3236-2_120495_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Столы у открытого атриума.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-11": {
+    "id": "gallery-corner-manila-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120496/preview_3236-2_120496_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Места для отдыха под перекрытием.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 873,
+    "sizes": {
+      "640": [
+        640,
+        698
+      ],
+      "1080": [
+        800,
+        873
+      ],
+      "1440": [
+        800,
+        873
+      ]
+    }
+  },
+  "gallery-corner-manila-12": {
+    "id": "gallery-corner-manila-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120497/preview_3236-2_120497_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Нижняя галерея сверху.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-13": {
+    "id": "gallery-corner-manila-13",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120498/preview_3236-2_120498_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Скамья у дерева.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-14": {
+    "id": "gallery-corner-manila-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120499/preview_3236-2_120499_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Вид из открытого зала на город.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-15": {
+    "id": "gallery-corner-manila-15",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120500/preview_3236-2_120500_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Уличная панорама через ограждение.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1260,
+    "sizes": {
+      "640": [
+        640,
+        1008
+      ],
+      "1080": [
+        800,
+        1260
+      ],
+      "1440": [
+        800,
+        1260
+      ]
+    }
+  },
+  "gallery-corner-manila-16": {
+    "id": "gallery-corner-manila-16",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120501/preview_3236-2_120501_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Ряд колонн вдоль прохода.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-corner-manila-17": {
+    "id": "gallery-corner-manila-17",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120502/preview_3236-2_120502_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Стеклянные кубы у озеленённой кровли.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-corner-manila-18": {
+    "id": "gallery-corner-manila-18",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120503/preview_3236-2_120503_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Стекло в свете заката.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 982,
+    "sizes": {
+      "640": [
+        640,
+        786
+      ],
+      "1080": [
+        800,
+        982
+      ],
+      "1440": [
+        800,
+        982
+      ]
+    }
+  },
+  "gallery-corner-manila-19": {
+    "id": "gallery-corner-manila-19",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120504/preview_3236-2_120504_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Открытая терраса вечером.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-corner-manila-20": {
+    "id": "gallery-corner-manila-20",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120505/preview_3236-2_120505_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Подсветка вдоль озеленённого склона.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 400,
+    "sizes": {
+      "640": [
+        640,
+        320
+      ],
+      "1080": [
+        800,
+        400
+      ],
+      "1440": [
+        800,
+        400
+      ]
+    }
+  },
+  "gallery-corner-manila-21": {
+    "id": "gallery-corner-manila-21",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120506/preview_3236-2_120506_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Вечерний свет на террасе.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 433,
+    "sizes": {
+      "640": [
+        640,
+        346
+      ],
+      "1080": [
+        800,
+        433
+      ],
+      "1440": [
+        800,
+        433
+      ]
+    }
+  },
+  "gallery-corner-manila-22": {
+    "id": "gallery-corner-manila-22",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120507/preview_3236-2_120507_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/3236-02/the-corner-house-manila-rethinking-commercial-architecture-for-the-tropical-cities",
+    "caption": "Торговый центр в окружающей застройке после заката.",
+    "credit": "Jar Concengco / v2com",
+    "width": 800,
+    "height": 599,
+    "sizes": {
+      "640": [
+        640,
+        479
+      ],
+      "1080": [
+        800,
+        599
+      ],
+      "1440": [
+        800,
+        599
+      ]
+    }
+  },
+  "gallery-origami-istanbul-0": {
+    "id": "gallery-origami-istanbul-0",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116238/preview_7775-3_116238_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Световая панель за торцом стеллажа.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-1": {
+    "id": "gallery-origami-istanbul-1",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116237/preview_7775-3_116237_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Прилавок на светлом основании и стеллаж вдоль стены.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-2": {
+    "id": "gallery-origami-istanbul-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116239/preview_7775-3_116239_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Витрина со стороны прохода.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-3": {
+    "id": "gallery-origami-istanbul-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116240/preview_7775-3_116240_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Полки с подсветкой вдоль левой стены.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-4": {
+    "id": "gallery-origami-istanbul-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116241/preview_7775-3_116241_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Между прилавком и стеной оставлен рабочий проход.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 778,
+    "sizes": {
+      "640": [
+        640,
+        622
+      ],
+      "1080": [
+        800,
+        778
+      ],
+      "1440": [
+        800,
+        778
+      ]
+    }
+  },
+  "gallery-origami-istanbul-5": {
+    "id": "gallery-origami-istanbul-5",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116242/preview_7775-3_116242_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "У дальней стены разместили отдельную витрину.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-6": {
+    "id": "gallery-origami-istanbul-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116243/preview_7775-3_116243_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Два места за маленьким столиком рядом с витриной.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-7": {
+    "id": "gallery-origami-istanbul-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116235/preview_7775-3_116235_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Стойки стеллажа и швы глазурованной плитки.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1062,
+    "sizes": {
+      "640": [
+        640,
+        850
+      ],
+      "1080": [
+        800,
+        1062
+      ],
+      "1440": [
+        800,
+        1062
+      ]
+    }
+  },
+  "gallery-origami-istanbul-8": {
+    "id": "gallery-origami-istanbul-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116236/preview_7775-3_116236_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Рельеф плитки крупным планом.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-origami-istanbul-9": {
+    "id": "gallery-origami-istanbul-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116244/preview_7775-3_116244_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Горизонтальные линии света на пустых полках.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1064,
+    "sizes": {
+      "640": [
+        640,
+        851
+      ],
+      "1080": [
+        800,
+        1064
+      ],
+      "1440": [
+        800,
+        1064
+      ]
+    }
+  },
+  "gallery-origami-istanbul-10": {
+    "id": "gallery-origami-istanbul-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116246/preview_7775-3_116246_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Выпечка на двух ярусах за стеклом.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1063,
+    "sizes": {
+      "640": [
+        640,
+        850
+      ],
+      "1080": [
+        800,
+        1063
+      ],
+      "1440": [
+        800,
+        1063
+      ]
+    }
+  },
+  "gallery-origami-istanbul-11": {
+    "id": "gallery-origami-istanbul-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116248/preview_7775-3_116248_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Проход между прилавком и столиками.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 892,
+    "sizes": {
+      "640": [
+        640,
+        714
+      ],
+      "1080": [
+        800,
+        892
+      ],
+      "1440": [
+        800,
+        892
+      ]
+    }
+  },
+  "gallery-origami-istanbul-12": {
+    "id": "gallery-origami-istanbul-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116249/preview_7775-3_116249_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Центральная витрина по оси зала.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 781,
+    "sizes": {
+      "640": [
+        640,
+        625
+      ],
+      "1080": [
+        800,
+        781
+      ],
+      "1440": [
+        800,
+        781
+      ]
+    }
+  },
+  "gallery-origami-istanbul-14": {
+    "id": "gallery-origami-istanbul-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116252/preview_7775-3_116252_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "За стеклом витрины видна подсвеченная стенка.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 721,
+    "sizes": {
+      "640": [
+        640,
+        577
+      ],
+      "1080": [
+        800,
+        721
+      ],
+      "1440": [
+        800,
+        721
+      ]
+    }
+  },
+  "gallery-origami-istanbul-15": {
+    "id": "gallery-origami-istanbul-15",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116253/preview_7775-3_116253_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Выкладка вдоль стены и на центральном острове.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 673,
+    "sizes": {
+      "640": [
+        640,
+        538
+      ],
+      "1080": [
+        800,
+        673
+      ],
+      "1440": [
+        800,
+        673
+      ]
+    }
+  },
+  "gallery-origami-istanbul-16": {
+    "id": "gallery-origami-istanbul-16",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116254/preview_7775-3_116254_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7775-03/origami-a-sensory-bakery-experience",
+    "caption": "Встроенный светильник и круглая перфорация потолка.",
+    "credit": "İbrahim Özbunar — 645studio / Urbanjobs",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-common-object-0": {
+    "id": "gallery-common-object-0",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109482/preview_7754-1_109482_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Набор стаканов Mannerist в коробке.",
+    "credit": "Pete McDaniel / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-common-object-1": {
+    "id": "gallery-common-object-1",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109483/preview_7754-1_109483_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Стакан на деревянной столешнице.",
+    "credit": "Pete McDaniel / v2com",
+    "width": 800,
+    "height": 646,
+    "sizes": {
+      "640": [
+        640,
+        517
+      ],
+      "1080": [
+        800,
+        646
+      ],
+      "1440": [
+        800,
+        646
+      ]
+    }
+  },
+  "gallery-common-object-2": {
+    "id": "gallery-common-object-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109484/preview_7754-1_109484_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Стакан на шерстяной подставке Willow Creek Farm.",
+    "credit": "Pete McDaniel / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-common-object-3": {
+    "id": "gallery-common-object-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109485/preview_7754-1_109485_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Стаканы Mannerist Everyday в руке.",
+    "credit": "Pete McDaniel / v2com",
+    "width": 800,
+    "height": 1422,
+    "sizes": {
+      "640": [
+        640,
+        1138
+      ],
+      "1080": [
+        800,
+        1422
+      ],
+      "1440": [
+        800,
+        1422
+      ]
+    }
+  },
+  "gallery-common-object-4": {
+    "id": "gallery-common-object-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109486/preview_7754-1_109486_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Плетёное сиденье Nodo с шерстяным наполнителем.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-5": {
+    "id": "gallery-common-object-5",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109487/preview_7754-1_109487_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Основание Nodo напечатано из древесных отходов.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 1241,
+    "sizes": {
+      "640": [
+        640,
+        993
+      ],
+      "1080": [
+        800,
+        1241
+      ],
+      "1440": [
+        800,
+        1241
+      ]
+    }
+  },
+  "gallery-common-object-6": {
+    "id": "gallery-common-object-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109488/preview_7754-1_109488_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Табурет Nodo под нагрузкой.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 557,
+    "sizes": {
+      "640": [
+        640,
+        446
+      ],
+      "1080": [
+        800,
+        557
+      ],
+      "1440": [
+        800,
+        557
+      ]
+    }
+  },
+  "gallery-common-object-7": {
+    "id": "gallery-common-object-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109489/preview_7754-1_109489_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Два столика серии Numero.",
+    "credit": "Emma Mattson / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-common-object-8": {
+    "id": "gallery-common-object-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109490/preview_7754-1_109490_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Столик Numero с шерстяным войлоком.",
+    "credit": "Emma Mattson / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-common-object-9": {
+    "id": "gallery-common-object-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109491/preview_7754-1_109491_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Верх столика покрыт шерстью, окрашенной индиго.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-10": {
+    "id": "gallery-common-object-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109492/preview_7754-1_109492_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Овцы на пастбище Willow Creek Farm Preserve.",
+    "credit": "Kal Skye / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-11": {
+    "id": "gallery-common-object-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109494/preview_7754-1_109494_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Подлокотник кресла у луга.",
+    "credit": "Kal Skye / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-12": {
+    "id": "gallery-common-object-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109495/preview_7754-1_109495_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Работа с шерстью на ферме Willow Creek.",
+    "credit": "Kal Skye / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-13": {
+    "id": "gallery-common-object-13",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109496/preview_7754-1_109496_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Кресло Strata. Обивка собрана из отдельных фрагментов.",
+    "credit": "Fernando Ramirez / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-common-object-14": {
+    "id": "gallery-common-object-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109497/preview_7754-1_109497_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Шов между фрагментами обивки Strata.",
+    "credit": "Fernando Ramirez / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-16": {
+    "id": "gallery-common-object-16",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109499/preview_7754-1_109499_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Кресло Terra Lounge в интерьере.",
+    "credit": "Justin Timothy Temple / v2com",
+    "width": 800,
+    "height": 1120,
+    "sizes": {
+      "640": [
+        640,
+        896
+      ],
+      "1080": [
+        800,
+        1120
+      ],
+      "1440": [
+        800,
+        1120
+      ]
+    }
+  },
+  "gallery-common-object-17": {
+    "id": "gallery-common-object-17",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109500/preview_7754-1_109500_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Узел спинки разборного кресла Terra Lounge.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-18": {
+    "id": "gallery-common-object-18",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109501/preview_7754-1_109501_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Деревянное соединение каркаса Terra Lounge.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-common-object-19": {
+    "id": "gallery-common-object-19",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109502/preview_7754-1_109502_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Кресло Terra Lounge с обивкой Mirum.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-common-object-20": {
+    "id": "gallery-common-object-20",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109503/preview_7754-1_109503_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Экспозиция Haworth Design Lab.",
+    "credit": "Haworth / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-common-object-21": {
+    "id": "gallery-common-object-21",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109504/preview_7754-1_109504_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Акустический экран Understory с шерстяным наполнителем.",
+    "credit": "Fernando Ramirez / v2com",
+    "width": 800,
+    "height": 531,
+    "sizes": {
+      "640": [
+        640,
+        425
+      ],
+      "1080": [
+        800,
+        531
+      ],
+      "1440": [
+        800,
+        531
+      ]
+    }
+  },
+  "gallery-common-object-22": {
+    "id": "gallery-common-object-22",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109505/preview_7754-1_109505_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Табуреты Gumdrop из конопляного бетона.",
+    "credit": "Fernando Ramirez / v2com",
+    "width": 800,
+    "height": 531,
+    "sizes": {
+      "640": [
+        640,
+        425
+      ],
+      "1080": [
+        800,
+        531
+      ],
+      "1440": [
+        800,
+        531
+      ]
+    }
+  },
+  "gallery-common-object-23": {
+    "id": "gallery-common-object-23",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109506/preview_7754-1_109506_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Экраны и табуреты в экспозиции Haworth Design Lab.",
+    "credit": "Haworth / v2com",
+    "width": 800,
+    "height": 576,
+    "sizes": {
+      "640": [
+        640,
+        461
+      ],
+      "1080": [
+        800,
+        576
+      ],
+      "1440": [
+        800,
+        576
+      ]
+    }
+  },
+  "gallery-common-object-24": {
+    "id": "gallery-common-object-24",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109507/preview_7754-1_109507_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/7754-01/common-object-studio-designing-for-a-regenerative-future-az-awards-emerging-design-firm",
+    "caption": "Terra Lounge в разобранном виде.",
+    "credit": "Justin Beitzel / v2com",
+    "width": 800,
+    "height": 969,
+    "sizes": {
+      "640": [
+        640,
+        775
+      ],
+      "1080": [
+        800,
+        969
+      ],
+      "1440": [
+        800,
+        969
+      ]
+    }
+  },
+  "gallery-vello-0": {
+    "id": "gallery-vello-0",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117150/preview_1833-9_117150_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Велосипед на стенде австрийского дизайна в Милане.",
+    "credit": "Lorenz Keiblinger / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-2": {
+    "id": "gallery-vello-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117152/preview_1833-9_117152_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Вид в глубину мастерской.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-3": {
+    "id": "gallery-vello-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117153/preview_1833-9_117153_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Велосипед перед живописью в выставочном зале.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-4": {
+    "id": "gallery-vello-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117154/preview_1833-9_117154_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Металлическая труба под рабочей лампой.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-vello-5": {
+    "id": "gallery-vello-5",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117155/preview_1833-9_117155_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Вид сбоку на раму в цехе.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-6": {
+    "id": "gallery-vello-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117156/preview_1833-9_117156_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Велосипед на деревянном поддоне.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-vello-7": {
+    "id": "gallery-vello-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117157/preview_1833-9_117157_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Рама на фоне промышленного оборудования.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-vello-8": {
+    "id": "gallery-vello-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117159/preview_1833-9_117159_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Узел рамы крупным планом.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-9": {
+    "id": "gallery-vello-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117160/preview_1833-9_117160_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Экспонат в интерьере Design Palazzo Austria.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-10": {
+    "id": "gallery-vello-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117161/preview_1833-9_117161_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Участники презентации рядом с велосипедом.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-11": {
+    "id": "gallery-vello-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117162/preview_1833-9_117162_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Тележка у станка Columbus.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-12": {
+    "id": "gallery-vello-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117163/preview_1833-9_117163_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Сложенный велосипед между рядами труб.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-vello-13": {
+    "id": "gallery-vello-13",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117165/preview_1833-9_117165_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Посадка велосипедистки.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-14": {
+    "id": "gallery-vello-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117166/preview_1833-9_117166_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Силуэт рамы на свету из ворот.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-15": {
+    "id": "gallery-vello-15",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117167/preview_1833-9_117167_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "За стеллажами мастерской.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-vello-16": {
+    "id": "gallery-vello-16",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117168/preview_1833-9_117168_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Сложенная рама рядом с заготовками.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-vello-17": {
+    "id": "gallery-vello-17",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117169/preview_1833-9_117169_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-design/press-kits/1833-09/vello-turns-to-iconic-steel-manufacturer-columbus-new-partnership-announced-during-milan-design-week",
+    "caption": "Велосипед на фоне заводского стенда.",
+    "credit": "Felix Busso / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-forma-0": {
+    "id": "gallery-forma-0",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117494/preview_1942-8_117494_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Потолочный светильник в узком проходе.",
+    "credit": "sitecondition / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-forma-2": {
+    "id": "gallery-forma-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117487/preview_1942-8_117487_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Конус над светящимся шаром.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-forma-3": {
+    "id": "gallery-forma-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117503/preview_1942-8_117503_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Подвес над консолью у стены.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-4": {
+    "id": "gallery-forma-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117488/preview_1942-8_117488_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Синяя чаша сужается к белому шару.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-5": {
+    "id": "gallery-forma-5",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117507/preview_1942-8_117507_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Крепление у потолка над арочной нишей.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-6": {
+    "id": "gallery-forma-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117489/preview_1942-8_117489_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Конус и полусфера на одном подвесе.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-forma-7": {
+    "id": "gallery-forma-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117500/preview_1942-8_117500_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Подвес у кухонной столешницы.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-8": {
+    "id": "gallery-forma-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117490/preview_1942-8_117490_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Конический колпак над полусферой.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-forma-9": {
+    "id": "gallery-forma-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117502/preview_1942-8_117502_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Кромки колпака крупным планом.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-10": {
+    "id": "gallery-forma-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117491/preview_1942-8_117491_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Зелёный подвес с узкой горизонтальной полосой.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-forma-11": {
+    "id": "gallery-forma-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117505/preview_1942-8_117505_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Отдельные элементы коллекции.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-12": {
+    "id": "gallery-forma-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117492/preview_1942-8_117492_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Зелёное крепление на горизонтальной штанге.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-forma-13": {
+    "id": "gallery-forma-13",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117506/preview_1942-8_117506_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Шар над дверным проёмом.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-14": {
+    "id": "gallery-forma-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117495/preview_1942-8_117495_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Светильник между плавными вырезами в стене.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-15": {
+    "id": "gallery-forma-15",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117504/preview_1942-8_117504_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Подвесы у окна гостиной.",
+    "credit": "sitecondition / v2com",
+    "width": 800,
+    "height": 933,
+    "sizes": {
+      "640": [
+        640,
+        746
+      ],
+      "1080": [
+        800,
+        933
+      ],
+      "1440": [
+        800,
+        933
+      ]
+    }
+  },
+  "gallery-forma-16": {
+    "id": "gallery-forma-16",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117498/preview_1942-8_117498_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Потолочная модель в комнате с клетчатым полом.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-17": {
+    "id": "gallery-forma-17",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117493/preview_1942-8_117493_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Синий колпак и открытый шар.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-forma-18": {
+    "id": "gallery-forma-18",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117496/preview_1942-8_117496_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Потолочный светильник над консолью.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-19": {
+    "id": "gallery-forma-19",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117499/preview_1942-8_117499_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Два подвеса над обеденным столом.",
+    "credit": "sitecondition / v2com",
+    "width": 800,
+    "height": 933,
+    "sizes": {
+      "640": [
+        640,
+        746
+      ],
+      "1080": [
+        800,
+        933
+      ],
+      "1440": [
+        800,
+        933
+      ]
+    }
+  },
+  "gallery-forma-20": {
+    "id": "gallery-forma-20",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117497/preview_1942-8_117497_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Светильник у входа.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-forma-21": {
+    "id": "gallery-forma-21",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117501/preview_1942-8_117501_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1942-08/forma-collection-a-new-way-to-think-about-light",
+    "caption": "Подвес у окна ванной.",
+    "credit": "Luminaire Authentik / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-1": {
+    "id": "gallery-radetz-shifting-objects-1",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106892/preview_3419-1_106892_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Предметы Мари Луизе Штайн и Анкера Бака.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-2": {
+    "id": "gallery-radetz-shifting-objects-2",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106900/preview_3419-1_106900_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Работа Tanja Kirst Studio на стене над столом.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-3": {
+    "id": "gallery-radetz-shifting-objects-3",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106901/preview_3419-1_106901_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Вид от входа вдоль открытого выставочного зала.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-4": {
+    "id": "gallery-radetz-shifting-objects-4",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106898/preview_3419-1_106898_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Работы Studio OE и Studio Sarmīte у витрины.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-5": {
+    "id": "gallery-radetz-shifting-objects-5",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106906/preview_3419-1_106906_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Посетители у афиши выставки.",
+    "credit": "Ben Kuhlmann / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-6": {
+    "id": "gallery-radetz-shifting-objects-6",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106907/preview_3419-1_106907_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Вход в выставочное пространство со стороны улицы.",
+    "credit": "Ben Kuhlmann / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-7": {
+    "id": "gallery-radetz-shifting-objects-7",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106908/preview_3419-1_106908_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Йонатан Радец рассказывает гостям, как устроена выставка.",
+    "credit": "Ben Kuhlmann / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-8": {
+    "id": "gallery-radetz-shifting-objects-8",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106905/preview_3419-1_106905_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Деталь соединения в работе Studio Jonathan Radetz.",
+    "credit": "Ben Kuhlmann / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-9": {
+    "id": "gallery-radetz-shifting-objects-9",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106909/preview_3419-1_106909_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Входная группа вечером.",
+    "credit": "Ben Kuhlmann / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-10": {
+    "id": "gallery-radetz-shifting-objects-10",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106891/preview_3419-1_106891_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Экспонаты на открытых подиумах.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-11": {
+    "id": "gallery-radetz-shifting-objects-11",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106893/preview_3419-1_106893_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Предметы Form22 и Анкера Бака.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-12": {
+    "id": "gallery-radetz-shifting-objects-12",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106894/preview_3419-1_106894_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Работы Ræverk и Tanja Kirst Studio.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-13": {
+    "id": "gallery-radetz-shifting-objects-13",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106895/preview_3419-1_106895_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Предмет Form22 крупным планом.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-14": {
+    "id": "gallery-radetz-shifting-objects-14",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106896/preview_3419-1_106896_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Вид через зал на работы Haus Otto, Анкера Бака и Form22.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-15": {
+    "id": "gallery-radetz-shifting-objects-15",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106897/preview_3419-1_106897_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Проход между колонной и стендом.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-16": {
+    "id": "gallery-radetz-shifting-objects-16",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106902/preview_3419-1_106902_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Общий вид с посетителями в глубине зала.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-17": {
+    "id": "gallery-radetz-shifting-objects-17",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106903/preview_3419-1_106903_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Выставочные столы между бетонными колоннами.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-radetz-shifting-objects-18": {
+    "id": "gallery-radetz-shifting-objects-18",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106904/preview_3419-1_106904_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/3419-01/studio-jonathan-radetz-presented-a-transnational-exhibition-project-for-the-world-design-capital-2026-at-3daysofdesign-in-copenhagen",
+    "caption": "Фотосерия Ингмара Курта In the Making.",
+    "credit": "Ingmar Kurth / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
   }
 }
