@@ -71,19 +71,19 @@ if tar_payload + 10240 >= 1_000_000_000:
         files = sorted((output / "assets/images").glob("*" + suffix),
                        key=lambda file: file.stat().st_size, reverse=True)
         for file in files:
-            if tar_payload < 990_000_000:
+            if tar_payload < 975_000_000:
                 break
             old_size = file.stat().st_size
             with Image.open(file) as im:
                 if getattr(im, "is_animated", False):
                     continue
                 encoded = BytesIO()
-                im.save(encoded, "WEBP", quality=88, method=4)
+                im.save(encoded, "WEBP", quality=82, method=4)
             data = encoded.getvalue()
             if len(data) < old_size:
                 file.write_bytes(data)
                 tar_payload -= ((old_size + 511)//512 - (len(data) + 511)//512) * 512
-        if tar_payload < 990_000_000:
+        if tar_payload < 975_000_000:
             break
 print(f"Pages: {len(aliases)} duplicate gallery images omitted; {saved:,} image bytes saved; {rewrites} links updated; ~{tar_payload:,} tar bytes")
 if tar_payload + 10240 >= 1_000_000_000:
