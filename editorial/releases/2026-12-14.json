@@ -320,13 +320,6 @@
           "credit": "Atelier Lune / v2com"
         },
         {
-          "id": "gallery-atelier-lune-camping-8",
-          "caption": "Визуализация. Схема сборки.",
-          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121019/preview_7905-1_121019_sc_v2com.jpg",
-          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
-          "credit": "Na Shen / v2com"
-        },
-        {
           "id": "gallery-atelier-lune-camping-9",
           "caption": "Визуализация. Варианты модулей.",
           "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121020/preview_7905-1_121020_sc_v2com.jpg",
@@ -366,7 +359,12 @@
       "imageReview": {
         "sourceImageCount": 14,
         "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
-        "excluded": []
+        "excluded": [
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121019/preview_7905-1_121019_sc_v2com.jpg",
+            "reason": "Высота схемы всего 194 пикселя при минимуме 200."
+          }
+        ]
       }
     },
     {
