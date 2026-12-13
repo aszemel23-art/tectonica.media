@@ -17701,7 +17701,1432 @@
         "credit": "Rikako Nagashima / v2com"
       }
     ],
-    "krasnodar-garden-water": []
+    "krasnodar-garden-water": [],
+    "valckensteyn-balconies": [
+      {
+        "id": "gallery-valckensteyn-balconies-1",
+        "caption": "Дом за кронами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120403/preview_1383-1_120403_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-2",
+        "caption": "Подшивка над балконами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120404/preview_1383-1_120404_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-3",
+        "caption": "Дворовый фасад.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120405/preview_1383-1_120405_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-4",
+        "caption": "Торец со стороны улицы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120406/preview_1383-1_120406_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-5",
+        "caption": "Ветви у ограждения.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120407/preview_1383-1_120407_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-6",
+        "caption": "Стык двух объёмов.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120413/preview_1383-1_120413_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-7",
+        "caption": "Длинное крыло.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120409/preview_1383-1_120409_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-8",
+        "caption": "Наружная лестница.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120410/preview_1383-1_120410_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-9",
+        "caption": "Вид поверх деревьев.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120411/preview_1383-1_120411_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      },
+      {
+        "id": "gallery-valckensteyn-balconies-10",
+        "caption": "Выход из квартиры.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120415/preview_1383-1_120415_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+        "credit": "Sebastian van Damme / v2com"
+      }
+    ],
+    "triptyque-eglise-paris": [
+      {
+        "id": "gallery-triptyque-eglise-paris-1",
+        "caption": "Балконы верхних этажей.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122001/preview_2001-7_122001_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-2",
+        "caption": "Фасад со стороны газона.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121987/preview_2001-7_121987_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-3",
+        "caption": "Линия улицы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121992/preview_2001-7_121992_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-4",
+        "caption": "Окна над входом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121989/preview_2001-7_121989_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-5",
+        "caption": "Деревья у стены.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121991/preview_2001-7_121991_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-6",
+        "caption": "Угловая лоджия.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121993/preview_2001-7_121993_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-7",
+        "caption": "Тени от плит.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121994/preview_2001-7_121994_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-8",
+        "caption": "Окна первого этажа.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121995/preview_2001-7_121995_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-9",
+        "caption": "Внутренний угол.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122000/preview_2001-7_122000_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-10",
+        "caption": "Дом в просвете деревьев.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121997/preview_2001-7_121997_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-11",
+        "caption": "Вход с улицы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121998/preview_2001-7_121998_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-12",
+        "caption": "Соседние корпуса.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121999/preview_2001-7_121999_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-13",
+        "caption": "Утопленное окно.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121996/preview_2001-7_121996_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      },
+      {
+        "id": "gallery-triptyque-eglise-paris-14",
+        "caption": "Откос и перила.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121988/preview_2001-7_121988_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+        "credit": "Pierre-Romain Guedj / v2com"
+      }
+    ],
+    "riymar-terrace-jswd": [
+      {
+        "id": "gallery-riymar-terrace-jswd-1",
+        "caption": "Визуализация. Башни в городе.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123232/preview_6515-6_123232_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6515-06/new-riymar-towers",
+        "credit": "JSWD / PlayTime / v2com"
+      },
+      {
+        "id": "gallery-riymar-terrace-jswd-2",
+        "caption": "Визуализация. Под выступом перекрытия.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123233/preview_6515-6_123233_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6515-06/new-riymar-towers",
+        "credit": "JSWD / PlayTime / v2com"
+      },
+      {
+        "id": "gallery-riymar-terrace-jswd-3",
+        "caption": "Визуализация. Ступенчатый край здания.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123231/preview_6515-6_123231_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6515-06/new-riymar-towers",
+        "credit": "JSWD / PlayTime / v2com"
+      }
+    ],
+    "atelier-lune-camping": [
+      {
+        "id": "gallery-atelier-lune-camping-1",
+        "caption": "Визуализация. На поляне.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121011/preview_7905-1_121011_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Na Shen / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-2",
+        "caption": "Визуализация. Раскрытая секция.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121013/preview_7905-1_121013_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Na Shen / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-3",
+        "caption": "Визуализация. Освещённый торец.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121014/preview_7905-1_121014_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-4",
+        "caption": "Визуализация. Проём у дивана.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121015/preview_7905-1_121015_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-5",
+        "caption": "Визуализация. Под коньком.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121016/preview_7905-1_121016_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-6",
+        "caption": "Визуализация. Свободный проход.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121017/preview_7905-1_121017_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-7",
+        "caption": "Визуализация. Спальное место.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121018/preview_7905-1_121018_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-9",
+        "caption": "Визуализация. Варианты модулей.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121020/preview_7905-1_121020_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Na Shen / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-10",
+        "caption": "Визуализация. Последовательность раскрытия.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121021/preview_7905-1_121021_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Na Shen / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-11",
+        "caption": "Визуализация. Устройство секций.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121022/preview_7905-1_121022_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Na Shen / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-12",
+        "caption": "Визуализация. Планы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121023/preview_7905-1_121023_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      },
+      {
+        "id": "gallery-atelier-lune-camping-13",
+        "caption": "Визуализация. Разрез.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121024/preview_7905-1_121024_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+        "credit": "Atelier Lune / v2com"
+      }
+    ],
+    "destilat-peaches-vienna": [
+      {
+        "id": "gallery-destilat-peaches-vienna-1",
+        "caption": "Лестница у окна.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119917/preview_5356-8_119917_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-2",
+        "caption": "Входной зал.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119921/preview_5356-8_119921_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-3",
+        "caption": "Вид вдоль стойки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119924/preview_5356-8_119924_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-4",
+        "caption": "Скругление у ступеней.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119918/preview_5356-8_119918_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-5",
+        "caption": "Три ниши.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119919/preview_5356-8_119919_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-6",
+        "caption": "Кресло у витрины.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119922/preview_5356-8_119922_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-7",
+        "caption": "Зеркало над тумбой.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119923/preview_5356-8_119923_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-8",
+        "caption": "Верхний уровень.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119925/preview_5356-8_119925_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-9",
+        "caption": "Кресло за аркой.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119926/preview_5356-8_119926_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-10",
+        "caption": "Свет в проёме.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119938/preview_5356-8_119938_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-11",
+        "caption": "Подвес над чашей.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119920/preview_5356-8_119920_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      },
+      {
+        "id": "gallery-destilat-peaches-vienna-12",
+        "caption": "Подсветка перегородки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119936/preview_5356-8_119936_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+        "credit": "Monika Nguyen / v2com"
+      }
+    ],
+    "escondido-marbella-roof": [
+      {
+        "id": "gallery-escondido-marbella-roof-1",
+        "caption": "Клетчатый борт бассейна.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120765/preview_3724-19_120765_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-2",
+        "caption": "Терраса у стойки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120767/preview_3724-19_120767_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-3",
+        "caption": "Полосатые зонты.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120768/preview_3724-19_120768_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-4",
+        "caption": "Жёлтые кресла.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120769/preview_3724-19_120769_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-5",
+        "caption": "Диван под тентом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120770/preview_3724-19_120770_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-6",
+        "caption": "У бара на закате.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120771/preview_3724-19_120771_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-7",
+        "caption": "Ряды столиков.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120772/preview_3724-19_120772_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-8",
+        "caption": "Круглые столы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120773/preview_3724-19_120773_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-9",
+        "caption": "Вид в сторону моря.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120774/preview_3724-19_120774_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      },
+      {
+        "id": "gallery-escondido-marbella-roof-10",
+        "caption": "Плетёные спинки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120775/preview_3724-19_120775_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+        "credit": "Veerle Evens / v2com"
+      }
+    ],
+    "henn-bestsecret-munich": [
+      {
+        "id": "gallery-henn-bestsecret-munich-1",
+        "caption": "Проход вдоль дивана.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119022/preview_2360-2_119022_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-2",
+        "caption": "Угловое окно.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120440/preview_2360-2_120440_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-3",
+        "caption": "Экран в зоне встреч.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119023/preview_2360-2_119023_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-4",
+        "caption": "Стык поверхностей.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119024/preview_2360-2_119024_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-5",
+        "caption": "Линейный рисунок.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119025/preview_2360-2_119025_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-6",
+        "caption": "Стол у металлической стены.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119026/preview_2360-2_119026_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-7",
+        "caption": "Подвесы над столом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119027/preview_2360-2_119027_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-8",
+        "caption": "Опора столешницы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119028/preview_2360-2_119028_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-9",
+        "caption": "Общая кухня.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119029/preview_2360-2_119029_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-10",
+        "caption": "Кресла в глубине зала.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119030/preview_2360-2_119030_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-11",
+        "caption": "Переговорная за стеклом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119031/preview_2360-2_119031_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-12",
+        "caption": "Поворот коридора.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119032/preview_2360-2_119032_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      },
+      {
+        "id": "gallery-henn-bestsecret-munich-13",
+        "caption": "Вход в офис.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119033/preview_2360-2_119033_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+        "credit": "Mark Seelen | Seelen+ / v2com"
+      }
+    ],
+    "tapscott-arc-houston": [
+      {
+        "id": "gallery-tapscott-arc-houston-1",
+        "caption": "Изгиб берега.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117105/preview_7810-2_117105_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-2",
+        "caption": "Торец настила.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117106/preview_7810-2_117106_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-3",
+        "caption": "Туман на закате.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117100/preview_7810-2_117100_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Nicki Evans / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-4",
+        "caption": "Велосипедист у воды.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117109/preview_7810-2_117109_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Nicki Evans / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-5",
+        "caption": "Ночное отражение.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117103/preview_7810-2_117103_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Nicki Evans / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-6",
+        "caption": "Кольцо в сумерках.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117101/preview_7810-2_117101_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Nicki Evans / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-7",
+        "caption": "Пешеходная дорожка.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117102/preview_7810-2_117102_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Nicki Evans / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-8",
+        "caption": "Вид с газона.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117104/preview_7810-2_117104_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-9",
+        "caption": "У края настила.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117107/preview_7810-2_117107_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-10",
+        "caption": "Подсветка водосброса.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117108/preview_7810-2_117108_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-11",
+        "caption": "Джеймс Тапскотт.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117110/preview_7810-2_117110_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Nicki Evans / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-12",
+        "caption": "Два берега ночью.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117111/preview_7810-2_117111_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      },
+      {
+        "id": "gallery-tapscott-arc-houston-13",
+        "caption": "Вид на площадку сверху.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117113/preview_7810-2_117113_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+        "credit": "Studio JT / v2com"
+      }
+    ],
+    "laval-fourth-wall": [
+      {
+        "id": "gallery-laval-fourth-wall-1",
+        "caption": "Поворот у ступеней.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105311/preview_3303-2_105311_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-2",
+        "caption": "Ширмы перед фасадом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105315/preview_3303-2_105315_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-3",
+        "caption": "Места внутри изгиба.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105945/preview_3303-2_105945_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-4",
+        "caption": "Проход между стенками.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105316/preview_3303-2_105316_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-5",
+        "caption": "Верхняя кромка.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105320/preview_3303-2_105320_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-6",
+        "caption": "Вид из сада.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105318/preview_3303-2_105318_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-7",
+        "caption": "Скамья у сетки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110538/preview_3303-2_110538_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-8",
+        "caption": "Опора на мощении.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105303/preview_3303-2_105303_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-9",
+        "caption": "Сквозь экран.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105946/preview_3303-2_105946_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-10",
+        "caption": "Дуга в плане.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110540/preview_3303-2_110540_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-11",
+        "caption": "Сиденье у стены.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105307/preview_3303-2_105307_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-12",
+        "caption": "Внешняя сторона.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110539/preview_3303-2_110539_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-13",
+        "caption": "Тень дерева.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110537/preview_3303-2_110537_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-14",
+        "caption": "Площадь у здания.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105314/preview_3303-2_105314_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-15",
+        "caption": "Разрыв в ограде.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110536/preview_3303-2_110536_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "Raphaël Thibodeau / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-16",
+        "caption": "Схема размещения.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110492/preview_3303-2_110492_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "NÓS Architects / v2com"
+      },
+      {
+        "id": "gallery-laval-fourth-wall-17",
+        "caption": "Узел крепления.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110493/preview_3303-2_110493_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+        "credit": "NÓS Architects / v2com"
+      }
+    ],
+    "zaryadye-bridge-pause": [],
+    "arch-type-buffalo-salon": [
+      {
+        "id": "gallery-arch-type-buffalo-salon-1",
+        "caption": "Деревья в зеркале.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120996/preview_7549-3_120996_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-2",
+        "caption": "Круг над фермами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120997/preview_7549-3_120997_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-3",
+        "caption": "Край подвесного потолка.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120998/preview_7549-3_120998_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-4",
+        "caption": "Места у окон.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120999/preview_7549-3_120999_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-5",
+        "caption": "Свет над креслами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121000/preview_7549-3_121000_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-6",
+        "caption": "Роспись у раковины.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121001/preview_7549-3_121001_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-7",
+        "caption": "Дверь в торце.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121002/preview_7549-3_121002_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-8",
+        "caption": "Вход с улицы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121003/preview_7549-3_121003_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-9",
+        "caption": "Зеркала между окнами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121004/preview_7549-3_121004_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-10",
+        "caption": "Фасад вечером.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121005/preview_7549-3_121005_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Andrea Wenglowskyj / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-11",
+        "caption": "Склад до ремонта.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121006/preview_7549-3_121006_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Seth Amman / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-12",
+        "caption": "Пустой зал.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121007/preview_7549-3_121007_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Seth Amman / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-13",
+        "caption": "Каркас потолка.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121008/preview_7549-3_121008_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Seth Amman / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-14",
+        "caption": "Сборка кольца.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121009/preview_7549-3_121009_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Seth Amman / v2com"
+      },
+      {
+        "id": "gallery-arch-type-buffalo-salon-15",
+        "caption": "Фермы до отделки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121010/preview_7549-3_121010_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+        "credit": "Seth Amman / v2com"
+      }
+    ],
+    "dallas-shared-ground": [
+      {
+        "id": "gallery-dallas-shared-ground-1",
+        "caption": "Визуализация. Дорожки между террасами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119991/preview_7372-2_119991_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-2",
+        "caption": "Визуализация. Планировка сверху.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119992/preview_7372-2_119992_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-3",
+        "caption": "Визуализация. Дома у перепада высот.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119993/preview_7372-2_119993_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-4",
+        "caption": "Визуализация. Линия кровель.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119995/preview_7372-2_119995_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-5",
+        "caption": "Визуализация. Террасы на закате.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119996/preview_7372-2_119996_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-6",
+        "caption": "Визуализация. Дерево под проёмом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119997/preview_7372-2_119997_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-7",
+        "caption": "Визуализация. Бассейн у края.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119998/preview_7372-2_119998_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-8",
+        "caption": "Визуализация. Вид через воду.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119999/preview_7372-2_119999_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-9",
+        "caption": "Визуализация. Опора навеса.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120000/preview_7372-2_120000_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      },
+      {
+        "id": "gallery-dallas-shared-ground-10",
+        "caption": "Визуализация. Свет в интерьере.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120001/preview_7372-2_120001_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+        "credit": "KONSTANTINOS TSILIVIS / v2com"
+      }
+    ],
+    "perkins-will-timber-grid": [
+      {
+        "id": "gallery-perkins-will-timber-grid-1",
+        "caption": "Визуализация. Двор и балконы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120616/preview_2995-1_120616_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+        "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com"
+      },
+      {
+        "id": "gallery-perkins-will-timber-grid-2",
+        "caption": "Визуализация. Общая комната.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120619/preview_2995-1_120619_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+        "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com"
+      },
+      {
+        "id": "gallery-perkins-will-timber-grid-3",
+        "caption": "Визуализация. Рабочий стол у окна.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120620/preview_2995-1_120620_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+        "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com"
+      },
+      {
+        "id": "gallery-perkins-will-timber-grid-4",
+        "caption": "Визуализация. Балкон над двором.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120621/preview_2995-1_120621_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+        "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com"
+      },
+      {
+        "id": "gallery-perkins-will-timber-grid-5",
+        "caption": "Визуализация. Сборка каркаса.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120622/preview_2995-1_120622_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+        "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com"
+      },
+      {
+        "id": "gallery-perkins-will-timber-grid-6",
+        "caption": "Визуализация. Нижние этажи.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120617/preview_2995-1_120617_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+        "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com"
+      }
+    ],
+    "tevar-love-of-light": [
+      {
+        "id": "gallery-tevar-love-of-light-1",
+        "caption": "Подвесы над столами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116327/preview_7804-1_116327_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-2",
+        "caption": "Световые ярусы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116328/preview_7804-1_116328_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-3",
+        "caption": "Столики в углу.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116320/preview_7804-1_116320_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-4",
+        "caption": "Профиль стены.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116321/preview_7804-1_116321_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-5",
+        "caption": "Длинная стойка.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116323/preview_7804-1_116323_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-6",
+        "caption": "Рельеф крупно.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116322/preview_7804-1_116322_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-7",
+        "caption": "Выступление в зале.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116325/preview_7804-1_116325_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-8",
+        "caption": "Вход вечером.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116324/preview_7804-1_116324_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      },
+      {
+        "id": "gallery-tevar-love-of-light-9",
+        "caption": "Фасад с улицы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116326/preview_7804-1_116326_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+        "credit": "Vivek Eadara / v2com"
+      }
+    ],
+    "moooi-maison-territo": [
+      {
+        "id": "gallery-moooi-maison-territo-1",
+        "caption": "Световая дуга над баром.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121837/preview_7656-2_121837_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7656-02/maison-territo-brings-the-world-of-moooi-to-canada",
+        "credit": "Moooi / v2com"
+      },
+      {
+        "id": "gallery-moooi-maison-territo-2",
+        "caption": "Витрины Maison Territo.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121852/preview_7656-2_121852_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7656-02/maison-territo-brings-the-world-of-moooi-to-canada",
+        "credit": "Phil Bernard / v2com"
+      }
+    ],
+    "delos-giobagnara-game": [
+      {
+        "id": "gallery-delos-giobagnara-game-1",
+        "caption": "Отсек с кубиками.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105887/preview_1144-6_105887_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-2",
+        "caption": "Выемка в торце.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105888/preview_1144-6_105888_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-3",
+        "caption": "Рисунок поля.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105889/preview_1144-6_105889_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-4",
+        "caption": "Открытый ящик.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105890/preview_1144-6_105890_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-5",
+        "caption": "Игры в разных отделках.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105891/preview_1144-6_105891_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-6",
+        "caption": "Фишки крупно.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105892/preview_1144-6_105892_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-7",
+        "caption": "Синий кант.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105893/preview_1144-6_105893_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-8",
+        "caption": "Ящик в синем основании.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105894/preview_1144-6_105894_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-9",
+        "caption": "Коричневая отделка.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105895/preview_1144-6_105895_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-10",
+        "caption": "Ложемент для шашек.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105896/preview_1144-6_105896_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-11",
+        "caption": "Нарды сверху.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105897/preview_1144-6_105897_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      },
+      {
+        "id": "gallery-delos-giobagnara-game-12",
+        "caption": "Набор настольных игр.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105898/preview_1144-6_105898_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+        "credit": "Giobagnara / v2com"
+      }
+    ],
+    "plissade-luis-marie": [
+      {
+        "id": "gallery-plissade-luis-marie-1",
+        "caption": "Переход к красному.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114296/preview_7833-1_114296_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-2",
+        "caption": "Вид с торца.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114295/preview_7833-1_114295_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-3",
+        "caption": "Ширма в комнате.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114291/preview_7833-1_114291_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-4",
+        "caption": "Верхний край.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114299/preview_7833-1_114299_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-5",
+        "caption": "Складки на паркете.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114300/preview_7833-1_114300_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-6",
+        "caption": "Цветные полосы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114297/preview_7833-1_114297_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-7",
+        "caption": "Красная секция.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114290/preview_7833-1_114290_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-8",
+        "caption": "Стык оттенков.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114292/preview_7833-1_114292_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-9",
+        "caption": "Сложенное полотно.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114293/preview_7833-1_114293_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-10",
+        "caption": "За спинкой дивана.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114286/preview_7833-1_114286_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-11",
+        "caption": "Зелёная секция.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114298/preview_7833-1_114298_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-12",
+        "caption": "Фактура у подушки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114289/preview_7833-1_114289_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-13",
+        "caption": "Угол гостиной.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114288/preview_7833-1_114288_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      },
+      {
+        "id": "gallery-plissade-luis-marie-14",
+        "caption": "Край у кресла.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114287/preview_7833-1_114287_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+        "credit": "Luis Marie / v2com"
+      }
+    ],
+    "garaga-natural-oak-hd": [
+      {
+        "id": "gallery-garaga-natural-oak-hd-1",
+        "caption": "Светлое полотно под тёмным этажом.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123096/preview_7529-2_123096_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7529-02/garaga-brings-the-look-of-natural-white-oak-to-steel-garage-doors-with-new-natural-oak-hd-wood-tone",
+        "credit": "Garaga / v2com"
+      },
+      {
+        "id": "gallery-garaga-natural-oak-hd-2",
+        "caption": "Парные ворота с узкими вставками.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123098/preview_7529-2_123098_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7529-02/garaga-brings-the-look-of-natural-white-oak-to-steel-garage-doors-with-new-natural-oak-hd-wood-tone",
+        "credit": "Garaga / v2com"
+      }
+    ],
+    "imagining-future-copenhagen": [
+      {
+        "id": "gallery-imagining-future-copenhagen-1",
+        "caption": "Посетители у стендов.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115449/preview_7680-2_115449_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-2",
+        "caption": "Подвесные формы.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115450/preview_7680-2_115450_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-3",
+        "caption": "Экран за шторой.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115451/preview_7680-2_115451_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-4",
+        "caption": "Высокий стенд.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115452/preview_7680-2_115452_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-5",
+        "caption": "Обсуждение макета.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115461/preview_7680-2_115461_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-6",
+        "caption": "Столы у окна.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115453/preview_7680-2_115453_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-7",
+        "caption": "Общий зал.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115454/preview_7680-2_115454_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-8",
+        "caption": "Проход между столами.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115455/preview_7680-2_115455_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-9",
+        "caption": "Отдельный экспонат.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115456/preview_7680-2_115456_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-10",
+        "caption": "Макет на подставке.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115457/preview_7680-2_115457_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-11",
+        "caption": "Поверхность стенда.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115460/preview_7680-2_115460_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-12",
+        "caption": "Вид из прохода.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115458/preview_7680-2_115458_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-13",
+        "caption": "Образцы на столах.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115459/preview_7680-2_115459_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Karina Tengberg / v2com"
+      },
+      {
+        "id": "gallery-imagining-future-copenhagen-14",
+        "caption": "Афиша выставки.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115551/preview_7680-2_115551_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+        "credit": "Royal Danish Academy – Architecture, Design and Conservation / v2com"
+      }
+    ],
+    "terry-aidoo-kabila": [
+      {
+        "id": "gallery-terry-aidoo-kabila-1",
+        "caption": "Стол и табурет.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118629/preview_7890-1_118629_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-2",
+        "caption": "Игровое поле.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118630/preview_7890-1_118630_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-3",
+        "caption": "Изгиб сиденья.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118631/preview_7890-1_118631_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-4",
+        "caption": "Чашка у углубления.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118632/preview_7890-1_118632_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-5",
+        "caption": "Опора стола.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118633/preview_7890-1_118633_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-6",
+        "caption": "Табурет сверху.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118634/preview_7890-1_118634_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-7",
+        "caption": "Скруглённый торец.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118635/preview_7890-1_118635_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-8",
+        "caption": "Игровые шарики.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118636/preview_7890-1_118636_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-9",
+        "caption": "Стол у стены.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118637/preview_7890-1_118637_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      },
+      {
+        "id": "gallery-terry-aidoo-kabila-10",
+        "caption": "Рисунок древесины.",
+        "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118638/preview_7890-1_118638_sc_v2com.jpg",
+        "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+        "credit": "Matteo Ercole / v2com"
+      }
+    ]
   },
   "covers": [
     {
@@ -22937,6 +24362,111 @@
     "krasnodar-garden-water": {
       "sourceImageCount": 1,
       "rightsSource": "https://commons.wikimedia.org/wiki/File:2024-06-07._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B4%D0%B0%D1%80._%D0%9F%D0%B0%D1%80%D0%BA_%D0%93%D0%B0%D0%BB%D0%B8%D1%86%D0%BA%D0%BE%D0%B3%D0%BE._%D0%9F%D0%B0%D0%BD%D0%BE%D1%80%D0%B0%D0%BC%D0%B0_%D0%AF%D0%BF%D0%BE%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D1%81%D0%B0%D0%B4%D0%B0.jpg",
+      "excluded": []
+    },
+    "valckensteyn-balconies": {
+      "sourceImageCount": 11,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+      "excluded": []
+    },
+    "triptyque-eglise-paris": {
+      "sourceImageCount": 15,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+      "excluded": []
+    },
+    "riymar-terrace-jswd": {
+      "sourceImageCount": 4,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6515-06/new-riymar-towers",
+      "excluded": []
+    },
+    "atelier-lune-camping": {
+      "sourceImageCount": 14,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+      "excluded": [
+        {
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121019/preview_7905-1_121019_sc_v2com.jpg",
+          "reason": "Высота схемы всего 194 пикселя при минимуме 200."
+        }
+      ]
+    },
+    "destilat-peaches-vienna": {
+      "sourceImageCount": 13,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+      "excluded": []
+    },
+    "escondido-marbella-roof": {
+      "sourceImageCount": 11,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+      "excluded": []
+    },
+    "henn-bestsecret-munich": {
+      "sourceImageCount": 14,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+      "excluded": []
+    },
+    "tapscott-arc-houston": {
+      "sourceImageCount": 14,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+      "excluded": []
+    },
+    "laval-fourth-wall": {
+      "sourceImageCount": 18,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+      "excluded": []
+    },
+    "zaryadye-bridge-pause": {
+      "sourceImageCount": 1,
+      "rightsSource": "https://commons.wikimedia.org/wiki/File:Moscow._Floating_bridge_in_Zaryadye_Park.jpg",
+      "excluded": []
+    },
+    "arch-type-buffalo-salon": {
+      "sourceImageCount": 16,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+      "excluded": []
+    },
+    "dallas-shared-ground": {
+      "sourceImageCount": 11,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+      "excluded": []
+    },
+    "perkins-will-timber-grid": {
+      "sourceImageCount": 7,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+      "excluded": []
+    },
+    "tevar-love-of-light": {
+      "sourceImageCount": 10,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+      "excluded": []
+    },
+    "moooi-maison-territo": {
+      "sourceImageCount": 3,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7656-02/maison-territo-brings-the-world-of-moooi-to-canada",
+      "excluded": []
+    },
+    "delos-giobagnara-game": {
+      "sourceImageCount": 13,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+      "excluded": []
+    },
+    "plissade-luis-marie": {
+      "sourceImageCount": 15,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+      "excluded": []
+    },
+    "garaga-natural-oak-hd": {
+      "sourceImageCount": 3,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7529-02/garaga-brings-the-look-of-natural-white-oak-to-steel-garage-doors-with-new-natural-oak-hd-wood-tone",
+      "excluded": []
+    },
+    "imagining-future-copenhagen": {
+      "sourceImageCount": 15,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+      "excluded": []
+    },
+    "terry-aidoo-kabila": {
+      "sourceImageCount": 11,
+      "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
       "excluded": []
     }
   }

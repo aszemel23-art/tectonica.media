@@ -4787,5 +4787,165 @@
     "credit": "Andrew Butko · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
     "width": 9518,
     "height": 4918
+  },
+  "valckensteyn-balconies": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120402/preview_1383-1_120402_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120402/preview_1383-1_120402_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1383-01/valckensteyn",
+    "credit": "Koen Meershoek / v2com",
+    "width": 800,
+    "height": 599
+  },
+  "triptyque-eglise-paris": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121990/preview_2001-7_121990_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121990/preview_2001-7_121990_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2001-07/rue-de-l-eglise",
+    "credit": "Pierre-Romain Guedj / v2com",
+    "width": 800,
+    "height": 1001
+  },
+  "riymar-terrace-jswd": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123230/preview_6515-6_123230_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123230/preview_6515-6_123230_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6515-06/new-riymar-towers",
+    "credit": "JSWD / PlayTime / v2com",
+    "width": 800,
+    "height": 1000
+  },
+  "atelier-lune-camping": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121012/preview_7905-1_121012_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121012/preview_7905-1_121012_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7905-01/camping-house-sustainable-future-of-micro-housing",
+    "credit": "Na Shen / v2com",
+    "width": 800,
+    "height": 993
+  },
+  "destilat-peaches-vienna": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119916/preview_5356-8_119916_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119916/preview_5356-8_119916_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/5356-08/peaches_beauty-salon-6e0c616d-2f30-4769-8904-9cede9bc90f0",
+    "credit": "Monika Nguyen / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "escondido-marbella-roof": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120766/preview_3724-19_120766_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120766/preview_3724-19_120766_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3724-19/escondido-rooftop-bar",
+    "credit": "Veerle Evens / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "henn-bestsecret-munich": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119021/preview_2360-2_119021_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119021/preview_2360-2_119021_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2360-02/reduced-timeless-aesthetics-new-bestsecret-design-office",
+    "credit": "Mark Seelen | Seelen+ / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "tapscott-arc-houston": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117112/preview_7810-2_117112_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117112/preview_7810-2_117112_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-02/arc-zero-a-houston-first",
+    "credit": "Studio JT / v2com",
+    "width": 800,
+    "height": 568
+  },
+  "laval-fourth-wall": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105309/preview_3303-2_105309_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/105309/preview_3303-2_105309_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3303-02/the-fourth-wall",
+    "credit": "Raphaël Thibodeau / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "zaryadye-bridge-pause": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Moscow._Floating_bridge_in_Zaryadye_Park.jpg",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Moscow._Floating_bridge_in_Zaryadye_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moscow._Floating_bridge_in_Zaryadye_Park.jpg",
+    "credit": "Bestalex · CC0 1.0 · https://creativecommons.org/publicdomain/zero/1.0/ · уменьшено, WebP",
+    "width": 2735,
+    "height": 2051
+  },
+  "arch-type-buffalo-salon": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120995/preview_7549-3_120995_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120995/preview_7549-3_120995_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7549-03/arch-type-shapes-a-buffalo-salon-with-curves-daylight-and-an-eight-foot-oculus",
+    "credit": "Andrea Wenglowskyj / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "dallas-shared-ground": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119990/preview_7372-2_119990_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119990/preview_7372-2_119990_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7372-02/aristides-dallas-architects-receives-the-2026-architizer-a-award-for-shared-ground-a-contemporary-interpretation-of-the-greek-village",
+    "credit": "KONSTANTINOS TSILIVIS / v2com",
+    "width": 800,
+    "height": 518
+  },
+  "perkins-will-timber-grid": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120618/preview_2995-1_120618_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120618/preview_2995-1_120618_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2995-01/new-study-from-perkins-will-offers-mass-timber-solution-to-canada-s-housing-crisis",
+    "credit": "Aesthetica Studio courtesy of Perkins&Will / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "tevar-love-of-light": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116319/preview_7804-1_116319_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116319/preview_7804-1_116319_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7804-01/lighting-design-by-love-of-light-shapes-the-interiors-of-tevar-restaurant-in-hyderabad",
+    "credit": "Vivek Eadara / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "moooi-maison-territo": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121836/preview_7656-2_121836_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121836/preview_7656-2_121836_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7656-02/maison-territo-brings-the-world-of-moooi-to-canada",
+    "credit": "Moooi / v2com",
+    "width": 800,
+    "height": 978
+  },
+  "delos-giobagnara-game": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105886/preview_1144-6_105886_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/105886/preview_1144-6_105886_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1144-06/game-night-elevated-giobagnara-s-luxe-spin-on-classic-pastimes",
+    "credit": "Giobagnara / v2com",
+    "width": 800,
+    "height": 536
+  },
+  "plissade-luis-marie": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114294/preview_7833-1_114294_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/114294/preview_7833-1_114294_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7833-01/plissade-wins-dezeen-awards-2025-textile-design-of-the-year",
+    "credit": "Luis Marie / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "garaga-natural-oak-hd": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123097/preview_7529-2_123097_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123097/preview_7529-2_123097_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7529-02/garaga-brings-the-look-of-natural-white-oak-to-steel-garage-doors-with-new-natural-oak-hd-wood-tone",
+    "credit": "Garaga / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "imagining-future-copenhagen": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115448/preview_7680-2_115448_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/115448/preview_7680-2_115448_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7680-02/imagining-the-future-through-architecture-and-design",
+    "credit": "Karina Tengberg / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "terry-aidoo-kabila": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118628/preview_7890-1_118628_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118628/preview_7890-1_118628_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7890-01/kabila-collection",
+    "credit": "Matteo Ercole / v2com",
+    "width": 800,
+    "height": 1000
   }
 }
