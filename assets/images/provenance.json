@@ -4947,5 +4947,165 @@
     "credit": "Matteo Ercole / v2com",
     "width": 800,
     "height": 1000
+  },
+  "pine-island-cottage-tempo": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119864/preview_6883-1_119864_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119864/preview_6883-1_119864_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/6883-01/pine-island-cottage",
+    "credit": "Alex Lesage / v2com",
+    "width": 800,
+    "height": 506
+  },
+  "magnetawan-dogtrot": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118126/preview_2682-3_118126_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118126/preview_2682-3_118126_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2682-03/dogtrot-magnetawan",
+    "credit": "Scott Norsworthy / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "split-mass-banten": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121433/preview_6235-1_121433_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121433/preview_6235-1_121433_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6235-01/split-mass-residence",
+    "credit": "Mario Wibowo / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "sirivik-inukjuak": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122726/preview_612-30_122726_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122726/preview_612-30_122726_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-30/the-sirivik-greenhouse-and-community-kitchen-in-inukjuak-a-major-step-forward-for-food-security-in-nunavik",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "piacenza-babette": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121750/preview_4232-35_121750_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121750/preview_4232-35_121750_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/4232-35/a-contemporary-family-apartment-inside-a-19th-century-italian-palazzo-in-italy",
+    "credit": "Vito Corvasce / v2com",
+    "width": 800,
+    "height": 1156
+  },
+  "didea-palermo-underground": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122966/preview_4232-36_122966_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122966/preview_4232-36_122966_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/4232-36/palermo-underground",
+    "credit": "Paolo Riolzi / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "ceragres-montreal-studio": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122681/preview_846-30_122681_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122681/preview_846-30_122681_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/846-30/ceragres-studio-from-project-to-material",
+    "credit": "Ulysse Lemerise / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "mallorquin-walk": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118561/preview_7893-1_118561_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118561/preview_7893-1_118561_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/7893-01/cienaga-de-mallorquin-ecopark",
+    "credit": "Alejandro Arango / v2com",
+    "width": 800,
+    "height": 599
+  },
+  "allan-gardens-portico": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117407/preview_1069-5_117407_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117407/preview_1069-5_117407_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/1069-05/allan-gardens-palm-house-restoration-honoured-with-lieutenant-governor-s-award-as-momentum-builds-for-conservatory-expansion",
+    "credit": "Adrien Williams / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "jacksonville-cappella": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118038/preview_5595-12_118038_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118038/preview_5595-12_118038_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5595-12/the-urban-conga-unveils-a-cappella-a-new-public-art-installation-celebrating-jacksonville-s-enduring-musical-legacy",
+    "credit": "Photo by Christopher Brickman / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "roni-karsh-wa-ma": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119980/preview_7921-1_119980_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119980/preview_7921-1_119980_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7921-01/wa-ma-architectural-wooden-cube-facade",
+    "credit": "Dor Kadmi / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "guelph-honey-bee": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119352/preview_3405-5_119352_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119352/preview_3405-5_119352_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/3405-05/university-of-guelph-honey-bee-research-centre",
+    "credit": "Riley Snelling / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "losbates-school-courts": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122246/preview_1914-7_122246_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122246/preview_1914-7_122246_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/1914-07/losbates-school",
+    "credit": "Alex Shoots Buildings / v2com",
+    "width": 800,
+    "height": 536
+  },
+  "pulsatil-corinthian": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122689/preview_1144-16_122689_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122689/preview_1144-16_122689_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1144-16/pulsatil-shapes-the-experience-of-light-at-sea-aboard-the-orient-express-corinthian",
+    "credit": "Frontline Studios / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "oruha-nakazawa": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121615/preview_7950-1_121615_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121615/preview_7950-1_121615_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7950-01/from-a-shared-workshop-to-a-museum-collection-oruha-the-sculptural-chair-honored-with-10-international-design-awards-begins-its-limited-release",
+    "credit": "Photographer Mitsuaki Takahashi, 2025 / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "savatli-love-aluminium": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121728/preview_7948-1_121728_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121728/preview_7948-1_121728_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7948-01/love-collection",
+    "credit": "Sinan Çırak / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "tafisa-iconiq": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117617/preview_7864-1_117617_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117617/preview_7864-1_117617_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7864-01/tafisa-launches-iconiq-an-emblematic-new-collection-inspired-by-oak",
+    "credit": "Tafisa / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "stuv-pellet-insert": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121497/preview_7801-1_121497_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121497/preview_7801-1_121497_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7801-01/sp20-in-the-first-pellet-insert-by-stuv",
+    "credit": "Stûv SA / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "takemura-montpellier-mesh": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121136/preview_7936-1_121136_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121136/preview_7936-1_121136_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7936-01/japanese-architect-yurika-takemura-wins-grand-prix-special-20th-anniversary-jury-prize-at-festival-des-architectures-vives-2026",
+    "credit": "photoarchitecture / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "gostiny-dvor-december-2026": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File%3A%D0%93%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D1%8B%D0%B9_%D0%B4%D0%B2%D0%BE%D1%80%2C_%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0.jpg",
+    "credit": "Елена Нечипоренко · Wikimedia Commons · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 6309,
+    "height": 4553
   }
 }
