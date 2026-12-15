@@ -1,0 +1,94 @@
+{
+  "gallery-peterhof-cascade-turn-1": {
+    "id": "gallery-peterhof-cascade-turn-1",
+    "caption": "Боковая лестница у дворца.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/91/0118Ga1._Peterhof._Grand_Cascade_in_Lower_Park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:0118Ga1._Peterhof._Grand_Cascade_in_Lower_Park.jpg",
+    "credit": "Александровы АГ · Wikimedia Commons · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 2249,
+    "height": 1667,
+    "sizes": {
+      "640": [
+        640,
+        474
+      ],
+      "1080": [
+        1080,
+        801
+      ],
+      "1440": [
+        1440,
+        1067
+      ]
+    }
+  },
+  "gallery-peterhof-cascade-turn-2": {
+    "id": "gallery-peterhof-cascade-turn-2",
+    "caption": "Струи перед ступенями.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Grand_Cascade_of_Peterhof%2C_Rusia%2C_2016_02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Cascade_of_Peterhof,_Rusia,_2016_02.jpg",
+    "credit": "Benjamín Núñez González · Wikimedia Commons · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 4000,
+    "height": 3000,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  },
+  "gallery-peterhof-cascade-turn-3": {
+    "id": "gallery-peterhof-cascade-turn-3",
+    "caption": "Золочёные фигуры вдоль спуска.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Grand_Cascade_of_Peterhof-2489.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grand_Cascade_of_Peterhof-2489.jpg",
+    "credit": "北纬的星空 · Wikimedia Commons · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 4752,
+    "height": 3168,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        1080,
+        720
+      ],
+      "1440": [
+        1440,
+        960
+      ]
+    }
+  },
+  "gallery-peterhof-cascade-turn-4": {
+    "id": "gallery-peterhof-cascade-turn-4",
+    "caption": "Вид на канал осенью.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2611._Peterhof._Samsonovsky_canal.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:2611._Peterhof._Samsonovsky_canal.jpg",
+    "credit": "GAlexandrova · Wikimedia Commons · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 3072,
+    "height": 2304,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        1080,
+        810
+      ],
+      "1440": [
+        1440,
+        1080
+      ]
+    }
+  }
+}
