@@ -78,7 +78,7 @@ if tar_payload + 10240 >= 1_000_000_000:
                 if getattr(im, "is_animated", False):
                     continue
                 encoded = BytesIO()
-                im.save(encoded, "WEBP", quality=82, method=4)
+                im.save(encoded, "WEBP", quality=74 if suffix == "-640.webp" else 82, method=4)
             data = encoded.getvalue()
             if len(data) < old_size:
                 file.write_bytes(data)
