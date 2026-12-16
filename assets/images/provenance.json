@@ -5267,5 +5267,165 @@
     "credit": "Jenn Ellenburg / v2com",
     "width": 800,
     "height": 533
+  },
+  "springs-woods-bedesign": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119565/preview_7043-3_119565_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119565/preview_7043-3_119565_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7043-03/woods-retreat",
+    "credit": "Simon Howell / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "loredo-zooco-pines": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/104376/preview_3766-4_104376_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/104376/preview_3766-4_104376_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3766-04/sea-and-stone-vernacular-architecture-in-a-contemporary-key",
+    "credit": "David Zarzoso / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "anchorage-sweeten-studio": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110211/preview_5301-7_110211_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/110211/preview_5301-7_110211_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5301-07/anchorage-road-artist-studio",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 1198
+  },
+  "fleche-lake-mu": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106859/preview_880-24_106859_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/106859/preview_880-24_106859_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-24/la-fleche-residence",
+    "credit": "Raphaël Thibodeau / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "loui-paris-holzrausch": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/111730/preview_7782-1_111730_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/111730/preview_7782-1_111730_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7782-01/loui-paris",
+    "credit": "Salva López / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "maplewood-salem": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/107866/preview_3213-3_107866_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/107866/preview_3213-3_107866_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/3213-03/maplewood-residence",
+    "credit": "Phil Bernard / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "suite-305-mu": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105645/preview_880-23_105645_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/105645/preview_880-23_105645_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/880-23/suite-305-a-fusion-of-modernity-and-heritage",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "monrepos-vyborg-shore": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Monrepo_nature_park.jpg",
+    "fetch_url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Monrepo_nature_park.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Monrepo_nature_park.jpg",
+    "credit": "Krimarka · Wikimedia Commons · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · уменьшено, WebP",
+    "width": 3350,
+    "height": 2232
+  },
+  "bangkok-benjakitti-water": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/96063/preview_2696-4_96063_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/96063/preview_2696-4_96063_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/2696-04/benjakitti-forest-park-transforming-a-brown-field-into-urban-nature",
+    "credit": "Turenscape&Arsomsilp / v2com",
+    "width": 800,
+    "height": 854
+  },
+  "laval-confluents-paysage": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116848/preview_3310-1_116848_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116848/preview_3310-1_116848_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/3310-01/espace-citoyen-des-confluents-landscape-as-living-infrastructure",
+    "credit": "Vincent Brillant / v2com",
+    "width": 800,
+    "height": 611
+  },
+  "qingshan-scouts-317": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118955/preview_7897-1_118955_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118955/preview_7897-1_118955_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7897-01/qingshan-forest-by-317studio-wins-the-jury-winner-in-the-educational-interiors-category-at-the-14th-annual-architizer-a-awards",
+    "credit": "Yuchen Chao Photography / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "wiedenhofer-bergmeisterwolf": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/108085/preview_2767-1_108085_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/108085/preview_2767-1_108085_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2767-01/into-the-wall-wiedenhofer",
+    "credit": "Gustav Willeit / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "future-simple-loft-sushibox": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/108618/preview_5663-3_108618_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/108618/preview_5663-3_108618_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/5663-03/future-simple-studio-a-female-founded-canadian-firm-wins-best-young-firm-for-the-13th-international-architizer-a-awards",
+    "credit": "Félix Michaud / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "yamagiwa-twilight-glass": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110774/preview_7692-4_110774_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/110774/preview_7692-4_110774_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7692-04/yamagiwa-launches-twilight-a-lighting-collection-inspired-by-the-evening-sky",
+    "credit": "YAMAGIWA / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "alwood-quebec-tables": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106984/preview_7697-1_106984_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/106984/preview_7697-1_106984_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7697-01/la-fabrique-allwood-rethinking-furniture-for-a-sustainable-future",
+    "credit": "Jeanne Castonguay / v2com",
+    "width": 800,
+    "height": 1120
+  },
+  "goodland-group-tub": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106272/preview_6456-4_106272_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/106272/preview_6456-4_106272_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/6456-04/goodland-launches-the-group-wood-burning-hot-tub",
+    "credit": "Tristan Deggan for GOODLAND / v2com",
+    "width": 800,
+    "height": 1201
+  },
+  "oberstdorf-ceramic-pool": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116921/preview_2506-14_116921_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116921/preview_2506-14_116921_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2506-14/an-alpine-sense-of-space-in-ceramic",
+    "credit": "@agrob-buchtal.de / David Matthiessen / v2com",
+    "width": 800,
+    "height": 995
+  },
+  "nightside-ns01-reading": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/101655/preview_7665-1_101655_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/101655/preview_7665-1_101655_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7665-01/nightside-ns01-honored-with-2024-lit-design-award-for-energy-saving-lights",
+    "credit": "OMA Creative / v2com",
+    "width": 800,
+    "height": 640
+  },
+  "venice-flight-shadow": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113513/preview_7815-1_113513_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113513/preview_7815-1_113513_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7815-01/flight-into-shadow",
+    "credit": "Jacopo La Forgia / v2com",
+    "width": 800,
+    "height": 1070
+  },
+  "paquette-soleils-norbert": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118938/preview_7886-1_118938_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118938/preview_7886-1_118938_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7886-01/soleils-in-saint-norbert-how-digital-public-art-helps-pass-on-the-spirit-of-a-quebec-village",
+    "credit": "Catrine_Daoust / v2com",
+    "width": 800,
+    "height": 533
   }
 }
