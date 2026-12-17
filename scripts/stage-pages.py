@@ -20,6 +20,12 @@ tracked = {
 }
 # Preserve prior visible tree, including archive; repository plumbing never ships.
 site = {p for p in tracked if not p.parts[0].startswith(".") or p.parts[0] in {".nojekyll", ".well-known"}}
+# The build already exports public photos to assets/images. Keep the
+# original working copies in Git without duplicating them in Pages.
+site = {p for p in site if p.parts[:2] not in {
+    ("editorial", "media-source"), ("editorial", "media"),
+    ("editorial", "source-images"), ("editorial", "press"),
+}}
 if not {pathlib.PurePosixPath("index.html"), pathlib.PurePosixPath("daily/index.html")} <= site:
     raise SystemExit("Pages input is missing a core page")
 
