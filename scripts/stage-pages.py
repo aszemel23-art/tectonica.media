@@ -73,18 +73,18 @@ for p in output.rglob("*"):
 if tar_payload + 10240 >= 1_000_000_000:
     # Keep every URL, pixel dimension and original in Git. Optimise the
     # intermediate display sizes first, stopping as soon as the package fits.
-    for suffix in ("-1080.webp", "-640.webp", "-1440.webp"):
+    for suffix, quality in (("-1080.webp", 78), ("-640.webp", 72), ("-1440.webp", 78), ("-640.webp", 66), ("-1080.webp", 74), ("-1440.webp", 74)):
         files = sorted((output / "assets/images").glob("*" + suffix),
                        key=lambda file: file.stat().st_size, reverse=True)
         for file in files:
             if tar_payload < 975_000_000:
                 break
             old_size = file.stat().st_size
-            with Image.open(file) as im:
+            with Image.open(root / file.relative_to(output)) as im:
                 if getattr(im, "is_animated", False):
                     continue
                 encoded = BytesIO()
-                im.save(encoded, "WEBP", quality=74 if suffix == "-640.webp" else 82, method=4)
+                im.save(encoded, "WEBP", quality=quality, method=4)
             data = encoded.getvalue()
             if len(data) < old_size:
                 file.write_bytes(data)
