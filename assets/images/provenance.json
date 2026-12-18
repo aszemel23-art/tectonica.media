@@ -5587,5 +5587,165 @@
     "credit": "YAMAGIWA / v2com",
     "width": 800,
     "height": 534
+  },
+  "hossegor-villa-h-chartier": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125721/preview_8006-2_125721_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125721/preview_8006-2_125721_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/8006-02/villa-h-d1cb0eae-9d54-4fd0-b257-188c35c64f18",
+    "credit": "Romain Meffre & Yves Marchand / v2com",
+    "width": 800,
+    "height": 865
+  },
+  "iuva-maestre-medellin": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125722/preview_7992-2_125722_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125722/preview_7992-2_125722_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7992-02/hall-iuva",
+    "credit": "Carlos Vélez / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "sasakishin-nakano-windows": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121069/preview_3153-6_121069_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121069/preview_3153-6_121069_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3153-06/shin-nakano-trapezoidal",
+    "credit": "TAKUMI OTA PHOTOGRAPHY / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "ossington-mass-timber-toronto": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119757/preview_7930-1_119757_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119757/preview_7930-1_119757_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7930-01/1120-ossington-demonstrates-how-prefabricated-mass-timber-can-accelerate-supportive-housing-delivery-in-toronto",
+    "credit": "Riley Snelling / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "boira-envigado-maestre": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125602/preview_7992-1_125602_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125602/preview_7992-1_125602_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/7992-01/villa-boira",
+    "credit": "Carlos Vélez / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "sumba-usher-sandalwood": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125674/preview_8005-1_125674_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125674/preview_8005-1_125674_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/8005-01/sandalwood-riding-racquet-clubhouse-nihi-sumba",
+    "credit": "Joe Kelly / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "studioac-dollhouse-loft": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114978/preview_2744-13_114978_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/114978/preview_2744-13_114978_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2744-13/dollhouse-loft",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "soba-suzhou-skate": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/112732/preview_7643-2_112732_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/112732/preview_7643-2_112732_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7643-02/vibrant-sports-park",
+    "credit": "Holi / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "xisui-bus-345": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113012/preview_7020-4_113012_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113012/preview_7020-4_113012_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7020-04/old-beijing-bus-the-public-children-s-space-with-a-bus-theme-on-the-streets-of-changping",
+    "credit": "Hu Yihao / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "hsc-ahmedabad-udyan": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113666/preview_7793-1_113666_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113666/preview_7793-1_113666_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/7793-01/chakrajeevan-udyan-the-circle-of-life-park",
+    "credit": "Notebook productions Sarthak / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "andblack-dip-roof": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117322/preview_6986-4_117322_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117322/preview_6986-4_117322_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/6986-04/the-dip-pavilion",
+    "credit": "Ishita Sitwala / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "kwk-gambit-gliwice": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120337/preview_2300-1_120337_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120337/preview_2300-1_120337_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2300-01/gambit-office-when-material-becomes-a-showcase",
+    "credit": "Juliusz Sokołowski / v2com",
+    "width": 800,
+    "height": 383
+  },
+  "rap-delft-blue-gates": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/94385/preview_3274-2_94385_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/94385/preview_3274-2_94385_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3274-02/new-delft-blue",
+    "credit": "Riccardo De Vecchi / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "vaida-mood-grid": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113784/preview_7663-1_113784_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113784/preview_7663-1_113784_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7663-01/award-winning-mood-luminaire-lets-users-create-personal-light-art",
+    "credit": "Vaidotas Darulis / v2com",
+    "width": 800,
+    "height": 1199
+  },
+  "meteor-novalink-ceiling": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/112474/preview_7669-1_112474_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/112474/preview_7669-1_112474_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/7669-01/meteor-lighting-s-novalink-receives-2025-lit-lighting-design-award",
+    "credit": "Meteor Lighting / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "ako-dado-berlin": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125812/preview_8015-1_125812_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125812/preview_8015-1_125812_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/8015-01/architecture-in-your-hand",
+    "credit": "Allen Kaufmann Studio / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "clayhaus-caldera-oregon": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117116/preview_5613-1_117116_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117116/preview_5613-1_117116_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/5613-01/introducing-caldera-the-newest-distinctive-tile-collection-from-clayhaus-modern-tile",
+    "credit": "Clayhaus Modern TIle / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "woha-maerich-grow": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109931/preview_7667-1_109931_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/109931/preview_7667-1_109931_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7667-01/zero-sunlight",
+    "credit": "MAERICH / v2com",
+    "width": 800,
+    "height": 663
+  },
+  "ubi-vad-chereyskaya-dubai": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125662/preview_8052-1_125662_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125662/preview_8052-1_125662_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/8052-01/ubi-pavilion-invites-gitex-global-2026-visitors-to-imagine-a-future-with-universal-basic-income",
+    "credit": "UBI Pavilion / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "patricia-anastassiadis-window": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120302/preview_7900-1_120302_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120302/preview_7900-1_120302_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7900-01/anastassiadis-celebrates-global-recognition-as-the-world-s-best-interior-architecture-firm",
+    "credit": "George Fakaros / v2com",
+    "width": 800,
+    "height": 1199
   }
 }
