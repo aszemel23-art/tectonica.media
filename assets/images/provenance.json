@@ -5747,5 +5747,165 @@
     "credit": "George Fakaros / v2com",
     "width": 800,
     "height": 1199
+  },
+  "vaaro-atlas-brick": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121970/preview_7952-1_121970_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121970/preview_7952-1_121970_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7952-01/atlas-house",
+    "credit": "Scott Norsworthy / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "studioac-bellwoods-slot": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120786/preview_2744-14_120786_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120786/preview_2744-14_120786_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2744-14/bellwoods-residence",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1066
+  },
+  "ala-blanca-hk-rain": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120636/preview_7926-1_120636_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120636/preview_7926-1_120636_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7926-01/casa-ala-blanca",
+    "credit": "HK ASSOCIATES / v2com",
+    "width": 800,
+    "height": 432
+  },
+  "chamartin-vaults-uns": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120668/preview_4196-2_120668_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120668/preview_4196-2_120668_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/4196-02/remodeling-of-the-madrid-chamartin-clara-campoamor-station",
+    "credit": "image by b720 Arquitectos ©Adif / Adif AV / v2com",
+    "width": 800,
+    "height": 566
+  },
+  "peny-hsieh-sculpted-stair": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/119178/preview_4941-2_119178_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/119178/preview_4941-2_119178_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/4941-02/peny-hsieh-interiors-completes-the-sculpted-penthouse-a-calm-retreat-above-in-taipei",
+    "credit": "Kuomin Lee / v2com",
+    "width": 800,
+    "height": 1079
+  },
+  "kanva-edison-yellow": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/15568/preview_1057-3_15568_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/15568/preview_1057-3_15568_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1057-03/edison-residence",
+    "credit": "Marc Cramer / v2com",
+    "width": 433,
+    "height": 577
+  },
+  "ycl-bazillion-wall": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/32974/preview_2506-1_32974_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/32974/preview_2506-1_32974_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-01/bazillion-apartment-warm-and-cold-45804442-636c-4f41-ad0c-aeb6da229150",
+    "credit": "Leonas Garbačauskas / AGROB BUCHTAL / v2com",
+    "width": 433,
+    "height": 289
+  },
+  "fish-tail-turenscape-islands": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/79774/preview_2696-3_79774_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/79774/preview_2696-3_79774_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/2696-03/a-floating-forest-fish-tail-park-in-nanchang-city",
+    "credit": "Turenscape / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "xisui-boulder-creek": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/108346/preview_7020-3_108346_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/108346/preview_7020-3_108346_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7020-03/boulder-park-a-3d-concrete-printed-playground",
+    "credit": "Zhou Sheng, CHENIN Visual, 2024 / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "cishan-xisui-slope": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/112937/preview_7020-5_112937_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/112937/preview_7020-5_112937_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7020-05/cishan-tribe-where-8-000-year-cultural-relics-encounter-public-children-s-space",
+    "credit": "FOLOR Studio / v2com",
+    "width": 800,
+    "height": 1198
+  },
+  "di-frenna-office-courts": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116310/preview_7274-1_116310_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116310/preview_7274-1_116310_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7274-01/taller-di-frenna-arquitectos",
+    "credit": "Onnis Luque / v2com",
+    "width": 800,
+    "height": 1180
+  },
+  "mu-pekuliari-vertical": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/53489/preview_880-14_53489_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/53489/preview_880-14_53489_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-14/pekuliari",
+    "credit": "MU Architecture / v2com",
+    "width": 800,
+    "height": 669
+  },
+  "barbarito-bancel-village": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122738/preview_2211-4_122738_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122738/preview_2211-4_122738_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2211-04/hennessy-village",
+    "credit": "Alessandra Chemollo / v2com",
+    "width": 800,
+    "height": 372
+  },
+  "lambert-ipoli-pivot": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/101764/preview_1619-10_101764_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/101764/preview_1619-10_101764_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1619-10/lambert-fils-introduces-ipoli-a-bright-and-lively-new-collection",
+    "credit": "Darius Laprise / v2com",
+    "width": 800,
+    "height": 1000
+  },
+  "lalique-meljac-crystal": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/112419/preview_2630-19_112419_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/112419/preview_2630-19_112419_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-19/meljac-and-lalique-combine-their-expertise-to-create-a-unique-line-the-lalique-collection",
+    "credit": "Paul & Henriette / v2com",
+    "width": 800,
+    "height": 1000
+  },
+  "meljac-door-plate": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110461/preview_2630-18_110461_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/110461/preview_2630-18_110461_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-18/bespoke-creations-meljac-s-signature",
+    "credit": "Studios Erick Saillet / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "zappa-nest-tonester-color": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/112885/preview_1144-8_112885_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/112885/preview_1144-8_112885_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/1144-08/tonester-paints-transforms-zappa-nest",
+    "credit": "©Clemens Kois / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "vello-gears-hub": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/82099/preview_1833-6_82099_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/82099/preview_1833-6_82099_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1833-06/vello-unveils-new-urban-folding-e-bikes-with-regenerative-braking-at-milan-design-week-fuorisalone-2023",
+    "credit": "VELLO Bike / v2com",
+    "width": 800,
+    "height": 532
+  },
+  "exploria-gsm-scale": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121933/preview_1651-3_121933_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121933/preview_1651-3_121933_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/1651-03/gsm-studios-designs-and-oversees-the-production-of-exploria-a-large-scale-immersive-experience-that-changes-how-we-see-inaccessible-nature",
+    "credit": "Mandai Wildlife Group / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "alain-fournier-chars": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/77961/preview_612-21_77961_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/77961/preview_612-21_77961_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/612-21/alain-fournier-receives-the-2022-ernest-cormier-prize",
+    "credit": "Alex Fradkin / v2com",
+    "width": 800,
+    "height": 553
   }
 }
