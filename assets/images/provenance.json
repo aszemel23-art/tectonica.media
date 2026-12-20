@@ -5907,5 +5907,165 @@
     "credit": "Alex Fradkin / v2com",
     "width": 800,
     "height": 553
+  },
+  "garnier-pelletier-terrasses": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125324/preview_1914-8_125324_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125324/preview_1914-8_125324_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/1914-08/garnier-residences",
+    "credit": "James Brittain / v2com",
+    "width": 800,
+    "height": 1149
+  },
+  "zooco-guemes-stable": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/56471/preview_3766-1_56471_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/56471/preview_3766-1_56471_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3766-01/house-in-guemes-conversion-of-stable-into-house",
+    "credit": "imagen subliminal / v2com",
+    "width": 800,
+    "height": 629
+  },
+  "mu-albatross-xavier": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116841/preview_880-25_116841_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116841/preview_880-25_116841_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-25/the-albatross",
+    "credit": "Stéphane Groleau / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "ravet-red-stair": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/77536/preview_972-8_77536_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/77536/preview_972-8_77536_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-08/q-park-ravet",
+    "credit": "Cyrille Weiner / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "la-firme-des-pins-stage": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123722/preview_1044-4_123722_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123722/preview_1044-4_123722_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/1044-04/des-pins-loft",
+    "credit": "Ulysse Lemerise / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "metric-lizard-circle": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125417/preview_8036-1_125417_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125417/preview_8036-1_125417_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/8036-01/apartment-with-a-lizard",
+    "credit": "Andriy Bezuglov / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "hi-inn-ningbo-self": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110162/preview_3531-16_110162_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/110162/preview_3531-16_110162_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3531-16/hi-inn-self-service",
+    "credit": "Jian Quan Wu / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "maiwei-luxelakes-grasses": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115195/preview_7844-1_115195_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/115195/preview_7844-1_115195_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7844-01/luxelakes-c7-south-golden-bay-model-island",
+    "credit": "PrismImage / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "turenscape-huaiyang-rings": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/107571/preview_2696-5_107571_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/107571/preview_2696-5_107571_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/2696-05/sponge-synergy-the-huaiyang-fuxi-cultural-park",
+    "credit": "Turenscape / v2com",
+    "width": 800,
+    "height": 328
+  },
+  "ackland-parc-shadow": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/74404/preview_5595-5_74404_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/74404/preview_5595-5_74404_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/5595-05/art-museum-terrace-transformed-into-a-programmable-community-space",
+    "credit": "Anna Routh Barzin / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "urban-conga-play-bench": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/63508/preview_5595-1_63508_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/63508/preview_5595-1_63508_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/5595-01/a-design-studio-showcasing-the-value-of-play",
+    "credit": "Savannah Lauren / v2com",
+    "width": 800,
+    "height": 1191
+  },
+  "andblack-darwin-bucky": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/84557/preview_6986-1_84557_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/84557/preview_6986-1_84557_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/6986-01/darwin-bucky",
+    "credit": "Vinay Panjwani / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "mumo-pompidou-truck": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/90438/preview_972-7_90438_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/90438/preview_972-7_90438_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/972-07/mumo-x-centre-pompidou",
+    "credit": "Cyrille Weiner / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "beaubien-screen-lambert": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/18828/preview_1619-1_18828_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/18828/preview_1619-1_18828_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1619-01/official-launch-of-the-beaubien-by-lambert-fils-at-icff-2015-in-new-york",
+    "credit": "Adrien Williams / v2com",
+    "width": 433,
+    "height": 650
+  },
+  "yamagiwa-noritake-taliesin": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/103920/preview_7692-1_103920_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/103920/preview_7692-1_103920_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7692-01/yamagiwa-participates-in-noritake-s-exhibitionat-milan-design-week-2025",
+    "credit": "Courtesy of Toogood / v2com",
+    "width": 800,
+    "height": 1206
+  },
+  "goodland-maine-wedge": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/79540/preview_6456-2_79540_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/79540/preview_6456-2_79540_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/6456-02/goodland-releases-hand-crafted-wood-splitting-axe",
+    "credit": "Jacklyn Barber / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "herkner-micro-grid": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116547/preview_2506-12_116547_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116547/preview_2506-12_116547_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2506-12/new-micro-series-geometry-of-comfort",
+    "credit": "© @agrob-buchtal.de / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "novatech-loft-xl-open": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/111413/preview_5905-4_111413_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/111413/preview_5905-4_111413_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5905-04/novatech-s-loft-xl-patio-door-expands-to-meet-today-s-design-trends",
+    "credit": "Novatech Group inc. / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "murcutt-browell-montreal": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/2017/preview_748-13_2017_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/2017/preview_748-13_2017_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-13/glenn-murcutt-architecture-for-place",
+    "credit": "Anthony Browell / Architecture Foundation Australia / v2com",
+    "width": 433,
+    "height": 318
+  },
+  "kiyoshi-nakagawa-vaundy": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/125011/preview_8023-1_125011_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/125011/preview_8023-1_125011_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/8023-01/cdtv-live-live-vaundy-fest",
+    "credit": "© TBS / v2com",
+    "width": 800,
+    "height": 450
   }
 }
