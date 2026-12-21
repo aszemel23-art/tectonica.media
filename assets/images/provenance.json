@@ -6067,5 +6067,165 @@
     "credit": "© TBS / v2com",
     "width": 800,
     "height": 450
+  },
+  "starh-pine-house-varna": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118663/preview_3045-5_118663_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118663/preview_3045-5_118663_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3045-05/pine-house",
+    "credit": "Dian Stanchev / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "strom-porthmadog-coast": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120416/preview_3100-1_120416_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120416/preview_3100-1_120416_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3100-01/porthmadog-house",
+    "credit": "James Silverman / v2com",
+    "width": 800,
+    "height": 950
+  },
+  "mallol-el-arca-baru": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/118445/preview_7734-2_118445_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/118445/preview_7734-2_118445_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/7734-02/el-arca",
+    "credit": "Alfredo Maiquez / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "shi-ravine-hw": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/93401/preview_5118-4_93401_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/93401/preview_5118-4_93401_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5118-04/shi-house",
+    "credit": "Cesar Bejar / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "yin-xi-jingan-tea": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/90382/preview_3531-11_90382_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/90382/preview_3531-11_90382_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/3531-11/yin-xi-teahouse-jing-an-temple",
+    "credit": "Jian Quan Wu / v2com",
+    "width": 800,
+    "height": 534
+  },
+  "blanchette-social-longueuil": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115166/preview_5174-8_115166_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/115166/preview_5174-8_115166_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/5174-08/bistro-siege-social-and-cafe-social-935d2275-b8cc-421b-8917-6dd8ad48a50c",
+    "credit": "Alex Lesage / v2com",
+    "width": 800,
+    "height": 986
+  },
+  "sinas-rhoes-serifos": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120557/preview_5653-2_120557_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120557/preview_5653-2_120557_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5653-02/rhoes-b92a46e3-8e74-49cc-abb7-77feead89f3f",
+    "credit": "Taf Studio / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "common-corner-morris": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113319/preview_5595-11_113319_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113319/preview_5595-11_113319_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/5595-11/new-community-led-playscape-in-a-new-york-public-housing-development",
+    "credit": "Brook Banister / v2com",
+    "width": 800,
+    "height": 549
+  },
+  "together-highland-table": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/80835/preview_5595-7_80835_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/80835/preview_5595-7_80835_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/5595-07/a-new-playscape-in-pittsburgh-focuses-on-sparking-communal-connection",
+    "credit": "Sean Carroll / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "hid-yichang-court": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/107035/preview_7740-1_107035_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/107035/preview_7740-1_107035_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7740-01/activation-of-urban-negative-space-ju-basketball-park",
+    "credit": "HID / v2com",
+    "width": 800,
+    "height": 596
+  },
+  "terry-glen-ellen-deck": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/111443/preview_1891-8_111443_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/111443/preview_1891-8_111443_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lifestyle/press-kits/1891-08/glen-ellen-pavilion",
+    "credit": "TTA / v2com",
+    "width": 800,
+    "height": 579
+  },
+  "symbolplus-tosa-washi": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114301/preview_7825-1_114301_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/114301/preview_7825-1_114301_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/7825-01/symbolplus-office",
+    "credit": "Keishin Horikoshi / v2com",
+    "width": 800,
+    "height": 1199
+  },
+  "caserne-quebec-stage": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117335/preview_558-6_117335_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117335/preview_558-6_117335_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/558-06/la-caserne-the-theatre-for-young-audiences",
+    "credit": "Vladimir Topouzanov / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "brin-soleil-mont-royal": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/112924/preview_1090-5_112924_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/112924/preview_1090-5_112924_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/1090-05/un-brin-d-soleil-suspended-artwork-in-the-heart-of-winter",
+    "credit": "Latrompette Studio / v2com",
+    "width": 800,
+    "height": 450
+  },
+  "optik-cortlandt-way": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/83448/preview_5595-8_83448_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/83448/preview_5595-8_83448_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/5595-08/optik-a-new-interactive-sound-and-light-installation-in-new-york-city",
+    "credit": "Sara Kerens / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "rubi-cartier-spray": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/94042/preview_6526-2_94042_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/94042/preview_6526-2_94042_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/6526-02/cartier-collection",
+    "credit": "Rubi / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "refin-tamashi-grain": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/91740/preview_1177-15_91740_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/91740/preview_1177-15_91740_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1177-15/tamashi",
+    "credit": "Ceramiche Refin / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "anna-stay-schols-shell": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/79834/preview_5648-2_79834_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/79834/preview_5648-2_79834_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lifestyle/press-kits/5648-02/anna-stay-becomes-world-hotel-building-of-the-year-2022-at-the-world-architecture-festival-waf",
+    "credit": "Tonu Tunnel / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "pgl-uqam-peel": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/22019/preview_748-25_22019_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/22019/preview_748-25_22019_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-25/the-work-of-architectural-firm-papineau-gerin-lajoie-leblanc-at-the-uqam-centre-de-design",
+    "credit": "Archives de Montréal, Fonds Service des affaires institutionnelles : CA M001 VM094-Y-1-09-D229 / v2com",
+    "width": 433,
+    "height": 343
+  },
+  "erickson-site-lines": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/21131/preview_748-24_21131_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/21131/preview_748-24_21131_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-24/drawings-by-the-renowned-canadian-architect-arthur-erickson-to-be-presented-at-the-uqam-centre-de-design",
+    "credit": "Fonds Arthur Erickson, Canadian Architectural Archives, Université de Calgary. / v2com",
+    "width": 433,
+    "height": 288
   }
 }
