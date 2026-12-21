@@ -2805,13 +2805,6 @@
           "credit": "Archives Nationales du Canada, No MIKAN 3626310, # e000990853 / v2com"
         },
         {
-          "id": "gallery-pgl-uqam-peel-2",
-          "caption": "Перспектива павильона Decelles школы HEC.",
-          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/22011/preview_748-25_22011_sc_v2com.jpg",
-          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-25/the-work-of-architectural-firm-papineau-gerin-lajoie-leblanc-at-the-uqam-centre-de-design",
-          "credit": "HEC Decelles (cote manuscrite de projet : A007 XPL 0006) / v2com"
-        },
-        {
           "id": "gallery-pgl-uqam-peel-3",
           "caption": "Терминал Форт-Шимо.",
           "url": "https://cloudfront.v2com-newswire.com/data/photo/image/22010/preview_748-25_22010_sc_v2com.jpg",
@@ -2865,7 +2858,12 @@
       "imageReview": {
         "sourceImageCount": 10,
         "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-25/the-work-of-architectural-firm-papineau-gerin-lajoie-leblanc-at-the-uqam-centre-de-design",
-        "excluded": []
+        "excluded": [
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/22011/preview_748-25_22011_sc_v2com.jpg",
+            "reason": "Доступная репродукция 433 × 196 пикселей ниже порога галереи 200 пикселей по короткой стороне."
+          }
+        ]
       }
     },
     {
@@ -2911,13 +2909,6 @@
           "credit": "Fonds Arthur Erickson, Canadian Architectural Archives, Université de Calgary. / v2com"
         },
         {
-          "id": "gallery-erickson-site-lines-5",
-          "caption": "Проект павильона Канады в Осаке, 1967 год.",
-          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/21136/preview_748-24_21136_sc_v2com.jpg",
-          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-24/drawings-by-the-renowned-canadian-architect-arthur-erickson-to-be-presented-at-the-uqam-centre-de-design",
-          "credit": "Fonds Arthur Erickson, Canadian Architectural Archives, Université de Calgary. / v2com"
-        },
-        {
           "id": "gallery-erickson-site-lines-6",
           "caption": "Университет Саймона Фрейзера, 1963 год.",
           "url": "https://cloudfront.v2com-newswire.com/data/photo/image/21137/preview_748-24_21137_sc_v2com.jpg",
@@ -2950,7 +2941,12 @@
       "imageReview": {
         "sourceImageCount": 10,
         "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-24/drawings-by-the-renowned-canadian-architect-arthur-erickson-to-be-presented-at-the-uqam-centre-de-design",
-        "excluded": []
+        "excluded": [
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/21136/preview_748-24_21136_sc_v2com.jpg",
+            "reason": "Доступная репродукция 433 × 188 пикселей ниже порога галереи 200 пикселей по короткой стороне."
+          }
+        ]
       }
     }
   ],
