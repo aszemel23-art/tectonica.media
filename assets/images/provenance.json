@@ -6227,5 +6227,165 @@
     "credit": "Fonds Arthur Erickson, Canadian Architectural Archives, Université de Calgary. / v2com",
     "width": 433,
     "height": 288
+  },
+  "46h-beaches": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/30909/preview_2344-1_30909_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/30909/preview_2344-1_30909_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2344-01/46h-sustainable-reinvention-of-1905-house-in-the-beaches",
+    "credit": "SilverHouse / v2com",
+    "width": 433,
+    "height": 289
+  },
+  "casa-tao-hw": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110020/preview_5118-6_110020_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/110020/preview_5118-6_110020_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5118-06/casa-tao-shade-as-a-space-for-life",
+    "credit": "Hugo Tirso Domínguez / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "ilot-balmoral-montreal": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/64060/preview_952-30_64060_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/64060/preview_952-30_64060_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/952-30/ilot-balmoral-energizes-montreal-s-creative-economy-as-a-new-addition-to-downtown-skyline",
+    "credit": "Stéphane Brügger / v2com",
+    "width": 800,
+    "height": 561
+  },
+  "casa-emma-morelia": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/99508/preview_5118-5_99508_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/99508/preview_5118-5_99508_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5118-05/casa-emma",
+    "credit": "Cesar Bejar / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "lipo-md-eqm": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/94340/preview_6870-6_94340_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/94340/preview_6870-6_94340_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/6870-06/lipo-md-montreal",
+    "credit": "Alex Lesage / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "bauli-sommacampagna": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60883/preview_1177-10_60883_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/60883/preview_1177-10_60883_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1177-10/bauli-on-the-motorway",
+    "credit": "Enrico Terenziani / v2com",
+    "width": 800,
+    "height": 547
+  },
+  "klozet-moncton": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/106543/preview_6870-7_106543_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/106543/preview_6870-7_106543_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/6870-07/klozet-boutique",
+    "credit": "Alex Lesage / v2com",
+    "width": 800,
+    "height": 553
+  },
+  "orchestra-kunshan": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/101602/preview_7643-1_101602_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/101602/preview_7643-1_101602_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7643-01/the-orchestra-park",
+    "credit": "Holi / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "eclipse-seoul-roof": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113323/preview_7810-1_113323_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113323/preview_7810-1_113323_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/7810-01/james-tapscott-s-arc-zero-eclipse",
+    "credit": "Studio JT / v2com",
+    "width": 800,
+    "height": 525
+  },
+  "sarasota-bay-play": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/80099/preview_5595-6_80099_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/80099/preview_5595-6_80099_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/5595-06/a-series-of-playable-art-installations-activate-revitalized-waterfront-park",
+    "credit": "Christopher Brickman / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "quayola-glint-refin": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/99996/preview_1177-17_99996_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/99996/preview_1177-17_99996_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1177-17/glint",
+    "credit": "Courtesy Ceramiche Refin / v2com",
+    "width": 800,
+    "height": 1131
+  },
+  "studio-vapore-music": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116421/preview_7640-2_116421_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116421/preview_7640-2_116421_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/7640-02/music-classrooms-at-the-western-academy-of-beijing",
+    "credit": "Vincent Wu / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "ibira-work-fgmf": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120464/preview_927-2_120464_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120464/preview_927-2_120464_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/927-02/ibira-work",
+    "credit": "Fran Parente / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "andblack-loop-plywood": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102807/preview_6986-3_102807_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/102807/preview_6986-3_102807_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/6986-03/andblack-design-studio-debuts-internationally-with-loop-furniture-series",
+    "credit": "Ravi Mistry / v2com",
+    "width": 800,
+    "height": 1000
+  },
+  "stuv-s6h": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/115588/preview_1564-7_115588_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/115588/preview_1564-7_115588_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1564-07/stuv-america-unveils-the-s6-h-a-unique-modern-and-iconic-wood-stove",
+    "credit": "Anthony Rodier / v2com",
+    "width": 800,
+    "height": 1210
+  },
+  "meljac-sol-floor": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/52182/preview_2630-4_52182_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/52182/preview_2630-4_52182_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-04/meljac-s-sol-collection-a-floor-outlet-with-a-pedigree",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 1060
+  },
+  "refin-affrescati-surface": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70168/preview_1177-13_70168_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/70168/preview_1177-13_70168_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1177-13/affrescati-collection",
+    "credit": "Ceramiche Refin / v2com",
+    "width": 800,
+    "height": 1131
+  },
+  "garaga-plank-steel": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/123094/preview_7529-1_123094_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/123094/preview_7529-1_123094_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/7529-01/garaga-introduces-plank-a-new-steel-garage-door-design-in-three-hd-wood-tones",
+    "credit": "Garaga / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "henni-toxicite-uqam": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/116095/preview_748-54_116095_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/116095/preview_748-54_116095_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-54/uqam-s-centre-de-design-presents-toxicite-coloniale-architecture-et-paysage-radioactifs-francais-dans-le-sahara",
+    "credit": "Benoit Rousseau / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "philippe-gervais-ceragres": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/109513/preview_846-27_109513_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/109513/preview_846-27_109513_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/846-27/ceragres-according-to-philippe-gervais",
+    "credit": "Céragrès / v2com",
+    "width": 800,
+    "height": 533
   }
 }
