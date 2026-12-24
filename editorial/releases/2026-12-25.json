@@ -2141,23 +2141,9 @@
       "sourceDate": "2015-06-30",
       "event": "Дата публикации первоисточника 30.06.2015.",
       "image": "kanva-edison-city-fields",
-      "imageAlt": "Финалисты World Architecture Festival.",
-      "credit": "KANVA / v2com",
+      "imageAlt": "Edison Residence, лестница.",
+      "credit": "Marc Cramer / v2com",
       "gallery": [
-        {
-          "id": "gallery-kanva-edison-city-fields-1",
-          "caption": "Команда KANVA.",
-          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20221/preview_1057-5_20221_sc_v2com.jpg",
-          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1057-05/young-canadian-practice-kanva-is-shortlisted-for-two-world-architecture-festival-awards",
-          "credit": "Marc Cramer / v2com"
-        },
-        {
-          "id": "gallery-kanva-edison-city-fields-2",
-          "caption": "Edison Residence, лестница.",
-          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20219/preview_1057-5_20219_sc_v2com.jpg",
-          "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1057-05/young-canadian-practice-kanva-is-shortlisted-for-two-world-architecture-festival-awards",
-          "credit": "Marc Cramer / v2com"
-        },
         {
           "id": "gallery-kanva-edison-city-fields-3",
           "caption": "Edison Residence, проход.",
@@ -2184,7 +2170,16 @@
       "imageReview": {
         "sourceImageCount": 6,
         "rightsSource": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1057-05/young-canadian-practice-kanva-is-shortlisted-for-two-world-architecture-festival-awards",
-        "excluded": []
+        "excluded": [
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20222/preview_1057-5_20222_sc_v2com.jpg",
+            "reason": "Коллаж финалистов, заменён фотографией проекта"
+          },
+          {
+            "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20221/preview_1057-5_20221_sc_v2com.jpg",
+            "reason": "Высота группового портрета всего 148 пикселей"
+          }
+        ]
       }
     },
     {
@@ -3172,10 +3167,10 @@
     },
     {
       "id": "kanva-edison-city-fields",
-      "caption": "Финалисты World Architecture Festival.",
-      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20222/preview_1057-5_20222_sc_v2com.jpg",
+      "caption": "Edison Residence, лестница.",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20219/preview_1057-5_20219_sc_v2com.jpg",
       "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1057-05/young-canadian-practice-kanva-is-shortlisted-for-two-world-architecture-festival-awards",
-      "credit": "KANVA / v2com"
+      "credit": "Marc Cramer / v2com"
     },
     {
       "id": "sasseville-mile-lambert",
