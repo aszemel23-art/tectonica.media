@@ -1,5 +1,4 @@
-"""Stage published files, keeping one copy of each identical gallery size."""
-import hashlib
+"""Stage published files, omitting unused or identical responsive variants."""
 import pathlib
 import re
 import shutil
@@ -29,27 +28,36 @@ site = {p for p in site if p.parts[:2] not in {
 if not {pathlib.PurePosixPath("index.html"), pathlib.PurePosixPath("daily/index.html")} <= site:
     raise SystemExit("Pages input is missing a core page")
 
-def digest(path):
-    with (root / path).open("rb") as f:
-        return hashlib.file_digest(f, "sha256").digest()
-
+# Responsive markup lists actual file names. Keep the 1440 fallback
+# unconditionally (also used by the viewer), and every referenced size.
+text_types = {".html",".xml",".json",".js",".mjs",".css",".svg",".txt",".webmanifest",".md"}
+references = set()
+for page in site:
+    if page.suffix in text_types and page.parts[0] not in {"editorial","scripts"}:
+        references.update(re.findall(rb"[A-Za-z0-9._-]+[.]webp", (root / page).read_bytes()))
 aliases = {}
 saved = 0
 for short in sorted(site):
-    if short.parent.as_posix() != "assets/images" or not short.name.startswith("gallery-") or not short.name.endswith("-1080.webp"):
+    if short.parent.as_posix() != "assets/images" or not short.name.endswith(("-1080.webp","-640.webp")):
         continue
-    large = short.with_name(short.name.removesuffix("-1080.webp") + "-1440.webp")
+    large = short.with_name(short.name.rsplit("-",1)[0] + "-1440.webp")
     if large not in site:
         continue
-    short_size = (root / short).stat().st_size
-    if short_size == (root / large).stat().st_size and digest(short) == digest(large):
+    unused = short.name.encode() not in references
+    if unused or ((root / short).stat().st_size == (root / large).stat().st_size and
+                  (root / short).read_bytes() == (root / large).read_bytes()):
         aliases[short.name.encode()] = large.name.encode()
-        saved += short_size
-
-# Matches the complete image filename in URL, srcset, JSON and JS strings.
-pattern = re.compile(rb"(?<![A-Za-z0-9._-])(?:" + b"|".join(map(re.escape, sorted(aliases))) + rb")(?![A-Za-z0-9._-])") if aliases else None
-text_types = {".html", ".xml", ".json", ".js", ".mjs", ".css", ".svg", ".txt", ".webmanifest", ".md"}
+        saved += (root / short).stat().st_size
+# Non-public manifests can still mention a skipped variant.
+pattern = re.compile(rb"(?<![A-Za-z0-9._-])[A-Za-z0-9._-]+[.]webp(?![A-Za-z0-9._-])")
 rewrites = 0
+def replace_variant(match):
+    global rewrites
+    if match.group() in aliases:
+        rewrites += 1
+        return aliases[match.group()]
+    return match.group()
+
 for path in sorted(site):
     if path.parent.as_posix() == "assets/images" and path.name.encode() in aliases:
         continue
@@ -58,9 +66,8 @@ for path in sorted(site):
         raise SystemExit(f"Unexpected Pages file: {path}")
     dst.parent.mkdir(parents=True, exist_ok=True)
     if pattern and path.suffix in text_types:
-        data, n = pattern.subn(lambda m: aliases[m.group()], src.read_bytes())
+        data = pattern.sub(replace_variant, src.read_bytes())
         dst.write_bytes(data)
-        rewrites += n
     else:
         shutil.copyfile(src, dst)
 
@@ -73,7 +80,7 @@ for p in output.rglob("*"):
 if tar_payload + 10240 >= 1_000_000_000:
     # Keep every URL, pixel dimension and original in Git. Optimise the
     # intermediate display sizes first, stopping as soon as the package fits.
-    for suffix, quality in (("-1080.webp", 78), ("-640.webp", 72), ("-1440.webp", 78), ("-640.webp", 66), ("-1080.webp", 74), ("-1440.webp", 74)):
+    for suffix, quality in (("-640.webp", 66), ("-1080.webp", 74), ("-1440.webp", 74), ("-640.webp", 61), ("-1080.webp", 68), ("-1440.webp", 71)):
         files = sorted((output / "assets/images").glob("*" + suffix),
                        key=lambda file: file.stat().st_size, reverse=True)
         for file in files:
@@ -91,6 +98,6 @@ if tar_payload + 10240 >= 1_000_000_000:
                 tar_payload -= ((old_size + 511)//512 - (len(data) + 511)//512) * 512
         if tar_payload < 975_000_000:
             break
-print(f"Pages: {len(aliases)} duplicate gallery images omitted; {saved:,} image bytes saved; {rewrites} links updated; ~{tar_payload:,} tar bytes")
+print(f"Pages: {len(aliases)} unused or identical responsive variants omitted; {saved:,} image bytes saved; {rewrites} links updated; ~{tar_payload:,} tar bytes")
 if tar_payload + 10240 >= 1_000_000_000:
     raise SystemExit("Pages staged site reached 1 GB; the previous deployment was not replaced")
