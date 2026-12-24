@@ -6547,5 +6547,165 @@
     "credit": "Ceramiche Refin S.p.A. / v2com",
     "width": 433,
     "height": 325
+  },
+  "kehai-morelia-hw": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113142/preview_5118-7_113142_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113142/preview_5118-7_113142_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/5118-07/kehai-house",
+    "credit": "Cesar Bejar / v2com",
+    "width": 800,
+    "height": 1199
+  },
+  "baukultur-toronto-interlock": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57214/preview_2344-2_57214_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/57214/preview_2344-2_57214_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2344-02/two-intertwined-homes-efficient-sustainable-and-healthy-urban-living",
+    "credit": "Michael Peart / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "masahouse-estereotomia": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/114433/preview_4176-4_114433_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/114433/preview_4176-4_114433_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/4176-04/masahouse",
+    "credit": "JAIME NAVARRO / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "de-la-salle-john-hunt": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122883/preview_3405-7_122883_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122883/preview_3405-7_122883_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/3405-07/de-la-salle-college-john-hunt-student-life-centre",
+    "credit": "Riley Snelling / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "du-corail-mirabel": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/107420/preview_6870-8_107420_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/107420/preview_6870-8_107420_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/6870-08/du-corail-residence",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "big-heart-eqm": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/88144/preview_6870-1_88144_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/88144/preview_6870-1_88144_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/6870-01/the-house-with-a-big-heart",
+    "credit": "Phil Bernard / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "la-darbia-orta": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/88255/preview_7351-1_88255_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/88255/preview_7351-1_88255_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lifestyle/press-kits/7351-01/quiet-luxury-with-lake-view-la-darbia-hotel-enchants-sophisticated-travelers",
+    "credit": "Tobias Kaser / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "ursulines-quebec-evoq": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70922/preview_612-18_70922_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/70922/preview_612-18_70922_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/612-18/the-ursuline-school-playground-four-centuries-of-learning-at-play",
+    "credit": "Deve Média / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "maisonneuve-taktik-jardin": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/93125/preview_1299-13_93125_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/93125/preview_1299-13_93125_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/1299-13/college-de-maisonneuve-interior-garden",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 1067
+  },
+  "red-dunes-xisui": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/84857/preview_7020-1_84857_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/84857/preview_7020-1_84857_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7020-01/natural-and-organic-red-dunes-playtopia",
+    "credit": "Hu Yihao, XISUI Design / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "didea-prior-ecclesia-alcamo": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/105987/preview_4232-32_105987_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/105987/preview_4232-32_105987_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/4232-32/prior-ecclesia-project",
+    "credit": "Anna Positano / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "studio-miti-athita-chiang-saen": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/120081/preview_7909-1_120081_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/120081/preview_7909-1_120081_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/7909-01/athita-pool-villa-and-spa",
+    "credit": "Spaceshift Studio / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "kanva-edison-city-fields": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/20219/preview_1057-5_20219_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/20219/preview_1057-5_20219_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/1057-05/young-canadian-practice-kanva-is-shortlisted-for-two-world-architecture-festival-awards",
+    "credit": "Marc Cramer / v2com",
+    "width": 433,
+    "height": 577
+  },
+  "sasseville-mile-lambert": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/40365/preview_1619-7_40365_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/40365/preview_1619-7_40365_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1619-07/lambert-fils-launches-the-mile-at-ids",
+    "credit": "Arseni Khamzin / v2com",
+    "width": 433,
+    "height": 649
+  },
+  "bolda-lee-chilbo": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/103756/preview_1619-11_103756_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/103756/preview_1619-11_103756_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/1619-11/lambert-fils-dives-into-the-bold-and-explosive-universe-of-south-korean-designer-kwangho-lee",
+    "credit": "Arseni Khamzin / v2com",
+    "width": 800,
+    "height": 1188
+  },
+  "meljac-gravure-brass": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66143/preview_2630-10_66143_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/66143/preview_2630-10_66143_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2630-10/meljac-presents-its-new-decorative-engravings",
+    "credit": "Meljac / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "refin-ink-weave": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/111917/preview_1177-16_111917_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/111917/preview_1177-16_111917_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/1177-16/ink",
+    "credit": "Courtesy Ceramiche Refin / v2com",
+    "width": 800,
+    "height": 800
+  },
+  "xisui-woven-shell-shanghai": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/96552/preview_7020-2_96552_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/96552/preview_7020-2_96552_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/7020-02/digital-design-of-a-thin-shell-metal-woven-pavilion",
+    "credit": "Photo by Yihao Hu, XISUI Design / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "japan-design-100-uqam-archive": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/17263/preview_748-20_17263_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/17263/preview_748-20_17263_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-20/japanese-design-today-100",
+    "credit": "Design : Raymond Lanctôt / v2com",
+    "width": 433,
+    "height": 634
+  },
+  "atelier-fomenta-ccc-2026": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122382/preview_5562-2_122382_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/122382/preview_5562-2_122382_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/competition/press-kits/5562-02/the-canadian-creators-collective-announces-the-winners-of-the-ccc-emerging-design-awards-2026",
+    "credit": "Arseni Khamzin / v2com",
+    "width": 800,
+    "height": 1200
   }
 }
