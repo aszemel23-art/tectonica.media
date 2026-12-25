@@ -12,9 +12,16 @@
       "sourceDate": "2026-10-05",
       "event": "Дата публикации первоисточника 05.10.2026.",
       "image": "baukultur-haus-a36-toronto",
-      "imageAlt": "Дом со стороны улицы.",
+      "imageAlt": "Отдельная дверь.",
       "credit": "baukultur/ca / v2com",
       "gallery": [
+        {
+          "id": "gallery-baukultur-haus-a36-toronto-0",
+          "caption": "Дом со стороны улицы.",
+          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122541/preview_2344-4_122541_sc_v2com.jpg",
+          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2344-04/three-homes-on-one-toronto-lot-create-room-to-stay",
+          "credit": "baukultur/ca / v2com"
+        },
         {
           "id": "gallery-baukultur-haus-a36-toronto-1",
           "caption": "У большого окна.",
@@ -63,13 +70,6 @@
           "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122549/preview_2344-4_122549_sc_v2com.jpg",
           "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2344-04/three-homes-on-one-toronto-lot-create-room-to-stay",
           "credit": "Jack Gifford Photography / v2com"
-        },
-        {
-          "id": "gallery-baukultur-haus-a36-toronto-8",
-          "caption": "Отдельная дверь.",
-          "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122536/preview_2344-4_122536_sc_v2com.jpg",
-          "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2344-04/three-homes-on-one-toronto-lot-create-room-to-stay",
-          "credit": "baukultur/ca / v2com"
         },
         {
           "id": "gallery-baukultur-haus-a36-toronto-9",
@@ -2768,8 +2768,8 @@
   "images": [
     {
       "id": "baukultur-haus-a36-toronto",
-      "caption": "Дом со стороны улицы.",
-      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122541/preview_2344-4_122541_sc_v2com.jpg",
+      "caption": "Отдельная дверь.",
+      "url": "https://cloudfront.v2com-newswire.com/data/photo/image/122536/preview_2344-4_122536_sc_v2com.jpg",
       "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2344-04/three-homes-on-one-toronto-lot-create-room-to-stay",
       "credit": "baukultur/ca / v2com"
     },

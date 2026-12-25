@@ -1,6 +1,6 @@
 """Download explicitly selected editorial illustrations; never crawl related images."""
 import io, json, pathlib, urllib.request, time
-from PIL import Image, ImageOps
+from PIL import Image, ImageOps, UnidentifiedImageError
 from concurrent.futures import ThreadPoolExecutor
 
 root = pathlib.Path(__file__).resolve().parent.parent
@@ -19,6 +19,27 @@ if release_prov_path.exists():
 extra_files = {extra: json.loads(extra.read_text(encoding='utf-8')) for extra in out.glob('gallery-provenance-*.json')}
 for entries in extra_files.values():
     previous.update(entries)
+
+def open_photo(data):
+    try:
+        return Image.open(io.BytesIO(data))
+    except UnidentifiedImageError:
+        # Some Photoshop APP13 blocks contain malformed IPTC metadata.
+        # Retry without that block, preserving EXIF and compressed pixels.
+        if not data.startswith(bytes.fromhex('ffd8')):
+            raise
+        pos = 2
+        while pos + 4 <= len(data) and data[pos] == 255:
+            marker = data[pos+1]
+            size = int.from_bytes(data[pos+2:pos+4], 'big')
+            end = pos + 2 + size
+            if marker in (218, 217) or size < 2 or end > len(data):
+                break
+            if marker == 237 and data[pos+4:end].startswith(b'Photoshop 3.0'):
+                return Image.open(io.BytesIO(data[:pos] + data[end:]))
+            pos = end
+        raise
+
 
 def prepare(item):
     image_id = item['id']
@@ -46,7 +67,7 @@ def prepare(item):
             request = urllib.request.Request(item['url'], headers={'User-Agent':'Mozilla/5.0', 'Referer':item['source']})
             with urllib.request.urlopen(request, timeout=45) as response:
                 data = response.read()
-            im = ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')
+            im = ImageOps.exif_transpose(open_photo(data)).convert('RGB')
             if min(im.size) < 200:
                 raise ValueError('Image too small: ' + image_id)
             sizes = {}
