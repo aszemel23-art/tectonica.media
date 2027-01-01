@@ -7027,5 +7027,165 @@
     "credit": "EVOQ Architecture / v2com",
     "width": 800,
     "height": 1067
+  },
+  "mansonville-nook-mu": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/26244/preview_880-9_26244_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/26244/preview_880-9_26244_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-09/nook-residence",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289
+  },
+  "escenario-hanabusayama-tokyo": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113166/preview_3153-5_113166_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113166/preview_3153-5_113166_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3153-05/ryuichi-sasaki-architecture-creates-escenario-meguro-hanabusayama-blending-urban-living-with-natural-form",
+    "credit": "Takumi Ota Photography / v2com",
+    "width": 800,
+    "height": 933
+  },
+  "oignies-9-9bis-arnod": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/41200/preview_972-5_41200_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/41200/preview_972-5_41200_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/972-05/9-9-bis-transformation-of-a-former-mine-site-into-a-cultural-complex",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 325
+  },
+  "republica-marc-koehler": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/113937/preview_3097-2_113937_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/113937/preview_3097-2_113937_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/3097-02/republica",
+    "credit": "Sebastian van Damme / v2com",
+    "width": 800,
+    "height": 480
+  },
+  "le-neuvieme-eaton-evoq": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/94924/preview_612-28_94924_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/94924/preview_612-28_94924_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/612-28/the-rehabilitation-and-reopening-of-le-9e-an-iconic-montreal-interior",
+    "credit": "Maxime Brouillet / v2com",
+    "width": 800,
+    "height": 600
+  },
+  "bolero-naklo-mansion": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60762/preview_1177-8_60762_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/60762/preview_1177-8_60762_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/1177-08/bolero-restaurant",
+    "credit": "Nina Premk / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "ema-amsterdam-office-atrium": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60733/preview_1177-5_60733_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/60733/preview_1177-5_60733_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/1177-05/new-ema-office",
+    "credit": "Corné Bastiaansen / v2com",
+    "width": 800,
+    "height": 595
+  },
+  "ballman-khapalova-st-johns": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/61083/preview_5301-3_61083_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/61083/preview_5301-3_61083_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-03/st-john-s-park",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 573
+  },
+  "lin-anhui-river-flow": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/110282/preview_5651-8_110282_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/110282/preview_5651-8_110282_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/landscape-architecture/press-kits/5651-08/ten-caskets-of-the-river-flow",
+    "credit": "lin lifeng / v2com",
+    "width": 800,
+    "height": 1200
+  },
+  "metis-mapping-sensitivity-summer": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/121507/preview_837-55_121507_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/121507/preview_837-55_121507_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/837-55/the-creations-presented-as-part-of-the-27th-edition-of-the-international-garden-festival-evolve-throughout-the-summer",
+    "credit": "Martin Bond / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "mentana-mu-plateau": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/2449/preview_880-4_2449_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/2449/preview_880-4_2449_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-04/mentana-residence",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 650
+  },
+  "espace-mayenne-laval-arnod": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70697/preview_972-6_70697_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/70697/preview_972-6_70697_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/972-06/espace-mayenne-f355692c-fcb9-479b-ba9c-3135d110e09b",
+    "credit": "Cyrille Weiner / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "mona-vale-park-house-food": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/43354/preview_2887-3_43354_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/43354/preview_2887-3_43354_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2887-03/park-house-food-merchants",
+    "credit": "Felix Forest / v2com",
+    "width": 433,
+    "height": 289
+  },
+  "urban-conga-molecules-canal": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/100732/preview_5595-10_100732_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/100732/preview_5595-10_100732_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/5595-10/molecules-a-series-of-interactive-water-molecules-rising-up-from-the-arizona-canal-sparking-a-connection-between-visitors-and-the-surrounding-environment-through-light-and-sound",
+    "credit": "Charles Darr / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "cannelee-meljac-light": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60301/preview_2630-8_60301_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/60301/preview_2630-8_60301_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-08/meljac-presents-its-cannelee-collection",
+    "credit": "Meljac / v2com",
+    "width": 800,
+    "height": 714
+  },
+  "tidal-shore-acres": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72369/preview_5595-4_72369_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/72369/preview_5595-4_72369_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/art/press-kits/5595-04/interactive-artwork-utilizes-play-as-a-tool-to-spark-an-open-conversation-around-sea-level-rise",
+    "credit": "Maria Flanagan / v2com",
+    "width": 800,
+    "height": 533
+  },
+  "ecollection-ceragres": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8701/preview_846-2_8701_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/8701/preview_846-2_8701_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/846-02/ecollection-wood-or-ceramic-tile",
+    "credit": "Portobello / v2com",
+    "width": 433,
+    "height": 395
+  },
+  "vuosaari-helen-heat": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/101630/preview_5706-3_101630_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/101630/preview_5706-3_101630_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/industrial-architecture/press-kits/5706-03/vuosaari-bioenergy-heating-plant",
+    "credit": "Helifoto / v2com",
+    "width": 800,
+    "height": 358
+  },
+  "alfred-halasa-uqam": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/13854/preview_748-15_13854_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/13854/preview_748-15_13854_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-15/exposition-alfred-en-liberte-au-centre-de-design-de-l-uqam-les-affiches-d-alfred-halasa",
+    "credit": "Пресс-материалы авторов проекта / v2com, фотограф не указан",
+    "width": 433,
+    "height": 650
+  },
+  "evoq-four-associates": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/94244/preview_612-27_94244_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/94244/preview_612-27_94244_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/612-27/evoq-architecture-appoints-four-new-associates",
+    "credit": "EVOQ Architecture / v2com",
+    "width": 800,
+    "height": 1118
   }
 }
