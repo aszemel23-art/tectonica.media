@@ -28,13 +28,28 @@ site = {p for p in site if p.parts[:2] not in {
 if not {pathlib.PurePosixPath("index.html"), pathlib.PurePosixPath("daily/index.html")} <= site:
     raise SystemExit("Pages input is missing a core page")
 
+# Editorial inputs stay in the repository. Public pages use assets/images.
+site = {p for p in site if p.parts[0] != "editorial"}
+# Inside galleries the full image is also the viewer source. Drop only
+# smaller candidates with a matching full fallback in the same srcset.
+candidate = re.compile(rb'(/assets/images/gallery-[a-zA-Z0-9._-]+)-(640|1080)\.webp [0-9]+w, *')
+def compact(match):
+    value = match.group()
+    return candidate.sub(lambda m: b'' if m[1]+b'-1440.webp ' in value else m[0], value)
+
+def page_data(path):
+    data = (root / path).read_bytes()
+    if path.suffix == ".html":
+        data = re.sub(rb'srcset="[^"]+"', compact, data)
+    return data
+
 # Responsive markup lists actual file names. Keep the 1440 fallback
 # unconditionally (also used by the viewer), and every referenced size.
 text_types = {".html",".xml",".json",".js",".mjs",".css",".svg",".txt",".webmanifest",".md"}
 references = set()
 for page in site:
     if page.suffix in text_types and page.parts[0] not in {"editorial","scripts"}:
-        references.update(re.findall(rb"[A-Za-z0-9._-]+[.]webp", (root / page).read_bytes()))
+        references.update(re.findall(rb"[A-Za-z0-9._-]+[.]webp", page_data(page)))
 aliases = {}
 saved = 0
 for short in sorted(site):
@@ -66,7 +81,7 @@ for path in sorted(site):
         raise SystemExit(f"Unexpected Pages file: {path}")
     dst.parent.mkdir(parents=True, exist_ok=True)
     if pattern and path.suffix in text_types:
-        data = pattern.sub(replace_variant, src.read_bytes())
+        data = pattern.sub(replace_variant, page_data(path))
         dst.write_bytes(data)
     else:
         shutil.copyfile(src, dst)
@@ -80,7 +95,7 @@ for p in output.rglob("*"):
 if tar_payload + 10240 >= 1_000_000_000:
     # Keep every URL, pixel dimension and original in Git. Optimise the
     # intermediate display sizes first, stopping as soon as the package fits.
-    for suffix, quality in (("-640.webp", 66), ("-1080.webp", 74), ("-1440.webp", 74), ("-640.webp", 61), ("-1080.webp", 68), ("-1440.webp", 71)):
+    for suffix, quality in (("-640.webp", 66), ("-1080.webp", 74), ("-1440.webp", 74), ("-640.webp", 61), ("-1080.webp", 68), ("-1440.webp", 71), ("-1440.webp", 67), ("-1440.webp", 64)):
         files = sorted((output / "assets/images").glob("*" + suffix),
                        key=lambda file: file.stat().st_size, reverse=True)
         for file in files:
