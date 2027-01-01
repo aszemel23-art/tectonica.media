@@ -183308,5 +183308,4835 @@
         569
       ]
     }
+  },
+  "malbaie-phare-charlevoix": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8621/preview_880-1_8621_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/8621/preview_880-1_8621_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "id": "malbaie-phare-charlevoix",
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "rossignol-moirans": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6559/preview_972-1_6559_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/6559/preview_972-1_6559_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "id": "rossignol-moirans",
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "queyries-bordeaux-ceramique": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72760/preview_2506-10_72760_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/72760/preview_2506-10_72760_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "queyries-bordeaux-ceramique",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "linz-stroh-hang": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68164/preview_2506-9_68164_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/68164/preview_2506-9_68164_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "Lumina Kreativagentur / v2com",
+    "width": 800,
+    "height": 500,
+    "id": "linz-stroh-hang",
+    "sizes": {
+      "640": [
+        640,
+        400
+      ],
+      "1080": [
+        800,
+        500
+      ],
+      "1440": [
+        800,
+        500
+      ]
+    }
+  },
+  "studioac-cookie-toronto": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102909/preview_2744-8_102909_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/102909/preview_2744-8_102909_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 721,
+    "id": "studioac-cookie-toronto",
+    "sizes": {
+      "640": [
+        640,
+        577
+      ],
+      "1080": [
+        800,
+        721
+      ],
+      "1440": [
+        800,
+        721
+      ]
+    }
+  },
+  "bardem-fyra-craft": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60013/preview_2506-6_60013_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/60013/preview_2506-6_60013_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Riikka Kantinkoski / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "bardem-fyra-craft",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gauchetiere-future-simple": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68330/preview_5663-1_68330_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/68330/preview_5663-1_68330_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "id": "gauchetiere-future-simple",
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "piazza-tevere-cornice": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59384/preview_5301-1_59384_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/59384/preview_5301-1_59384_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "id": "piazza-tevere-cornice",
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "downsview-wind-rose": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70764/preview_5663-2_70764_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/70764/preview_5663-2_70764_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 500,
+    "id": "downsview-wind-rose",
+    "sizes": {
+      "640": [
+        640,
+        400
+      ],
+      "1080": [
+        800,
+        500
+      ],
+      "1440": [
+        800,
+        500
+      ]
+    }
+  },
+  "mont-royal-element": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/55065/preview_3969-2_55065_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/55065/preview_3969-2_55065_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3969-02/element-radiating-in-the-night",
+    "credit": "Jean-François Lamoureux / v2com",
+    "width": 800,
+    "height": 1200,
+    "id": "mont-royal-element",
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "atelier-deauville-mu": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45060/preview_880-13_45060_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/45060/preview_880-13_45060_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "id": "atelier-deauville-mu",
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "studioac-pharmacy-lab": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/86119/preview_2744-5_86119_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/86119/preview_2744-5_86119_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 915,
+    "id": "studioac-pharmacy-lab",
+    "sizes": {
+      "640": [
+        640,
+        732
+      ],
+      "1080": [
+        800,
+        915
+      ],
+      "1440": [
+        800,
+        915
+      ]
+    }
+  },
+  "maxime-campenaere-craft": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66096/preview_2506-8_66096_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/66096/preview_2506-8_66096_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 600,
+    "id": "maxime-campenaere-craft",
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "sentta-sierra-ash": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/93262/preview_2066-11_93262_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/93262/preview_2066-11_93262_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2066-11/sierra-collection-unveiled-at-salone-del-mobile-milano",
+    "credit": "REPUBLIC OF II BY IV and Sentta / v2com",
+    "width": 800,
+    "height": 572,
+    "id": "sentta-sierra-ash",
+    "sizes": {
+      "640": [
+        640,
+        458
+      ],
+      "1080": [
+        800,
+        572
+      ],
+      "1440": [
+        800,
+        572
+      ]
+    }
+  },
+  "yamagiwa-borsani-noritake": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/104852/preview_7692-2_104852_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/104852/preview_7692-2_104852_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7692-02/yamagiwa-at-milan-design-week-2025",
+    "credit": "Giuseppe De Francesco / v2com",
+    "width": 800,
+    "height": 534,
+    "id": "yamagiwa-borsani-noritake",
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "meljac-damier-buttons": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57529/preview_2630-6_57529_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/57529/preview_2630-6_57529_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-06/the-meljac-damier-collection-makes-a-bold-geometric-statement",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 800,
+    "id": "meljac-damier-buttons",
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "spa-agate-ceragres": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/4037/preview_846-4_4037_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/4037/preview_846-4_4037_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/846-04/the-spa-seriesexclusively-at-ceragres",
+    "credit": "Céragrès / v2com",
+    "width": 433,
+    "height": 325,
+    "id": "spa-agate-ceragres",
+    "sizes": {
+      "640": [
+        433,
+        325
+      ],
+      "1080": [
+        433,
+        325
+      ],
+      "1440": [
+        433,
+        325
+      ]
+    }
+  },
+  "shadowtime-tortum": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92228/preview_6470-2_92228_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/92228/preview_6470-2_92228_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 450,
+    "id": "shadowtime-tortum",
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "lemieux-ecran-epingles": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28052/preview_748-29_28052_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/28052/preview_748-29_28052_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 288,
+    "id": "lemieux-ecran-epingles",
+    "sizes": {
+      "640": [
+        433,
+        288
+      ],
+      "1080": [
+        433,
+        288
+      ],
+      "1440": [
+        433,
+        288
+      ]
+    }
+  },
+  "nfoe-quatre-associees": {
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117846/preview_752-7_117846_sc_v2com.jpg",
+    "fetch_url": "https://cloudfront.v2com-newswire.com/data/photo/image/117846/preview_752-7_117846_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/752-07/nfoe-appoints-four-new-partners",
+    "credit": "Vadim Daniel Photographer / v2com",
+    "width": 800,
+    "height": 356,
+    "id": "nfoe-quatre-associees",
+    "sizes": {
+      "640": [
+        640,
+        285
+      ],
+      "1080": [
+        800,
+        356
+      ],
+      "1440": [
+        800,
+        356
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-1": {
+    "id": "gallery-malbaie-phare-charlevoix-1",
+    "caption": "Посадки на кровле.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8622/preview_880-1_8622_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 288,
+    "sizes": {
+      "640": [
+        433,
+        288
+      ],
+      "1080": [
+        433,
+        288
+      ],
+      "1440": [
+        433,
+        288
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-2": {
+    "id": "gallery-malbaie-phare-charlevoix-2",
+    "caption": "Навес над въездом.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8623/preview_880-1_8623_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-3": {
+    "id": "gallery-malbaie-phare-charlevoix-3",
+    "caption": "Угол дома снизу.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8624/preview_880-1_8624_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 542,
+    "sizes": {
+      "640": [
+        433,
+        542
+      ],
+      "1080": [
+        433,
+        542
+      ],
+      "1440": [
+        433,
+        542
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-4": {
+    "id": "gallery-malbaie-phare-charlevoix-4",
+    "caption": "Лестница вдоль стены.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8625/preview_880-1_8625_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 433,
+    "sizes": {
+      "640": [
+        433,
+        433
+      ],
+      "1080": [
+        433,
+        433
+      ],
+      "1440": [
+        433,
+        433
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-5": {
+    "id": "gallery-malbaie-phare-charlevoix-5",
+    "caption": "Остекление в сумерках.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8626/preview_880-1_8626_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-6": {
+    "id": "gallery-malbaie-phare-charlevoix-6",
+    "caption": "Окна на реку.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8627/preview_880-1_8627_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-7": {
+    "id": "gallery-malbaie-phare-charlevoix-7",
+    "caption": "Обеденная зона.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8628/preview_880-1_8628_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-8": {
+    "id": "gallery-malbaie-phare-charlevoix-8",
+    "caption": "Коридор нижнего уровня.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8629/preview_880-1_8629_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 541,
+    "sizes": {
+      "640": [
+        433,
+        541
+      ],
+      "1080": [
+        433,
+        541
+      ],
+      "1440": [
+        433,
+        541
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-9": {
+    "id": "gallery-malbaie-phare-charlevoix-9",
+    "caption": "Кухня.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8630/preview_880-1_8630_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 346,
+    "sizes": {
+      "640": [
+        433,
+        346
+      ],
+      "1080": [
+        433,
+        346
+      ],
+      "1440": [
+        433,
+        346
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-10": {
+    "id": "gallery-malbaie-phare-charlevoix-10",
+    "caption": "Рабочая поверхность.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8631/preview_880-1_8631_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-11": {
+    "id": "gallery-malbaie-phare-charlevoix-11",
+    "caption": "Вид через стекло.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8632/preview_880-1_8632_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "Ulysse Lemerise Bouchard (YUL Photo) / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-12": {
+    "id": "gallery-malbaie-phare-charlevoix-12",
+    "caption": "Чертёж дома на склоне.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8633/preview_880-1_8633_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-13": {
+    "id": "gallery-malbaie-phare-charlevoix-13",
+    "caption": "Перепад высоты на чертеже.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8634/preview_880-1_8634_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-14": {
+    "id": "gallery-malbaie-phare-charlevoix-14",
+    "caption": "Профиль участка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8635/preview_880-1_8635_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-15": {
+    "id": "gallery-malbaie-phare-charlevoix-15",
+    "caption": "Разрез дома.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8636/preview_880-1_8636_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-16": {
+    "id": "gallery-malbaie-phare-charlevoix-16",
+    "caption": "План общей зоны.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8637/preview_880-1_8637_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-malbaie-phare-charlevoix-17": {
+    "id": "gallery-malbaie-phare-charlevoix-17",
+    "caption": "План спален.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/8638/preview_880-1_8638_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-01/malbaie-v-le-phare-3ed9a2b7-876c-4483-a193-f48346a67e10",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-1": {
+    "id": "gallery-rossignol-moirans-1",
+    "caption": "Проёмы в крыше.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6560/preview_972-1_6560_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "Gilles Cabella / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-2": {
+    "id": "gallery-rossignol-moirans-2",
+    "caption": "Кровля со стороны дороги.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6561/preview_972-1_6561_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "Gilles Cabella / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-3": {
+    "id": "gallery-rossignol-moirans-3",
+    "caption": "Стеклянный торец.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6562/preview_972-1_6562_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 320,
+    "sizes": {
+      "640": [
+        433,
+        320
+      ],
+      "1080": [
+        433,
+        320
+      ],
+      "1440": [
+        433,
+        320
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-4": {
+    "id": "gallery-rossignol-moirans-4",
+    "caption": "Деревянная обшивка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6563/preview_972-1_6563_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-5": {
+    "id": "gallery-rossignol-moirans-5",
+    "caption": "Изгиб над входом.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6564/preview_972-1_6564_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-6": {
+    "id": "gallery-rossignol-moirans-6",
+    "caption": "Вестибюль.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6565/preview_972-1_6565_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-7": {
+    "id": "gallery-rossignol-moirans-7",
+    "caption": "Лестница.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6566/preview_972-1_6566_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-8": {
+    "id": "gallery-rossignol-moirans-8",
+    "caption": "Красный акцент.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6567/preview_972-1_6567_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 587,
+    "sizes": {
+      "640": [
+        433,
+        587
+      ],
+      "1080": [
+        433,
+        587
+      ],
+      "1440": [
+        433,
+        587
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-9": {
+    "id": "gallery-rossignol-moirans-9",
+    "caption": "Под деревянным сводом.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6568/preview_972-1_6568_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-10": {
+    "id": "gallery-rossignol-moirans-10",
+    "caption": "Свет вдоль стены.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6569/preview_972-1_6569_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 587,
+    "sizes": {
+      "640": [
+        433,
+        587
+      ],
+      "1080": [
+        433,
+        587
+      ],
+      "1440": [
+        433,
+        587
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-11": {
+    "id": "gallery-rossignol-moirans-11",
+    "caption": "Камин у стекла.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6570/preview_972-1_6570_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-12": {
+    "id": "gallery-rossignol-moirans-12",
+    "caption": "Столы у окна.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6571/preview_972-1_6571_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-13": {
+    "id": "gallery-rossignol-moirans-13",
+    "caption": "Обеденный зал.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6572/preview_972-1_6572_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-14": {
+    "id": "gallery-rossignol-moirans-14",
+    "caption": "Офисный этаж.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6573/preview_972-1_6573_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-15": {
+    "id": "gallery-rossignol-moirans-15",
+    "caption": "Переговорная.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6574/preview_972-1_6574_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-16": {
+    "id": "gallery-rossignol-moirans-16",
+    "caption": "Производственный цех.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6575/preview_972-1_6575_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-rossignol-moirans-17": {
+    "id": "gallery-rossignol-moirans-17",
+    "caption": "Фасад у воды.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/6576/preview_972-1_6576_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/972-01/rossignol-global-headquarters",
+    "credit": "André Morin / v2com",
+    "width": 433,
+    "height": 319,
+    "sizes": {
+      "640": [
+        433,
+        319
+      ],
+      "1080": [
+        433,
+        319
+      ],
+      "1440": [
+        433,
+        319
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-1": {
+    "id": "gallery-queyries-bordeaux-ceramique-1",
+    "caption": "Вид со стороны улицы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72753/preview_2506-10_72753_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-2": {
+    "id": "gallery-queyries-bordeaux-ceramique-2",
+    "caption": "Двор вечером.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72754/preview_2506-10_72754_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-3": {
+    "id": "gallery-queyries-bordeaux-ceramique-3",
+    "caption": "Узкий проход.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72755/preview_2506-10_72755_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-4": {
+    "id": "gallery-queyries-bordeaux-ceramique-4",
+    "caption": "Низкая часть корпуса.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72756/preview_2506-10_72756_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-5": {
+    "id": "gallery-queyries-bordeaux-ceramique-5",
+    "caption": "Выход во двор.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72757/preview_2506-10_72757_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-6": {
+    "id": "gallery-queyries-bordeaux-ceramique-6",
+    "caption": "Рельеф облицовки.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72758/preview_2506-10_72758_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-queyries-bordeaux-ceramique-7": {
+    "id": "gallery-queyries-bordeaux-ceramique-7",
+    "caption": "Контур двора сверху.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/72759/preview_2506-10_72759_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-10/laboratory-developed-the-future-of-the-city-by-mvrdv",
+    "credit": "agrob-buchtal.de/ OssipArchitectuurfotogr, Rotterdam / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-1": {
+    "id": "gallery-linz-stroh-hang-1",
+    "caption": "Переход между покрытиями.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68165/preview_2506-9_68165_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "ourplacetobe / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-2": {
+    "id": "gallery-linz-stroh-hang-2",
+    "caption": "Раковина у окна.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68166/preview_2506-9_68166_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "ourplacetobe / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-3": {
+    "id": "gallery-linz-stroh-hang-3",
+    "caption": "Вид через проём.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68167/preview_2506-9_68167_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "ourplacetobe / v2com",
+    "width": 800,
+    "height": 1000,
+    "sizes": {
+      "640": [
+        640,
+        800
+      ],
+      "1080": [
+        800,
+        1000
+      ],
+      "1440": [
+        800,
+        1000
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-4": {
+    "id": "gallery-linz-stroh-hang-4",
+    "caption": "Образцы керамики.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68168/preview_2506-9_68168_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "ourplacetobe / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-5": {
+    "id": "gallery-linz-stroh-hang-5",
+    "caption": "Кухонный фартук.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68169/preview_2506-9_68169_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "ourplacetobe / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-6": {
+    "id": "gallery-linz-stroh-hang-6",
+    "caption": "Семья в доме.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68170/preview_2506-9_68170_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "ourplacetobe / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-linz-stroh-hang-7": {
+    "id": "gallery-linz-stroh-hang-7",
+    "caption": "Дом на опорах со стороны склона.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/68163/preview_2506-9_68163_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/2506-09/place-to-be-ecological-building-with-design",
+    "credit": "Lumina Kreativagentur / v2com",
+    "width": 800,
+    "height": 1080,
+    "sizes": {
+      "640": [
+        640,
+        864
+      ],
+      "1080": [
+        800,
+        1080
+      ],
+      "1440": [
+        800,
+        1080
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-1": {
+    "id": "gallery-studioac-cookie-toronto-1",
+    "caption": "Вид из глубины.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102906/preview_2744-8_102906_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 1077,
+    "sizes": {
+      "640": [
+        640,
+        862
+      ],
+      "1080": [
+        800,
+        1077
+      ],
+      "1440": [
+        800,
+        1077
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-2": {
+    "id": "gallery-studioac-cookie-toronto-2",
+    "caption": "Окно в пекарню.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102908/preview_2744-8_102908_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-3": {
+    "id": "gallery-studioac-cookie-toronto-3",
+    "caption": "Меню на стене.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102903/preview_2744-8_102903_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-4": {
+    "id": "gallery-studioac-cookie-toronto-4",
+    "caption": "Полки с упаковкой.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102902/preview_2744-8_102902_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-5": {
+    "id": "gallery-studioac-cookie-toronto-5",
+    "caption": "Свет над стойкой.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102904/preview_2744-8_102904_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-6": {
+    "id": "gallery-studioac-cookie-toronto-6",
+    "caption": "Ряд коробок.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102905/preview_2744-8_102905_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-7": {
+    "id": "gallery-studioac-cookie-toronto-7",
+    "caption": "Фирменная упаковка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102907/preview_2744-8_102907_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-8": {
+    "id": "gallery-studioac-cookie-toronto-8",
+    "caption": "Витрина с улицы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102910/preview_2744-8_102910_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "Scott Walsh / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-9": {
+    "id": "gallery-studioac-cookie-toronto-9",
+    "caption": "План с дугой прилавка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102913/preview_2744-8_102913_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 514,
+    "sizes": {
+      "640": [
+        640,
+        411
+      ],
+      "1080": [
+        800,
+        514
+      ],
+      "1440": [
+        800,
+        514
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-10": {
+    "id": "gallery-studioac-cookie-toronto-10",
+    "caption": "Разрез помещения.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102911/preview_2744-8_102911_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 752,
+    "sizes": {
+      "640": [
+        640,
+        602
+      ],
+      "1080": [
+        800,
+        752
+      ],
+      "1440": [
+        800,
+        752
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-11": {
+    "id": "gallery-studioac-cookie-toronto-11",
+    "caption": "Эскиз поверхности.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102912/preview_2744-8_102912_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 328,
+    "sizes": {
+      "640": [
+        640,
+        262
+      ],
+      "1080": [
+        800,
+        328
+      ],
+      "1440": [
+        800,
+        328
+      ]
+    }
+  },
+  "gallery-studioac-cookie-toronto-12": {
+    "id": "gallery-studioac-cookie-toronto-12",
+    "caption": "Рисунок интерьера.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/102914/preview_2744-8_102914_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-08/cookie-shop",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 819,
+    "sizes": {
+      "640": [
+        640,
+        655
+      ],
+      "1080": [
+        800,
+        819
+      ],
+      "1440": [
+        800,
+        819
+      ]
+    }
+  },
+  "gallery-bardem-fyra-craft-1": {
+    "id": "gallery-bardem-fyra-craft-1",
+    "caption": "Светлая стойка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60010/preview_2506-6_60010_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Riikka Kantinkoski / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bardem-fyra-craft-2": {
+    "id": "gallery-bardem-fyra-craft-2",
+    "caption": "Глазурованная стена.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60012/preview_2506-6_60012_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Riikka Kantinkoski / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bardem-fyra-craft-3": {
+    "id": "gallery-bardem-fyra-craft-3",
+    "caption": "Столики в глубине.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60041/preview_2506-6_60041_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Riikka Kantinkoski / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bardem-fyra-craft-4": {
+    "id": "gallery-bardem-fyra-craft-4",
+    "caption": "Проход между столами.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60042/preview_2506-6_60042_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Riikka Kantinkoski / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bardem-fyra-craft-5": {
+    "id": "gallery-bardem-fyra-craft-5",
+    "caption": "Блик на облицовке.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60011/preview_2506-6_60011_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Riikka Kantinkoski / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-bardem-fyra-craft-6": {
+    "id": "gallery-bardem-fyra-craft-6",
+    "caption": "Образцы серии Craft.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/60045/preview_2506-6_60045_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-interior-design/press-kits/2506-06/modern-interpretation-of-a-speakeasy-bar",
+    "credit": "agrob-buchtal.de / Marcus Rebmann / v2com",
+    "width": 800,
+    "height": 600,
+    "sizes": {
+      "640": [
+        640,
+        480
+      ],
+      "1080": [
+        800,
+        600
+      ],
+      "1440": [
+        800,
+        600
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-1": {
+    "id": "gallery-gauchetiere-future-simple-1",
+    "caption": "Кухня и деревянный объём.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67061/preview_5663-1_67061_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-2": {
+    "id": "gallery-gauchetiere-future-simple-2",
+    "caption": "Кровать у стекла.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67060/preview_5663-1_67060_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-3": {
+    "id": "gallery-gauchetiere-future-simple-3",
+    "caption": "Столовая у больших окон.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67078/preview_5663-1_67078_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-4": {
+    "id": "gallery-gauchetiere-future-simple-4",
+    "caption": "Стык дерева и стекла.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67062/preview_5663-1_67062_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1066,
+    "sizes": {
+      "640": [
+        640,
+        853
+      ],
+      "1080": [
+        800,
+        1066
+      ],
+      "1440": [
+        800,
+        1066
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-5": {
+    "id": "gallery-gauchetiere-future-simple-5",
+    "caption": "Место у окна.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67077/preview_5663-1_67077_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-6": {
+    "id": "gallery-gauchetiere-future-simple-6",
+    "caption": "Вид на кухню.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67073/preview_5663-1_67073_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-7": {
+    "id": "gallery-gauchetiere-future-simple-7",
+    "caption": "Проход вдоль комнаты.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67075/preview_5663-1_67075_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-8": {
+    "id": "gallery-gauchetiere-future-simple-8",
+    "caption": "Деревянная перегородка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67074/preview_5663-1_67074_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-9": {
+    "id": "gallery-gauchetiere-future-simple-9",
+    "caption": "Вид из спальни.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67064/preview_5663-1_67064_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-10": {
+    "id": "gallery-gauchetiere-future-simple-10",
+    "caption": "Свет на полу.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67071/preview_5663-1_67071_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-11": {
+    "id": "gallery-gauchetiere-future-simple-11",
+    "caption": "Полоса вдоль фасада.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67072/preview_5663-1_67072_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-12": {
+    "id": "gallery-gauchetiere-future-simple-12",
+    "caption": "Стеллаж у прохода.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67065/preview_5663-1_67065_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-13": {
+    "id": "gallery-gauchetiere-future-simple-13",
+    "caption": "Проём в перегородке.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67076/preview_5663-1_67076_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-14": {
+    "id": "gallery-gauchetiere-future-simple-14",
+    "caption": "Две комнаты в глубине.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67067/preview_5663-1_67067_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-15": {
+    "id": "gallery-gauchetiere-future-simple-15",
+    "caption": "Раковина рядом с кухней.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67066/preview_5663-1_67066_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-16": {
+    "id": "gallery-gauchetiere-future-simple-16",
+    "caption": "Ванная.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67068/preview_5663-1_67068_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-17": {
+    "id": "gallery-gauchetiere-future-simple-17",
+    "caption": "Зеркало над раковиной.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67069/preview_5663-1_67069_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-gauchetiere-future-simple-18": {
+    "id": "gallery-gauchetiere-future-simple-18",
+    "caption": "Свет у двери.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/67070/preview_5663-1_67070_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/5663-01/rue-de-la-gauchetiere-wins-at-the-az-awards-in-residential-category",
+    "credit": "Felix Michaud / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-1": {
+    "id": "gallery-piazza-tevere-cornice-1",
+    "caption": "Схема участка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59393/preview_5301-1_59393_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-2": {
+    "id": "gallery-piazza-tevere-cornice-2",
+    "caption": "Проект верхней террасы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59379/preview_5301-1_59379_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-3": {
+    "id": "gallery-piazza-tevere-cornice-3",
+    "caption": "Видовой коллаж у стены.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59380/preview_5301-1_59380_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-4": {
+    "id": "gallery-piazza-tevere-cornice-4",
+    "caption": "Перспектива русла.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59377/preview_5301-1_59377_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-5": {
+    "id": "gallery-piazza-tevere-cornice-5",
+    "caption": "Визуализация сада.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59381/preview_5301-1_59381_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-6": {
+    "id": "gallery-piazza-tevere-cornice-6",
+    "caption": "Коллаж со ступенями.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59382/preview_5301-1_59382_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 521,
+    "sizes": {
+      "640": [
+        640,
+        417
+      ],
+      "1080": [
+        800,
+        521
+      ],
+      "1440": [
+        800,
+        521
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-7": {
+    "id": "gallery-piazza-tevere-cornice-7",
+    "caption": "Терраса под деревьями на визуализации.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59385/preview_5301-1_59385_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-8": {
+    "id": "gallery-piazza-tevere-cornice-8",
+    "caption": "Проект дорожки.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59386/preview_5301-1_59386_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-9": {
+    "id": "gallery-piazza-tevere-cornice-9",
+    "caption": "Коллаж с лестницей.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59392/preview_5301-1_59392_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 521,
+    "sizes": {
+      "640": [
+        640,
+        417
+      ],
+      "1080": [
+        800,
+        521
+      ],
+      "1440": [
+        800,
+        521
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-10": {
+    "id": "gallery-piazza-tevere-cornice-10",
+    "caption": "Визуализация прогулочного маршрута.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59387/preview_5301-1_59387_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-11": {
+    "id": "gallery-piazza-tevere-cornice-11",
+    "caption": "Проекция карниза.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59388/preview_5301-1_59388_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-12": {
+    "id": "gallery-piazza-tevere-cornice-12",
+    "caption": "Коллаж у нижней стены.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59391/preview_5301-1_59391_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-13": {
+    "id": "gallery-piazza-tevere-cornice-13",
+    "caption": "Визуализация у воды.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59389/preview_5301-1_59389_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-14": {
+    "id": "gallery-piazza-tevere-cornice-14",
+    "caption": "Схема в масштабе Рима.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59398/preview_5301-1_59398_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 443,
+    "sizes": {
+      "640": [
+        640,
+        354
+      ],
+      "1080": [
+        800,
+        443
+      ],
+      "1440": [
+        800,
+        443
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-15": {
+    "id": "gallery-piazza-tevere-cornice-15",
+    "caption": "Чертёж террасы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59394/preview_5301-1_59394_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 360,
+    "sizes": {
+      "640": [
+        640,
+        288
+      ],
+      "1080": [
+        800,
+        360
+      ],
+      "1440": [
+        800,
+        360
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-16": {
+    "id": "gallery-piazza-tevere-cornice-16",
+    "caption": "Чертёж посадок.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59399/preview_5301-1_59399_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 296,
+    "sizes": {
+      "640": [
+        640,
+        237
+      ],
+      "1080": [
+        800,
+        296
+      ],
+      "1440": [
+        800,
+        296
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-17": {
+    "id": "gallery-piazza-tevere-cornice-17",
+    "caption": "Линии карниза на схеме.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59395/preview_5301-1_59395_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 1007,
+    "sizes": {
+      "640": [
+        640,
+        806
+      ],
+      "1080": [
+        800,
+        1007
+      ],
+      "1440": [
+        800,
+        1007
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-18": {
+    "id": "gallery-piazza-tevere-cornice-18",
+    "caption": "Чертежи элементов.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59378/preview_5301-1_59378_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 358,
+    "sizes": {
+      "640": [
+        640,
+        286
+      ],
+      "1080": [
+        800,
+        358
+      ],
+      "1440": [
+        800,
+        358
+      ]
+    }
+  },
+  "gallery-piazza-tevere-cornice-19": {
+    "id": "gallery-piazza-tevere-cornice-19",
+    "caption": "Профиль набережной.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/59397/preview_5301-1_59397_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/5301-01/piazza-tevere",
+    "credit": "Ballman Khapalova / v2com",
+    "width": 800,
+    "height": 463,
+    "sizes": {
+      "640": [
+        640,
+        370
+      ],
+      "1080": [
+        800,
+        463
+      ],
+      "1440": [
+        800,
+        463
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-1": {
+    "id": "gallery-downsview-wind-rose-1",
+    "caption": "Подъём к флагам.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70761/preview_5663-2_70761_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-2": {
+    "id": "gallery-downsview-wind-rose-2",
+    "caption": "Квадратные рамы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70760/preview_5663-2_70760_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 567,
+    "sizes": {
+      "640": [
+        640,
+        454
+      ],
+      "1080": [
+        800,
+        567
+      ],
+      "1440": [
+        800,
+        567
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-3": {
+    "id": "gallery-downsview-wind-rose-3",
+    "caption": "Рисунок на ткани.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70731/preview_5663-2_70731_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-4": {
+    "id": "gallery-downsview-wind-rose-4",
+    "caption": "Просветы между полотнищами.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70728/preview_5663-2_70728_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-5": {
+    "id": "gallery-downsview-wind-rose-5",
+    "caption": "Флаги против солнца.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70736/preview_5663-2_70736_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-6": {
+    "id": "gallery-downsview-wind-rose-6",
+    "caption": "Силуэт на закате.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70733/preview_5663-2_70733_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 517,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        517
+      ],
+      "1440": [
+        800,
+        517
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-7": {
+    "id": "gallery-downsview-wind-rose-7",
+    "caption": "Ветер на вершине.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70717/preview_5663-2_70717_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-8": {
+    "id": "gallery-downsview-wind-rose-8",
+    "caption": "Рисунки Born in the North.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70718/preview_5663-2_70718_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 521,
+    "sizes": {
+      "640": [
+        640,
+        417
+      ],
+      "1080": [
+        800,
+        521
+      ],
+      "1440": [
+        800,
+        521
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-9": {
+    "id": "gallery-downsview-wind-rose-9",
+    "caption": "Внутри круга.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70721/preview_5663-2_70721_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-10": {
+    "id": "gallery-downsview-wind-rose-10",
+    "caption": "Опоры на фоне неба.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70722/preview_5663-2_70722_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-11": {
+    "id": "gallery-downsview-wind-rose-11",
+    "caption": "Вид с травы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70758/preview_5663-2_70758_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-12": {
+    "id": "gallery-downsview-wind-rose-12",
+    "caption": "Развёрнутые полотнища.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70763/preview_5663-2_70763_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Cinematoscape / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-13": {
+    "id": "gallery-downsview-wind-rose-13",
+    "caption": "Склон холма.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70759/preview_5663-2_70759_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Future Simple Studio / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-downsview-wind-rose-14": {
+    "id": "gallery-downsview-wind-rose-14",
+    "caption": "Тропа наверх.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/70762/preview_5663-2_70762_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/5663-02/the-downsview-wind-rose-in-collaboration-with-born-in-the-north-and-dept-of-words-deeds",
+    "credit": "Future Simple Studio / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-mont-royal-element-1": {
+    "id": "gallery-mont-royal-element-1",
+    "caption": "Вид с противоположной стороны.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/55062/preview_3969-2_55062_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3969-02/element-radiating-in-the-night",
+    "credit": "Jean-François Lamoureux / v2com",
+    "width": 800,
+    "height": 533,
+    "sizes": {
+      "640": [
+        640,
+        426
+      ],
+      "1080": [
+        800,
+        533
+      ],
+      "1440": [
+        800,
+        533
+      ]
+    }
+  },
+  "gallery-mont-royal-element-2": {
+    "id": "gallery-mont-royal-element-2",
+    "caption": "Витки снизу.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/55064/preview_3969-2_55064_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/urban-design/press-kits/3969-02/element-radiating-in-the-night",
+    "credit": "Jean-François Lamoureux / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-1": {
+    "id": "gallery-atelier-deauville-mu-1",
+    "caption": "Наклонные опоры.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45070/preview_880-13_45070_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 649,
+    "sizes": {
+      "640": [
+        433,
+        649
+      ],
+      "1080": [
+        433,
+        649
+      ],
+      "1440": [
+        433,
+        649
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-2": {
+    "id": "gallery-atelier-deauville-mu-2",
+    "caption": "Вид на стеклянную стену.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45059/preview_880-13_45059_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 649,
+    "sizes": {
+      "640": [
+        433,
+        649
+      ],
+      "1080": [
+        433,
+        649
+      ],
+      "1440": [
+        433,
+        649
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-3": {
+    "id": "gallery-atelier-deauville-mu-3",
+    "caption": "Подъезд к гаражу.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45056/preview_880-13_45056_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 302,
+    "sizes": {
+      "640": [
+        433,
+        302
+      ],
+      "1080": [
+        433,
+        302
+      ],
+      "1440": [
+        433,
+        302
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-4": {
+    "id": "gallery-atelier-deauville-mu-4",
+    "caption": "Стык объёмов.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45057/preview_880-13_45057_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 577,
+    "sizes": {
+      "640": [
+        433,
+        577
+      ],
+      "1080": [
+        433,
+        577
+      ],
+      "1440": [
+        433,
+        577
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-5": {
+    "id": "gallery-atelier-deauville-mu-5",
+    "caption": "Двор у ворот.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45058/preview_880-13_45058_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-6": {
+    "id": "gallery-atelier-deauville-mu-6",
+    "caption": "Вертикальное окно.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45068/preview_880-13_45068_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 650,
+    "sizes": {
+      "640": [
+        433,
+        650
+      ],
+      "1080": [
+        433,
+        650
+      ],
+      "1440": [
+        433,
+        650
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-7": {
+    "id": "gallery-atelier-deauville-mu-7",
+    "caption": "Скат кровли.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45069/preview_880-13_45069_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 650,
+    "sizes": {
+      "640": [
+        433,
+        650
+      ],
+      "1080": [
+        433,
+        650
+      ],
+      "1440": [
+        433,
+        650
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-8": {
+    "id": "gallery-atelier-deauville-mu-8",
+    "caption": "Комната над озером.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45066/preview_880-13_45066_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-9": {
+    "id": "gallery-atelier-deauville-mu-9",
+    "caption": "Стол у стекла.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45067/preview_880-13_45067_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 650,
+    "sizes": {
+      "640": [
+        433,
+        650
+      ],
+      "1080": [
+        433,
+        650
+      ],
+      "1440": [
+        433,
+        650
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-10": {
+    "id": "gallery-atelier-deauville-mu-10",
+    "caption": "Антресоль.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45061/preview_880-13_45061_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-11": {
+    "id": "gallery-atelier-deauville-mu-11",
+    "caption": "Вид к лестнице.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45062/preview_880-13_45062_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 537,
+    "sizes": {
+      "640": [
+        433,
+        537
+      ],
+      "1080": [
+        433,
+        537
+      ],
+      "1440": [
+        433,
+        537
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-12": {
+    "id": "gallery-atelier-deauville-mu-12",
+    "caption": "Под маршем.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45063/preview_880-13_45063_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 623,
+    "sizes": {
+      "640": [
+        433,
+        623
+      ],
+      "1080": [
+        433,
+        623
+      ],
+      "1440": [
+        433,
+        623
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-13": {
+    "id": "gallery-atelier-deauville-mu-13",
+    "caption": "Лестница сверху.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45064/preview_880-13_45064_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 610,
+    "sizes": {
+      "640": [
+        433,
+        610
+      ],
+      "1080": [
+        433,
+        610
+      ],
+      "1440": [
+        433,
+        610
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-14": {
+    "id": "gallery-atelier-deauville-mu-14",
+    "caption": "Стеклянное ограждение.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45065/preview_880-13_45065_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-15": {
+    "id": "gallery-atelier-deauville-mu-15",
+    "caption": "Вид с верхнего уровня.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45071/preview_880-13_45071_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-16": {
+    "id": "gallery-atelier-deauville-mu-16",
+    "caption": "Глухая стена.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45072/preview_880-13_45072_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 289,
+    "sizes": {
+      "640": [
+        433,
+        289
+      ],
+      "1080": [
+        433,
+        289
+      ],
+      "1440": [
+        433,
+        289
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-17": {
+    "id": "gallery-atelier-deauville-mu-17",
+    "caption": "Угол рабочей поверхности.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45073/preview_880-13_45073_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Ulysse Lemerise Bouchard / v2com",
+    "width": 433,
+    "height": 633,
+    "sizes": {
+      "640": [
+        433,
+        633
+      ],
+      "1080": [
+        433,
+        633
+      ],
+      "1440": [
+        433,
+        633
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-18": {
+    "id": "gallery-atelier-deauville-mu-18",
+    "caption": "Чертёж пристройки.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45076/preview_880-13_45076_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "MU Architecture / v2com",
+    "width": 433,
+    "height": 280,
+    "sizes": {
+      "640": [
+        433,
+        280
+      ],
+      "1080": [
+        433,
+        280
+      ],
+      "1440": [
+        433,
+        280
+      ]
+    }
+  },
+  "gallery-atelier-deauville-mu-19": {
+    "id": "gallery-atelier-deauville-mu-19",
+    "caption": "Команда бюро.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/45075/preview_880-13_45075_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-architecture/press-kits/880-13/workshop-on-a-cliff",
+    "credit": "Fany Ducharme / v2com",
+    "width": 433,
+    "height": 305,
+    "sizes": {
+      "640": [
+        433,
+        305
+      ],
+      "1080": [
+        433,
+        305
+      ],
+      "1440": [
+        433,
+        305
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-1": {
+    "id": "gallery-studioac-pharmacy-lab-1",
+    "caption": "Проход к полкам.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85133/preview_2744-5_85133_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 1204,
+    "sizes": {
+      "640": [
+        640,
+        963
+      ],
+      "1080": [
+        800,
+        1204
+      ],
+      "1440": [
+        800,
+        1204
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-2": {
+    "id": "gallery-studioac-pharmacy-lab-2",
+    "caption": "Круглая стойка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85135/preview_2744-5_85135_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 539,
+    "sizes": {
+      "640": [
+        640,
+        431
+      ],
+      "1080": [
+        800,
+        539
+      ],
+      "1440": [
+        800,
+        539
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-3": {
+    "id": "gallery-studioac-pharmacy-lab-3",
+    "caption": "Внутренняя сторона арки.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85137/preview_2744-5_85137_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 1190,
+    "sizes": {
+      "640": [
+        640,
+        952
+      ],
+      "1080": [
+        800,
+        1190
+      ],
+      "1440": [
+        800,
+        1190
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-4": {
+    "id": "gallery-studioac-pharmacy-lab-4",
+    "caption": "Прилавок у окна.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85136/preview_2744-5_85136_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 529,
+    "sizes": {
+      "640": [
+        640,
+        423
+      ],
+      "1080": [
+        800,
+        529
+      ],
+      "1440": [
+        800,
+        529
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-5": {
+    "id": "gallery-studioac-pharmacy-lab-5",
+    "caption": "Вид от входа.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85138/preview_2744-5_85138_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 579,
+    "sizes": {
+      "640": [
+        640,
+        463
+      ],
+      "1080": [
+        800,
+        579
+      ],
+      "1440": [
+        800,
+        579
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-6": {
+    "id": "gallery-studioac-pharmacy-lab-6",
+    "caption": "Товарная полка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85139/preview_2744-5_85139_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 1240,
+    "sizes": {
+      "640": [
+        640,
+        992
+      ],
+      "1080": [
+        800,
+        1240
+      ],
+      "1440": [
+        800,
+        1240
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-7": {
+    "id": "gallery-studioac-pharmacy-lab-7",
+    "caption": "Витрина изнутри.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85140/preview_2744-5_85140_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 548,
+    "sizes": {
+      "640": [
+        640,
+        438
+      ],
+      "1080": [
+        800,
+        548
+      ],
+      "1440": [
+        800,
+        548
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-8": {
+    "id": "gallery-studioac-pharmacy-lab-8",
+    "caption": "Раковина.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85134/preview_2744-5_85134_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-9": {
+    "id": "gallery-studioac-pharmacy-lab-9",
+    "caption": "Фасад с тротуара.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85142/preview_2744-5_85142_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "Jeremie Warshafsky Photography / v2com",
+    "width": 800,
+    "height": 519,
+    "sizes": {
+      "640": [
+        640,
+        415
+      ],
+      "1080": [
+        800,
+        519
+      ],
+      "1440": [
+        800,
+        519
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-10": {
+    "id": "gallery-studioac-pharmacy-lab-10",
+    "caption": "План аптеки.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/86118/preview_2744-5_86118_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-11": {
+    "id": "gallery-studioac-pharmacy-lab-11",
+    "caption": "Развёртки арок.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85143/preview_2744-5_85143_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-12": {
+    "id": "gallery-studioac-pharmacy-lab-12",
+    "caption": "Схема построения.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85145/preview_2744-5_85145_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-13": {
+    "id": "gallery-studioac-pharmacy-lab-13",
+    "caption": "Рисунок зала.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85170/preview_2744-5_85170_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-14": {
+    "id": "gallery-studioac-pharmacy-lab-14",
+    "caption": "Рабочий план.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85171/preview_2744-5_85171_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-15": {
+    "id": "gallery-studioac-pharmacy-lab-15",
+    "caption": "Фрагмент чертежа.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85172/preview_2744-5_85172_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-16": {
+    "id": "gallery-studioac-pharmacy-lab-16",
+    "caption": "Эскиз прилавка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85173/preview_2744-5_85173_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-studioac-pharmacy-lab-17": {
+    "id": "gallery-studioac-pharmacy-lab-17",
+    "caption": "Эскиз пересечения арок.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/85174/preview_2744-5_85174_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/commercial-architecture/press-kits/2744-05/pharmacy-lab",
+    "credit": "StudioAC / v2com",
+    "width": 800,
+    "height": 518,
+    "sizes": {
+      "640": [
+        640,
+        414
+      ],
+      "1080": [
+        800,
+        518
+      ],
+      "1440": [
+        800,
+        518
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-1": {
+    "id": "gallery-maxime-campenaere-craft-1",
+    "caption": "Ванная в дверном проёме.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66099/preview_2506-8_66099_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-2": {
+    "id": "gallery-maxime-campenaere-craft-2",
+    "caption": "Полка под скатом.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66090/preview_2506-8_66090_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-3": {
+    "id": "gallery-maxime-campenaere-craft-3",
+    "caption": "Отражения в плитке.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66091/preview_2506-8_66091_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-4": {
+    "id": "gallery-maxime-campenaere-craft-4",
+    "caption": "Примыкание к дереву.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66092/preview_2506-8_66092_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1199,
+    "sizes": {
+      "640": [
+        640,
+        959
+      ],
+      "1080": [
+        800,
+        1199
+      ],
+      "1440": [
+        800,
+        1199
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-5": {
+    "id": "gallery-maxime-campenaere-craft-5",
+    "caption": "Свет у зеркала.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66098/preview_2506-8_66098_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-6": {
+    "id": "gallery-maxime-campenaere-craft-6",
+    "caption": "Вид через стекло.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66088/preview_2506-8_66088_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1200,
+    "sizes": {
+      "640": [
+        640,
+        960
+      ],
+      "1080": [
+        800,
+        1200
+      ],
+      "1440": [
+        800,
+        1200
+      ]
+    }
+  },
+  "gallery-maxime-campenaere-craft-7": {
+    "id": "gallery-maxime-campenaere-craft-7",
+    "caption": "Цветные детали у входа.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/66089/preview_2506-8_66089_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/residential-interior-design/press-kits/2506-08/interview-with-maxime-de-campenaere-cinematic-interior-with-a-vintage-touch",
+    "credit": "Maxime De Campenaere / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-sentta-sierra-ash-1": {
+    "id": "gallery-sentta-sierra-ash-1",
+    "caption": "Две модели рядом.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/93261/preview_2066-11_93261_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2066-11/sierra-collection-unveiled-at-salone-del-mobile-milano",
+    "credit": "REPUBLIC OF II BY IV and Sentta / v2com",
+    "width": 800,
+    "height": 571,
+    "sizes": {
+      "640": [
+        640,
+        457
+      ],
+      "1080": [
+        800,
+        571
+      ],
+      "1440": [
+        800,
+        571
+      ]
+    }
+  },
+  "gallery-sentta-sierra-ash-2": {
+    "id": "gallery-sentta-sierra-ash-2",
+    "caption": "Ножка и нижняя обвязка.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/93263/preview_2066-11_93263_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/2066-11/sierra-collection-unveiled-at-salone-del-mobile-milano",
+    "credit": "REPUBLIC OF II BY IV and Sentta / v2com",
+    "width": 800,
+    "height": 571,
+    "sizes": {
+      "640": [
+        640,
+        457
+      ],
+      "1080": [
+        800,
+        571
+      ],
+      "1440": [
+        800,
+        571
+      ]
+    }
+  },
+  "gallery-yamagiwa-borsani-noritake-1": {
+    "id": "gallery-yamagiwa-borsani-noritake-1",
+    "caption": "Свет над столом.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/104851/preview_7692-2_104851_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7692-02/yamagiwa-at-milan-design-week-2025",
+    "credit": "Giuseppe De Francesco / v2com",
+    "width": 800,
+    "height": 534,
+    "sizes": {
+      "640": [
+        640,
+        427
+      ],
+      "1080": [
+        800,
+        534
+      ],
+      "1440": [
+        800,
+        534
+      ]
+    }
+  },
+  "gallery-yamagiwa-borsani-noritake-2": {
+    "id": "gallery-yamagiwa-borsani-noritake-2",
+    "caption": "Высокий светильник у шторы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/104853/preview_7692-2_104853_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/7692-02/yamagiwa-at-milan-design-week-2025",
+    "credit": "Giuseppe De Francesco / v2com",
+    "width": 800,
+    "height": 1067,
+    "sizes": {
+      "640": [
+        640,
+        854
+      ],
+      "1080": [
+        800,
+        1067
+      ],
+      "1440": [
+        800,
+        1067
+      ]
+    }
+  },
+  "gallery-meljac-damier-buttons-1": {
+    "id": "gallery-meljac-damier-buttons-1",
+    "caption": "Четыре вытянутые кнопки.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57530/preview_2630-6_57530_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-06/the-meljac-damier-collection-makes-a-bold-geometric-statement",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 1030,
+    "sizes": {
+      "640": [
+        640,
+        824
+      ],
+      "1080": [
+        800,
+        1030
+      ],
+      "1440": [
+        800,
+        1030
+      ]
+    }
+  },
+  "gallery-meljac-damier-buttons-2": {
+    "id": "gallery-meljac-damier-buttons-2",
+    "caption": "Треугольник на латуни.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57531/preview_2630-6_57531_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-06/the-meljac-damier-collection-makes-a-bold-geometric-statement",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-meljac-damier-buttons-3": {
+    "id": "gallery-meljac-damier-buttons-3",
+    "caption": "Две кнопки на тёмной пластине.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57533/preview_2630-6_57533_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-06/the-meljac-damier-collection-makes-a-bold-geometric-statement",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 800,
+    "sizes": {
+      "640": [
+        640,
+        640
+      ],
+      "1080": [
+        800,
+        800
+      ],
+      "1440": [
+        800,
+        800
+      ]
+    }
+  },
+  "gallery-meljac-damier-buttons-4": {
+    "id": "gallery-meljac-damier-buttons-4",
+    "caption": "Квадратные клавиши.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57534/preview_2630-6_57534_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-06/the-meljac-damier-collection-makes-a-bold-geometric-statement",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 1195,
+    "sizes": {
+      "640": [
+        640,
+        956
+      ],
+      "1080": [
+        800,
+        1195
+      ],
+      "1440": [
+        800,
+        1195
+      ]
+    }
+  },
+  "gallery-meljac-damier-buttons-5": {
+    "id": "gallery-meljac-damier-buttons-5",
+    "caption": "Сравнение форм.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/57535/preview_2630-6_57535_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/lighting-design/press-kits/2630-06/the-meljac-damier-collection-makes-a-bold-geometric-statement",
+    "credit": "MELJAC / v2com",
+    "width": 800,
+    "height": 603,
+    "sizes": {
+      "640": [
+        640,
+        482
+      ],
+      "1080": [
+        800,
+        603
+      ],
+      "1440": [
+        800,
+        603
+      ]
+    }
+  },
+  "gallery-spa-agate-ceragres-1": {
+    "id": "gallery-spa-agate-ceragres-1",
+    "caption": "Светлая облицовка за кувшином.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/4038/preview_846-4_4038_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/846-04/the-spa-seriesexclusively-at-ceragres",
+    "credit": "Céragrès / v2com",
+    "width": 433,
+    "height": 325,
+    "sizes": {
+      "640": [
+        433,
+        325
+      ],
+      "1080": [
+        433,
+        325
+      ],
+      "1440": [
+        433,
+        325
+      ]
+    }
+  },
+  "gallery-spa-agate-ceragres-2": {
+    "id": "gallery-spa-agate-ceragres-2",
+    "caption": "Тёмная мозаика рядом с лимонами.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/4039/preview_846-4_4039_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/product-design/press-kits/846-04/the-spa-seriesexclusively-at-ceragres",
+    "credit": "Céragrès / v2com",
+    "width": 433,
+    "height": 325,
+    "sizes": {
+      "640": [
+        433,
+        325
+      ],
+      "1080": [
+        433,
+        325
+      ],
+      "1440": [
+        433,
+        325
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-1": {
+    "id": "gallery-shadowtime-tortum-1",
+    "caption": "Надпись на полу в кадре фильма.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92229/preview_6470-2_92229_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-2": {
+    "id": "gallery-shadowtime-tortum-2",
+    "caption": "Фигура в шлеме.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92230/preview_6470-2_92230_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 453,
+    "sizes": {
+      "640": [
+        640,
+        362
+      ],
+      "1080": [
+        800,
+        453
+      ],
+      "1440": [
+        800,
+        453
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-3": {
+    "id": "gallery-shadowtime-tortum-3",
+    "caption": "Руки в виртуальном пространстве.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92231/preview_6470-2_92231_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-4": {
+    "id": "gallery-shadowtime-tortum-4",
+    "caption": "Интерьер в фильме.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92232/preview_6470-2_92232_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-5": {
+    "id": "gallery-shadowtime-tortum-5",
+    "caption": "Круглая площадка в кадре.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92233/preview_6470-2_92233_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-6": {
+    "id": "gallery-shadowtime-tortum-6",
+    "caption": "Чёрно-белый фрагмент.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92234/preview_6470-2_92234_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "a VR Documentary by Sister Slyvester & Deniz Tortum, produced by Institute of Time, / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-7": {
+    "id": "gallery-shadowtime-tortum-7",
+    "caption": "Портрет из пресс-материалов фильма.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92235/preview_6470-2_92235_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "Institute of Time / v2com",
+    "width": 800,
+    "height": 777,
+    "sizes": {
+      "640": [
+        640,
+        622
+      ],
+      "1080": [
+        800,
+        777
+      ],
+      "1440": [
+        800,
+        777
+      ]
+    }
+  },
+  "gallery-shadowtime-tortum-8": {
+    "id": "gallery-shadowtime-tortum-8",
+    "caption": "Портрет из пресс-материалов Institute of Time.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/92236/preview_6470-2_92236_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/multimedia-design/press-kits/6470-02/shadowtime-poses-a-virtual-reality-check-at-sxsw",
+    "credit": "Institute of Time / v2com",
+    "width": 800,
+    "height": 730,
+    "sizes": {
+      "640": [
+        640,
+        584
+      ],
+      "1080": [
+        800,
+        730
+      ],
+      "1440": [
+        800,
+        730
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-1": {
+    "id": "gallery-lemieux-ecran-epingles-1",
+    "caption": "Игольчатый экран и камера.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28050/preview_748-29_28050_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 325,
+    "sizes": {
+      "640": [
+        433,
+        325
+      ],
+      "1080": [
+        433,
+        325
+      ],
+      "1440": [
+        433,
+        325
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-2": {
+    "id": "gallery-lemieux-ecran-epingles-2",
+    "caption": "Освещённая поверхность.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28053/preview_748-29_28053_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 331,
+    "sizes": {
+      "640": [
+        433,
+        331
+      ],
+      "1080": [
+        433,
+        331
+      ],
+      "1440": [
+        433,
+        331
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-3": {
+    "id": "gallery-lemieux-ecran-epingles-3",
+    "caption": "Экран и инструменты художницы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28056/preview_748-29_28056_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 350,
+    "sizes": {
+      "640": [
+        433,
+        350
+      ],
+      "1080": [
+        433,
+        350
+      ],
+      "1440": [
+        433,
+        350
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-4": {
+    "id": "gallery-lemieux-ecran-epingles-4",
+    "caption": "Последовательность изображений.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28055/preview_748-29_28055_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 330,
+    "sizes": {
+      "640": [
+        433,
+        330
+      ],
+      "1080": [
+        433,
+        330
+      ],
+      "1440": [
+        433,
+        330
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-5": {
+    "id": "gallery-lemieux-ecran-epingles-5",
+    "caption": "Наброски персонажей.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28051/preview_748-29_28051_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 325,
+    "sizes": {
+      "640": [
+        433,
+        325
+      ],
+      "1080": [
+        433,
+        325
+      ],
+      "1440": [
+        433,
+        325
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-6": {
+    "id": "gallery-lemieux-ecran-epingles-6",
+    "caption": "Рабочие материалы.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28054/preview_748-29_28054_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 325,
+    "sizes": {
+      "640": [
+        433,
+        325
+      ],
+      "1080": [
+        433,
+        325
+      ],
+      "1440": [
+        433,
+        325
+      ]
+    }
+  },
+  "gallery-lemieux-ecran-epingles-7": {
+    "id": "gallery-lemieux-ecran-epingles-7",
+    "caption": "Рисунок с красным облаком.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/28057/preview_748-29_28057_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/event-exhibition/press-kits/748-29/film-animation-drawings-and-pinscreen-the-work-of-illustrator-and-filmmaker-michele-lemieux-at-the-uqam-centre-de-design-c12c5144-2cf4-4d69-97eb-f6c67cacd0a8",
+    "credit": "Michèle Lemieux / v2com",
+    "width": 433,
+    "height": 327,
+    "sizes": {
+      "640": [
+        433,
+        327
+      ],
+      "1080": [
+        433,
+        327
+      ],
+      "1440": [
+        433,
+        327
+      ]
+    }
+  },
+  "gallery-nfoe-quatre-associees-1": {
+    "id": "gallery-nfoe-quatre-associees-1",
+    "caption": "Визуализация исследовательского павильона UQTR.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117849/preview_752-7_117849_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/752-07/nfoe-appoints-four-new-partners",
+    "credit": "NFOE / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
+  },
+  "gallery-nfoe-quatre-associees-2": {
+    "id": "gallery-nfoe-quatre-associees-2",
+    "caption": "Визуализация комплекса аграрных исследований.",
+    "url": "https://cloudfront.v2com-newswire.com/data/photo/image/117850/preview_752-7_117850_sc_v2com.jpg",
+    "source": "https://www.v2com-newswire.com/en/newsroom/categories/institutional-architecture/press-kits/752-07/nfoe-appoints-four-new-partners",
+    "credit": "NFOE / v2com",
+    "width": 800,
+    "height": 450,
+    "sizes": {
+      "640": [
+        640,
+        360
+      ],
+      "1080": [
+        800,
+        450
+      ],
+      "1440": [
+        800,
+        450
+      ]
+    }
   }
 }
